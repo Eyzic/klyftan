@@ -15,11 +15,11 @@ Rapportera en rättelse eller ny uppgift via [klyftan.nu](https://klyftan.nu/cor
 
 AI får hjälpa till att hitta och tolka källor. Projektets ansvariga måste manuellt kontrollera originaluppgiften och godkänna varje ny eller ändrad kvot. En AI-kontroll är inte en manuell kontroll. En godkännandepost i koden är dokumentation, inte ett automatiskt bevis på att kontrollen har utförts.
 
-De ursprungliga åtta mediankvoterna och Dustins aktuella kvot kontrollerades manuellt den 18 december 2026. Äldre jämförelsetal och den separat redovisade genomsnittskvoten väntar på egen manuell kontroll. Se [källgranskningen](SOURCE-REVIEW.md).
+De ursprungliga åtta mediankvoterna, Dustin samt Inditex, Hornbach och Kesko kontrollerades manuellt den 18 december 2026. Tokmanni godkändes med redovisad metodreservation. Äldre jämförelsetal och den separat redovisade genomsnittskvoten väntar på egen manuell kontroll. Se [källgranskningen](SOURCE-REVIEW.md).
 
 ## Klassning och urval
 
-- Färgklassa endast jämförbara, koncernövergripande mediankvoter.
+- Färgklassa endast jämförbara, koncernövergripande mediankvoter. Redovisade mediankvoter med täljare och nämnare från olika räkenskapsår visas utan färgklassning.
 - Visa bolagsredovisade genomsnitt i grått.
 - Godta inte genomsnitt av dotterbolags kvoter som koncernkvot.
 - Flagga oklar enhet eller definition; tillskriv inte bolaget ett motiv.

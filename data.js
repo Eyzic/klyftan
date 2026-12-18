@@ -341,7 +341,7 @@ const brandDirectory={
 };
 for(const row of data){const entry=brandDirectory[row.name];if(entry){row.brandGroups=entry.groups;row.brandNote=entry.note||null;row.alias=entry.groups.flatMap(g=>g.names).join(' · ');}}
 const tiers=[{id:'preferred',range:'1× – 5×',color:'#16805a'},{id:'acceptable',range:'5× – 10×',color:'#69a86d'},{id:'avoid',range:'10× – 20×',color:'#d5a142'},{id:'high',range:'20× – 50×',color:'#dd7944'},{id:'extreme',range:'50× +',color:'#d34c4c'},{id:'unrated',range:'—',color:'#999999'}];
-const band=r=>r===null?tiers[5]:r<=5?tiers[0]:r<=10?tiers[1]:r<20?tiers[2]:r<50?tiers[3]:tiers[4];const finalBand=d=>d.type==='reported'?band(d.ratio):tiers[5];
+const band=r=>r===null?tiers[5]:r<=5?tiers[0]:r<=10?tiers[1]:r<20?tiers[2]:r<50?tiers[3]:tiers[4];const finalBand=d=>d.type==='reported'&&!d.ratingExcluded?band(d.ratio):tiers[5];
 function trend(d){if(d.history.length<2)return 'missing';if(!d.comparable)return 'break';const a=d.history.at(-2).ratio,b=d.history.at(-1).ratio;return b<a?'down':b>a?'up':'flat';}
 
 // Swedish retail expansion, researched 2026-12-18. Unverified report leads remain unrated.
@@ -1553,7 +1553,231 @@ const evidenceLabel=(d,lang)=>evidenceLabels[lang][evidenceStatus(d)];
 
 // 2026-12-18: review of the eight published median ratios against issuer-report text.
 // This verifies transcription and disclosed definitions, not payroll data or visual PDF pages.
+// Approved international retail groups with Swedish consumer operations.
+data.push(...[
+  {
+    "name": "Inditex",
+    "id": "inditex",
+    "cat": "fashion",
+    "scope": "Inditex Group · global",
+    "year": "2025",
+    "type": "reported",
+    "ratio": 267,
+    "note": [
+      "Högst betald / medianersättning för koncernens anställda globalt. Räkenskapsåret 1 februari 2025–31 januari 2026. Beräkningskriterierna ändrades och bolaget räknade om 2024 års jämförelsetal (278).",
+      "Highest paid / median remuneration of employees across the group globally. Fiscal year 1 February 2025–31 January 2026. Calculation criteria changed; the issuer restated the 2024 comparative (278)."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · PDF 165 (S1-16_02) (PDF)",
+        "url": "https://www.inditex.com/itxcomweb/api/media/59f58f71-301d-4a50-85a6-0441fb9f37c5/ENGL-CCAAeIGGrupo2025.pdf#page=165"
+      },
+      {
+        "label": "Inditex · FY2025 results and retail concepts",
+        "url": "https://www.inditex.com/itxcomweb/hm/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-result"
+      }
+    ],
+    "history": [
+      {
+        "year": "2024",
+        "ratio": 278
+      },
+      {
+        "year": "2025",
+        "ratio": 267
+      }
+    ],
+    "comparable": true,
+    "historyNote": [
+      "2024 års värde är omräknat av bolaget enligt 2025 års metod, inte Klyftans egen beräkning.",
+      "The 2024 value was restated by the issuer under its 2025 methodology, not calculated by Klyftan."
+    ],
+    "alias": "Zara",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter i urval",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Zara"
+        ],
+        "url": "https://www.inditex.com/itxcomweb/hm/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-result"
+      }
+    ]
+  },
+  {
+    "name": "Hornbach",
+    "id": "hornbach",
+    "cat": "home",
+    "scope": "HORNBACH Holding AG & Co. KGaA · group",
+    "year": "2025/26",
+    "type": "reported",
+    "ratio": 52.6,
+    "note": [
+      "Bolagsredovisad koncernmediankvot 52,6. Täljaren bygger på ledningsersättning från föregående räkenskapsår 2024/25, medan medianen avser personal 2025/26. Faktiskt utbetald ersättning och arbetstid, inklusive deltid, används. Ingen färgklassning eftersom perioderna skiljer sig.",
+      "Company-reported group median ratio of 52.6. The numerator uses prior-year management remuneration (2024/25), whereas the employee median covers 2025/26. Actual paid remuneration and hours worked, including part-time employees, are used. No colour classification because the periods differ."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025/26 · 171 (PDF)",
+        "url": "https://www.hornbach-holding.de/media/document/74d4cea8-cf47-42b2-b368-733609e226a9/assets/3_20260519_HH_GB_EN.pdf?disposition=inline#page=171"
+      },
+      {
+        "label": "HORNBACH Holding · business model and Swedish retail operations",
+        "url": "https://www.hornbach-holding.de/en/company/business-modell"
+      }
+    ],
+    "history": [
+      {
+        "year": "2025/26",
+        "ratio": 52.6
+      }
+    ],
+    "comparable": false,
+    "historyNote": null,
+    "ratingExcluded": true
+  },
+  {
+    "name": "Kesko",
+    "id": "kesko",
+    "cat": "home",
+    "scope": "Kesko Group · Finland and other markets",
+    "year": "2025",
+    "type": "reported",
+    "ratio": 47,
+    "note": [
+      "Högst betald / median total årsersättning för övriga anställda i koncernen. Underlaget avser aktivt anställda vid årets slut; nyanställda under året och anställda med längre frånvaro exkluderas enligt rapportens definition. Koncernen omfattar även dagligvaru-, bil- och B2B-handel.",
+      "Highest paid / median annual total remuneration of other group employees. Based on active year-end employees; employees joining during the year and employees with extended absences are excluded under the report definition. The group also includes grocery, automotive and B2B trade."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · 156 (PDF)",
+        "url": "https://www.kesko.fi/492fca/globalassets/03-sijoittaja/raporttikeskus/2026/q1/vuosiraportti-2025/kesko-annual-report-2025.pdf#page=156"
+      },
+      {
+        "label": "Kesko · annual report 2025 publication",
+        "url": "https://www.kesko.fi/en/media/news-and-releases/stock-exchange-releases/2026/keskos-2025-annual-report-has-been-published/"
+      },
+      {
+        "label": "Kesko · K-Bygg retail operations",
+        "url": "https://www.kesko.fi/en/media/news-and-releases/news/2023/kesko-sweden-to-concentrate-its-building-and-home-improvement-trade-operations-under-the-k-bygg-chain/"
+      }
+    ],
+    "history": [
+      {
+        "year": "2024",
+        "ratio": 33
+      },
+      {
+        "year": "2025",
+        "ratio": 47
+      }
+    ],
+    "comparable": true,
+    "historyNote": [
+      "Rapportens jämförelsetal för 2024 är 33; koncernförändringar kan påverka jämförbarheten.",
+      "The report gives 33 for 2024; group changes may affect comparability."
+    ],
+    "alias": "K-Bygg",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter i urval",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "K-Bygg"
+        ],
+        "url": "https://www.kesko.fi/en/media/news-and-releases/news/2023/kesko-sweden-to-concentrate-its-building-and-home-improvement-trade-operations-under-the-k-bygg-chain/"
+      }
+    ]
+  }
+]);
+Object.assign(data.find(r=>r.name==='Dollarstore'),{
+  "name": "Dollarstore",
+  "id": "dollarstore",
+  "cat": "home",
+  "scope": "Tokmanni Group · Finland, Sweden and Denmark",
+  "year": "2025",
+  "type": "reported",
+  "ratio": 21,
+  "note": [
+    "VD / medianersättning på koncernnivå; inte Dollarstores egen svenska kvot. Lön och förmåner ingår. Sverige och Danmark prisnivåjusteras mot Finland. 2025 används median över alla länder i stället för viktat genomsnitt av nationella medianer 2024. Båda åren anges som 21; ingen säker trend.",
+    "CEO / group median remuneration; not a Swedish Dollarstore-only ratio. Includes salaries and benefits. Swedish and Danish amounts are adjusted for price levels relative to Finland. In 2025 the group uses a cross-country median rather than a weighted average of national medians in 2024. Both years are reported as 21; no reliable trend."
+  ],
+  "sources": [
+    {
+      "label": "Annual report 2025 · 88 (PDF)",
+      "url": "https://tokmannigroup.com/wp-content/uploads/2026/04/Tokmanni-Group-Corporation-Report-by-the-Board-of-Directors-and-Financial-Statements-2025.pdf#page=88"
+    },
+    {
+      "label": "Tokmanni · financial statement bulletin 2025, Dollarstore segment",
+      "url": "https://tokmannigroup.com/en/newsroom/tokmanni-group-corporations-financial-statement-bulletin-2025-tokmanni-segments-profitability-improved-actions-ongoing-at-dollarstore-segment/"
+    },
+    {
+      "label": "Company information / retail operations",
+      "url": "https://www.dollarstore.se/om-dollarstore"
+    },
+    {
+      "label": "Parent financial and sustainability reports 2025",
+      "url": "https://tokmannigroup.com/en/investors/reports-and-presentations/financial-corporate-governance-and-sustainability-reports-2025/"
+    }
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 21
+    },
+    {
+      "year": "2025",
+      "ratio": 21
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "2024: 21 enligt 2025 års rapport. Samma tal innebär inte en oförändrad klyfta eftersom metoden ändrats.",
+    "2024: 21 as stated in the 2025 report. Equal reported values do not establish an unchanged gap because the methodology changed."
+  ],
+  "alias": "Tokmanni"
+});
 const sourceReview={
+  "Inditex": {
+    "ratio": 267,
+    "page": "PDF 165 (S1-16_02)",
+    "url": "https://www.inditex.com/itxcomweb/api/media/59f58f71-301d-4a50-85a6-0441fb9f37c5/ENGL-CCAAeIGGrupo2025.pdf#page=165",
+    "note": [
+      "Högst betald / medianersättning för koncernens anställda globalt. Räkenskapsåret 1 februari 2025–31 januari 2026. Beräkningskriterierna ändrades och bolaget räknade om 2024 års jämförelsetal (278).",
+      "Highest paid / median remuneration of employees across the group globally. Fiscal year 1 February 2025–31 January 2026. Calculation criteria changed; the issuer restated the 2024 comparative (278)."
+    ]
+  },
+  "Hornbach": {
+    "ratio": 52.6,
+    "page": "171",
+    "url": "https://www.hornbach-holding.de/media/document/74d4cea8-cf47-42b2-b368-733609e226a9/assets/3_20260519_HH_GB_EN.pdf?disposition=inline#page=171",
+    "note": [
+      "Bolagsredovisad koncernmediankvot 52,6. Täljaren bygger på ledningsersättning från föregående räkenskapsår 2024/25, medan medianen avser personal 2025/26. Faktiskt utbetald ersättning och arbetstid, inklusive deltid, används. Ingen färgklassning eftersom perioderna skiljer sig.",
+      "Company-reported group median ratio of 52.6. The numerator uses prior-year management remuneration (2024/25), whereas the employee median covers 2025/26. Actual paid remuneration and hours worked, including part-time employees, are used. No colour classification because the periods differ."
+    ]
+  },
+  "Kesko": {
+    "ratio": 47,
+    "page": "156",
+    "url": "https://www.kesko.fi/492fca/globalassets/03-sijoittaja/raporttikeskus/2026/q1/vuosiraportti-2025/kesko-annual-report-2025.pdf#page=156",
+    "note": [
+      "Högst betald / median total årsersättning för övriga anställda i koncernen. Underlaget avser aktivt anställda vid årets slut; nyanställda under året och anställda med längre frånvaro exkluderas enligt rapportens definition. Koncernen omfattar även dagligvaru-, bil- och B2B-handel.",
+      "Highest paid / median annual total remuneration of other group employees. Based on active year-end employees; employees joining during the year and employees with extended absences are excluded under the report definition. The group also includes grocery, automotive and B2B trade."
+    ]
+  },
+  "Dollarstore": {
+    "ratio": 21,
+    "page": "88",
+    "url": "https://tokmannigroup.com/wp-content/uploads/2026/04/Tokmanni-Group-Corporation-Report-by-the-Board-of-Directors-and-Financial-Statements-2025.pdf#page=88",
+    "note": [
+      "VD / medianersättning på koncernnivå; inte Dollarstores egen svenska kvot. Lön och förmåner ingår. Sverige och Danmark prisnivåjusteras mot Finland. 2025 används median över alla länder i stället för viktat genomsnitt av nationella medianer 2024. Båda åren anges som 21; ingen säker trend.",
+      "CEO / group median remuneration; not a Swedish Dollarstore-only ratio. Includes salaries and benefits. Swedish and Danish amounts are adjusted for price levels relative to Finland. In 2025 the group uses a cross-country median rather than a weighted average of national medians in 2024. Both years are reported as 21; no reliable trend."
+    ]
+  },
   "Bokusgruppen": {
     "ratio": 9.48,
     "page": "51",
@@ -1640,8 +1864,33 @@ const sourceReview={
 for(const r of data){const a=sourceReview[r.name];if(!a)continue;r.review={date:'2026-12-18',page:a.page,method:'report-text',url:a.url};if(a.note)r.note=a.note;if(!r.sources.some(s=>s.url===a.url))r.sources.unshift({label:'Annual report · p. '+a.page+' (reviewed source)',url:a.url});}
 
 // Human maintainer approved the original eight median figures, Dustin 2025/26 and the Bokusgruppen 2025 interpretation on 2026-12-18; see SOURCE-REVIEW.md for limitations.
+// Inditex, Hornbach and Kesko were manually checked by the maintainer; Dollarstore/Tokmanni approved with its reported comparative. See SOURCE-REVIEW.md.
 // This records figure verification, not an audit of payroll or all historical values.
 const manualApprovals={
+  "Inditex": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 267,
+    "source": "https://www.inditex.com/itxcomweb/api/media/59f58f71-301d-4a50-85a6-0441fb9f37c5/ENGL-CCAAeIGGrupo2025.pdf#page=165"
+  },
+  "Hornbach": {
+    "date": "2026-12-18",
+    "period": "2025/26",
+    "ratio": 52.6,
+    "source": "https://www.hornbach-holding.de/media/document/74d4cea8-cf47-42b2-b368-733609e226a9/assets/3_20260519_HH_GB_EN.pdf?disposition=inline#page=171"
+  },
+  "Kesko": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 47,
+    "source": "https://www.kesko.fi/492fca/globalassets/03-sijoittaja/raporttikeskus/2026/q1/vuosiraportti-2025/kesko-annual-report-2025.pdf#page=156"
+  },
+  "Dollarstore": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 21,
+    "source": "https://tokmannigroup.com/wp-content/uploads/2026/04/Tokmanni-Group-Corporation-Report-by-the-Board-of-Directors-and-Financial-Statements-2025.pdf#page=88"
+  },
   "Bokusgruppen": {
     "date": "2026-12-18",
     "period": "2025",
