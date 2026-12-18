@@ -2724,3 +2724,227 @@ data.push(...[
     ]
   }
 ]);
+
+// Maintainer-approved current PUMA and Zalando ratios.
+Object.assign(data.find(r=>r.id==="puma"),{
+  "type": "reported",
+  "ratio": 198,
+  "note": [
+    "Högst betald / median total årsersättning för aktiv personal globalt, heltidsjusterad; högst betald exkluderas från medianen. 2024 års jämförelsetal 168; separat historisk metodkontroll återstår.",
+    "Highest paid / median annual total remuneration of active employees globally, full-time adjusted; highest paid excluded from median. 2024 comparative 168; separate historical methodology review pending."
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 168
+    },
+    {
+      "year": "2025",
+      "ratio": 198
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "Äldre jämförelsetal enligt 2025 års rapport; separat metodkontroll återstår.",
+    "Historical comparative as reported in 2025; separate methodology review pending."
+  ],
+  "review": {
+    "date": "2026-12-19",
+    "page": "S1-16 · table T.65",
+    "method": "report-text",
+    "url": "https://annual-report.puma.com/2025/en/combined-management-report/sustainability-statement/social-information/s1-own-workforce/index.html"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 198,
+    "source": "https://annual-report.puma.com/2025/en/combined-management-report/sustainability-statement/social-information/s1-own-workforce/index.html"
+  }
+});
+Object.assign(data.find(r=>r.id==="zalando"),{
+  "type": "reported",
+  "ratio": 50.4,
+  "note": [
+    "Koncernens medianbaserade ersättningskvot, trots benämningen average remuneration ratio. Ledningsgruppen exkluderas från medianen; ABOUT YOU ingår i koncernen sedan juli 2025. Ingen säker trend visas.",
+    "Group median-based remuneration ratio despite the label average remuneration ratio. Management board members are excluded from the median; ABOUT YOU joined the group in July 2025. No reliable trend shown."
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 48.5
+    },
+    {
+      "year": "2025",
+      "ratio": 50.4
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "Äldre jämförelsetal enligt 2025 års rapport; separat metodkontroll återstår.",
+    "Historical comparative as reported in 2025; separate methodology review pending."
+  ],
+  "review": {
+    "date": "2026-12-19",
+    "page": "195",
+    "method": "report-text",
+    "url": "https://corporate.zalando.com/sites/default/files/media-download/zalando-se_en_full-csrd-esrs-report_annual-report_2025.pdf#page=195"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 50.4,
+    "source": "https://corporate.zalando.com/sites/default/files/media-download/zalando-se_en_full-csrd-esrs-report_annual-report_2025.pdf#page=195"
+  }
+});
+
+// Further relevant Swedish consumer retailers, pending comparable ratio approval.
+data.push(...[
+  {
+    "name": "Nike",
+    "id": "nike",
+    "cat": "sport",
+    "scope": "NIKE, Inc. · global group",
+    "year": "2026",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Amerikansk proxyrapport anger en VD/mediankvot enligt SEC-regler. Medianpersonen identifierades 2025 och återanvändes 2026; arbetstid enligt schema snarare än generell heltidsomräkning. Manuell kontroll och bedömning av jämförbarhet återstår.",
+      "US proxy statement reports a CEO/median ratio under SEC rules. Median employee identified in 2025 and reused in 2026; scheduled working hours rather than a general full-time adjustment. Human verification and comparability review pending."
+    ],
+    "sources": [
+      {
+        "label": "2026 proxy statement · CEO pay ratio, p. 55",
+        "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm"
+      },
+      {
+        "label": "Nike · Swedish retail stores",
+        "url": "https://www.nike.com/se/en/retail/directory/sweden"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "HUGO BOSS",
+    "id": "hugo-boss",
+    "cat": "fashion",
+    "scope": "HUGO BOSS AG · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notDisclosed",
+    "note": [
+      "Årsrapportens ESRS-index anger S1-16 som ej tillämpad. Ingen jämförbar mediankvot verifierad.",
+      "Annual report ESRS index lists S1-16 as not applied. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · additional disclosures, PDF p. 7",
+        "url": "https://annualreport.hugoboss.com/2025/_assets/downloads/additional-information-hb-ar25.pdf#page=7"
+      },
+      {
+        "label": "BOSS · Stockholm store",
+        "url": "https://www.hugoboss.com/se/boss-store-biblioteksgatan-1-stockholm/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JD Sports",
+    "id": "jd-sports",
+    "cat": "sport",
+    "scope": "JD Sports Fashion plc · group",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "status": "incomparable",
+    "note": [
+      "Årsrapportens VD-kvot avser brittiska anställda enligt brittiska regler. Ingen jämförbar koncernkvot verifierad.",
+      "Annual report CEO pay ratio covers UK employees under UK rules. No comparable group ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2026 · remuneration report",
+        "url": "https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000145270/NI-000145270.pdf#page=116"
+      },
+      {
+        "label": "JD Sports · Swedish stores",
+        "url": "https://www.jdsports.se/store-locator/all-stores/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nestlé",
+    "id": "nestle",
+    "cat": "food",
+    "scope": "Nestlé S.A. · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Direkt konsumenthandel i Sverige genom Nespresso. Ingen jämförbar aktuell mediankvot verifierad.",
+      "Direct consumer retail in Sweden through Nespresso. No comparable current median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Nestlé · sustainability performance metrics",
+        "url": "https://www.nestle.com/sustainability/performance-reporting/non-financial-kpis"
+      },
+      {
+        "label": "Nespresso · Swedish boutiques",
+        "url": "https://www.nespresso.com/se/en/butiker"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Nespresso",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens konsumenthandel (urval)",
+          "Group consumer retail (selection)"
+        ],
+        "names": [
+          "Nespresso"
+        ],
+        "url": "https://www.nespresso.com/se/en/butiker"
+      }
+    ]
+  },
+  {
+    "name": "Swatch Group",
+    "id": "swatch-group",
+    "cat": "fashion",
+    "scope": "The Swatch Group Ltd · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notDisclosed",
+    "note": [
+      "GRI 2-21 utelämnas enligt hållbarhetsrapporten 2025 med hänvisning till sekretess för medianersättning. Ingen kvot eller färgklassning.",
+      "GRI 2-21 omitted in the 2025 sustainability report, citing confidentiality of median compensation. No ratio or colour rating."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · GRI 2-21, p. 118 (PDF p. 119)",
+        "url": "https://www.swatchgroup.com/sites/default/files/media-files/sustainability-report-2025_en.pdf#page=119"
+      },
+      {
+        "label": "Swatch · Stockholm store",
+        "url": "https://www.swatch.com/en-en/storedetails?sid=R552328"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

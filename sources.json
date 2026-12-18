@@ -1222,7 +1222,7 @@
     "name": "PUMA",
     "scope": "PUMA SE · global group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · S1-16, T.65",
@@ -1238,7 +1238,7 @@
     "name": "Zalando",
     "scope": "Zalando SE · group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · p. 195",
@@ -1271,6 +1271,90 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://www.sephora.se/om-sephora_SC.html"
+      }
+    ]
+  },
+  {
+    "name": "Nike",
+    "scope": "NIKE, Inc. · global group",
+    "year": "2026",
+    "status": "review",
+    "sources": [
+      {
+        "label": "2026 proxy statement · CEO pay ratio, p. 55",
+        "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm"
+      },
+      {
+        "label": "Nike · Swedish retail stores",
+        "url": "https://www.nike.com/se/en/retail/directory/sweden"
+      }
+    ]
+  },
+  {
+    "name": "HUGO BOSS",
+    "scope": "HUGO BOSS AG · group",
+    "year": "2025",
+    "status": "notDisclosed",
+    "sources": [
+      {
+        "label": "Annual report 2025 · additional disclosures, PDF p. 7",
+        "url": "https://annualreport.hugoboss.com/2025/_assets/downloads/additional-information-hb-ar25.pdf#page=7"
+      },
+      {
+        "label": "BOSS · Stockholm store",
+        "url": "https://www.hugoboss.com/se/boss-store-biblioteksgatan-1-stockholm/"
+      }
+    ]
+  },
+  {
+    "name": "JD Sports",
+    "scope": "JD Sports Fashion plc · group",
+    "year": "2025/26",
+    "status": "incomparable",
+    "sources": [
+      {
+        "label": "Annual report 2026 · remuneration report",
+        "url": "https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000145270/NI-000145270.pdf#page=116"
+      },
+      {
+        "label": "JD Sports · Swedish stores",
+        "url": "https://www.jdsports.se/store-locator/all-stores/"
+      }
+    ]
+  },
+  {
+    "name": "Nestlé",
+    "scope": "Nestlé S.A. · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Nestlé · sustainability performance metrics",
+        "url": "https://www.nestle.com/sustainability/performance-reporting/non-financial-kpis"
+      },
+      {
+        "label": "Nespresso · Swedish boutiques",
+        "url": "https://www.nespresso.com/se/en/butiker"
+      },
+      {
+        "label": "Brand relationship · Group consumer retail (selection)",
+        "url": "https://www.nespresso.com/se/en/butiker"
+      }
+    ]
+  },
+  {
+    "name": "Swatch Group",
+    "scope": "The Swatch Group Ltd · global group",
+    "year": "2025",
+    "status": "notDisclosed",
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · GRI 2-21, p. 118 (PDF p. 119)",
+        "url": "https://www.swatchgroup.com/sites/default/files/media-files/sustainability-report-2025_en.pdf#page=119"
+      },
+      {
+        "label": "Swatch · Stockholm store",
+        "url": "https://www.swatch.com/en-en/storedetails?sid=R552328"
       }
     ]
   }
