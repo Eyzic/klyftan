@@ -1,0 +1,18 @@
+# Klyftan
+Independent noncommercial consumer information project about disclosed pay ratios in Swedish retail. Swedish and English; static website. Run `python -m http.server 8000` and visit `http://localhost:8000`.
+
+## Data and evidence policy
+- `data.js` contains 23 listings, 6 company-reported median ratios and 17 unclassified companies, including one mean-based proxy. Report text or extracts were reviewed previously; not every PDF was retrievable. Review all records and reporting scopes before publication.
+- The official scale uses reported median remuneration ratios only. ≤5 preferred, >5 to ≤10 acceptable, >10 to <20 avoid, 20 to <50 high, ≥50 extreme. Unknown and mean-based estimates remain grey. A method break is not an improvement arrow.
+- Store facts, original source URLs, period, report location, methodology and historical figures. Record verification dates and document fingerprints when actually available; never invent them. A missing link is not evidence that the underlying figure is wrong. Seek replacement public sources, mark broken sources, and withdraw a current rating if it cannot be adequately substantiated. Keep corrections transparent.
+- No permanent report copies and no private archive. The monitor reads public source bytes in memory and stores hashes and link metadata only, not report contents. Respect applicable access and copying restrictions; no circumvention. Never commit or attach full reports, screenshots, personal information, confidential material or credentials. Public Git history and forks can retain deleted content. The ignore rules are a convenience, not a security guarantee.
+- Corrections and new public source links can be submitted via public GitHub Issues or pull requests. A GitHub account is required. Review before changing data; update `correction-log.js` for material corrections. Do not submit personal information or confidential documents. GitHub is a third-party service; a separate private channel may be needed for privacy or legal requests.
+
+## Deployment
+1. Review the dataset, publication responsibilities, copyright and privacy policy. The project is not exempt from law because it is noncommercial. The repository is public even if Pages is off.
+2. Set `launchApproved` to true in `site-config.js` after review. Run `node sync-sources.js`, `node validate-launch.js --publish` and `python -m unittest test_monitor.py`.
+3. Extract into a clean directory, stage only reviewed files, review the staged diff and push to `https://github.com/Eyzic/klyftan`. Never use a blanket add from a directory containing reports or private files.
+4. Settings → Pages → Build and deployment → Source → GitHub Actions. Run **Publish Klyftan** manually if necessary. Only site assets enter the Pages artifact.
+5. Run **Weekly public source check** manually for a baseline. It runs Monday 06:17 UTC. The review queue contains source metadata only; no automatic ratings changes. It detects known source changes and failures, not all new reports. Inspect report index pages for newly published reports. GitHub may disable inactive scheduled workflows.
+
+Expected site URL after successful deployment: https://eyzic.github.io/klyftan/.
