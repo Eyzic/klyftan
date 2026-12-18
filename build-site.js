@@ -16,6 +16,7 @@ for (const name of pages) {
   fs.writeFileSync(path.join(out, name), compiled);
 }
 for (const name of scripts) fs.copyFileSync(name, path.join(out, name));
-fs.copyFileSync('LICENSE', path.join(out, 'LICENSE'));
+for(const name of ['LICENSE','icon.svg','manifest.webmanifest']) fs.copyFileSync(name,path.join(out,name));
+require('node:child_process').execFileSync(process.env.PYTHON_BIN || 'python',['build-icons.py'],{stdio:'inherit'});
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 console.log('Pages assets built with self-contained HTML.');
