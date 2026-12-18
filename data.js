@@ -1579,3 +1579,58 @@ const sourceReview={
   }
 };
 for(const r of data){const a=sourceReview[r.name];if(!a)continue;r.review={date:'2026-12-18',page:a.page,method:'report-text',url:a.url};if(a.note)r.note=a.note;if(!r.sources.some(s=>s.url===a.url))r.sources.unshift({label:'Annual report · p. '+a.page+' (reviewed source)',url:a.url});}
+
+// Human maintainer confirmed the eight current median figures on 2026-12-18.
+// This records figure verification, not an audit of payroll or all historical values.
+const manualApprovals={
+  "Clas Ohlson": {
+    "date": "2026-12-18",
+    "period": "2025/26",
+    "ratio": 55,
+    "source": "https://mb.cision.com/Main/1116/4370483/4179926.pdf#page=81"
+  },
+  "Axfood": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 28,
+    "source": "https://mb.cision.com/Main/1306/4310375/3943712.pdf#page=83"
+  },
+  "H&M": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 90.4,
+    "source": "https://hmgroup.com/wp-content/uploads/2026/03/HM-Group-Annual-and-Sustainability-Report-2025.pdf#page=53"
+  },
+  "Lindex": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 17.81,
+    "source": "https://oam.fi/cns-web/oam/viewAttachment.action?messageAttachmentId=339312#page=112"
+  },
+  "Boozt": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 29,
+    "source": "https://storage.mfn.se/dfadd7c7-d227-4293-b084-99295099a7a2/uk-boozt-annual-report-2025.pdf#page=65"
+  },
+  "Byggmax": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 24,
+    "source": "https://om.byggmax.se/sites/byggmax/files/pr/202603302514-1.pdf?ts=1774968856#page=57"
+  },
+  "Ellos Group": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 11.8,
+    "source": "https://www.ellosgroup.com/sites/ellos-group/files/pr/202604159253-2.pdf?ts=1776322165#page=64"
+  },
+  "Thule": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 34,
+    "source": "https://www.thulegroup.com/sites/thulegroup/files/pr/20260414-20843e5a-a811-4133-8363-2953374c1f64-1.pdf#page=121"
+  }
+};
+for(const r of data){const a=manualApprovals[r.name];if(a&&a.period===r.year&&a.ratio===r.ratio&&a.source===r.review?.url)r.manualReview=a;}
+data.find(r=>r.name==='Clas Ohlson').sources.push(...[{"label":"Annual report 2024/25 · historical research, no ratio verified","url":"https://about.clasohlson.com/files/documents/2025-en-clas-ohlson-annual-and-sustainability-report-2024-2025.pdf"},{"label":"Annual report 2023/24 · historical research, no ratio verified","url":"https://about.clasohlson.com/files/documents/2024-en-clas-ohlson-annual--sustainability-report-2023_24.pdf"},{"label":"Issuer announcement · first CSRD report, 2025/26","url":"https://news.cision.com/clas-ohlson/r/clas-ohlson-publishes-annual-report-for-2025-26%2Cc4370483"}]);

@@ -1,6 +1,6 @@
 # Source review — 2026-12-18
 
-The eight published median-based ratios were checked against company-issued report text. All matched. This was not an independent payroll audit; PDF page images could not be retrieved for visual checking. Source references and facts only; no report copies are stored.
+The eight published median-based ratios were checked against company-issued report text. All matched. This was not an independent payroll audit; AI PDF page images could not be retrieved for visual checking. On 2026-12-18 the human maintainer confirmed manually checking all eight current median ratios against the reports. This confirmation does not cover the separate mean ratio or historical comparison figures. Source references and facts only; no report copies are stored.
 
 | Reporting entity | Period | Ratio | Report page |
 |---|---|---:|---|
@@ -25,3 +25,7 @@ The eight published median-based ratios were checked against company-issued repo
 - **Thule:** CEO / median remuneration of all other employees at year-end. Includes pensions and incentives; excludes benefits in kind. Production bonuses are estimated in the report.
 
 No numerical changes were required. Axfood and Lindex historical ratios remain flagged as methodology breaks. No conclusion about company intent, legality or overall ethics is drawn from these figures.
+
+## Historical source leads
+
+Clas Ohlson states that 2025/26 was its first CSRD report. Earlier reports have been linked on the company profile; no comparable ratio has been verified for those periods. Absence of a figure has not been independently established by a full search of both PDFs.
