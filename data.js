@@ -4135,3 +4135,131 @@ Object.assign(data.find(r=>r.id==='volvo-cars'),{
     "The group conducts direct consumer retail through Volvo Car Retail, among others. Annual report p. 185 reports a group median ratio; definition on p. 188. Human verification pending. Independent dealers are separate employers."
   ]
 });
+
+// Maintainer verified Volvo Cars; two additional Swedish consumer retail groups.
+Object.assign(data.find(r=>r.id==='volvo-cars'),{
+  "type": "reported",
+  "ratio": 96,
+  "status": "reported",
+  "note": [
+    "Högst betald / median total årsersättning för övriga anställda i koncernen. Grundlön, fasta tillägg, rörliga ersättningar, förmåner, pensioner och incitament ingår enligt definitionen på s. 188. Heltidsjustering av just kvoten anges inte uttryckligen. Fristående återförsäljare är egna arbetsgivare.",
+    "Highest paid / median annual total remuneration of other group employees. Includes base salary, fixed allowances, variable compensation, benefits, pensions and incentives under the definition on p. 188. Full-time adjustment of the ratio itself is not explicit. Independent dealers are separate employers."
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 75
+    },
+    {
+      "year": "2025",
+      "ratio": 96
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "2024 års jämförelsetal enligt 2025 års rapport; separat historisk metodkontroll återstår.",
+    "2024 comparative as reported in 2025; separate historical methodology review pending."
+  ],
+  "review": {
+    "date": "2026-12-19",
+    "page": "185, 188",
+    "method": "report-text",
+    "url": "https://docs.publicnow.com/viewDoc?filename=3822%5CEXT%5C9D6236CCE2D3D2998B7A8E2910D398DB4E412204_4596DB6AFDAE23598FCD08944A37E81714899690.PDF#page=185"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 96,
+    "source": "https://docs.publicnow.com/viewDoc?filename=3822%5CEXT%5C9D6236CCE2D3D2998B7A8E2910D398DB4E412204_4596DB6AFDAE23598FCD08944A37E81714899690.PDF#page=185"
+  }
+});
+data.push(...[
+  {
+    "name": "Volkswagen Group",
+    "id": "volkswagen-group",
+    "alias": "Din Bil",
+    "cat": "auto",
+    "scope": "Volkswagen AG · global manufacturing and retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen bedriver svensk konsumenthandel genom Din Bil, via Porsche Holding Salzburg. Årsrapporten anger en ungefärlig koncernkvot enligt ESRS S1-16; medianen uppskattas med bolagens lönenivåer och lönefördelningar. Manuell kontroll och bedömning av jämförbarhet återstår. Fristående återförsäljare är egna arbetsgivare.",
+      "The group conducts Swedish consumer retail through Din Bil, via Porsche Holding Salzburg. The annual report provides an approximate group ratio under ESRS S1-16; the median is estimated using company pay levels and distributions. Human verification and comparability review pending. Independent dealers are separate employers."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · pay gaps and annual total gross remuneration",
+        "url": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/employees-and-non-employees.html"
+      },
+      {
+        "label": "Din Bil · group ownership",
+        "url": "https://dinbil.se/vilka-ar-dinbil"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Din Bil"
+        ],
+        "url": "https://dinbil.se/vilka-ar-dinbil"
+      }
+    ]
+  },
+  {
+    "name": "VAROPreem",
+    "id": "varopreem",
+    "alias": "Preem",
+    "cat": "auto",
+    "scope": "VAROPreem · energy and retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "VARO slutförde förvärvet av Preem i januari 2026. Preems svenska stationsnät betjänar privat- och företagskunder. Många bemannade stationer drivs av fristående franchisetagare. Ingen jämförbar koncernmediankvot hittad i tillgänglig rapporttext för 2025; fortsatt under granskning.",
+      "VARO completed its acquisition of Preem in January 2026. Preem's Swedish stations serve private and business customers. Many staffed stations are operated by independent franchisees. No comparable group median ratio found in available 2025 report text; remains under review."
+    ],
+    "sources": [
+      {
+        "label": "Annual corporate report 2025",
+        "url": "https://www.varopreem.com/media/upudf50v/varopreem-annual-corporate-report-2025_navi.pdf"
+      },
+      {
+        "label": "VAROPreem · brand portfolio",
+        "url": "https://www.varopreem.com/en/about-us/our-brand-portfolio/"
+      },
+      {
+        "label": "VAROPreem · acquisition completed",
+        "url": "https://www.varopreem.com/en/news/articles/varo-completes-acquisition-of-preem-and-creates-varopreem-delivering-its-2022-transformation-strategy-ahead-of-schedule/"
+      },
+      {
+        "label": "Preem · franchise structure, p. 1",
+        "url": "https://www.varopreem.com/media/2fobbylg/preems-privacy-policy-private-customers.pdf#page=1"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Preem"
+        ],
+        "url": "https://www.varopreem.com/en/about-us/our-brand-portfolio/"
+      }
+    ]
+  }
+]);

@@ -1826,7 +1826,7 @@
     "name": "Volvo Cars",
     "scope": "Volvo Car AB · global manufacturing and retail group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual and sustainability report 2025 · remuneration metrics, p. 185",
@@ -1899,6 +1899,54 @@
       {
         "label": "Financial reports",
         "url": "https://hedinmobilitygroup.com/financial"
+      }
+    ]
+  },
+  {
+    "name": "Volkswagen Group",
+    "scope": "Volkswagen AG · global manufacturing and retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · pay gaps and annual total gross remuneration",
+        "url": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/employees-and-non-employees.html"
+      },
+      {
+        "label": "Din Bil · group ownership",
+        "url": "https://dinbil.se/vilka-ar-dinbil"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://dinbil.se/vilka-ar-dinbil"
+      }
+    ]
+  },
+  {
+    "name": "VAROPreem",
+    "scope": "VAROPreem · energy and retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual corporate report 2025",
+        "url": "https://www.varopreem.com/media/upudf50v/varopreem-annual-corporate-report-2025_navi.pdf"
+      },
+      {
+        "label": "VAROPreem · brand portfolio",
+        "url": "https://www.varopreem.com/en/about-us/our-brand-portfolio/"
+      },
+      {
+        "label": "VAROPreem · acquisition completed",
+        "url": "https://www.varopreem.com/en/news/articles/varo-completes-acquisition-of-preem-and-creates-varopreem-delivering-its-2022-transformation-strategy-ahead-of-schedule/"
+      },
+      {
+        "label": "Preem · franchise structure, p. 1",
+        "url": "https://www.varopreem.com/media/2fobbylg/preems-privacy-policy-private-customers.pdf#page=1"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.varopreem.com/en/about-us/our-brand-portfolio/"
       }
     ]
   }
