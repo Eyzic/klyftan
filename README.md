@@ -16,7 +16,7 @@ Projektet är oberoende, icke-kommersiellt och reklamfritt.
 
 ## Metod
 
-Klyftan utgår från bolagens redovisade kvot mellan den högst betalda personens årliga totala ersättning och medianersättningen för övriga anställda. Måttet definieras i [ESRS S1-16, punkt 97 b, i EU:s förordning 2023/2772](https://eur-lex.europa.eu/eli/reg_del/2023/2772/oj/swe), en del av regelverket för hållbarhetsrapportering (CSRD).
+Klyftan utgår från bolagens redovisade kvot mellan den högst betalda personens årliga totala ersättning och medianersättningen för övriga anställda. Måttet definieras i [ESRS S1-16, punkt 97 b, i EU:s förordning 2023/2772](https://eur-lex.europa.eu/eli/reg_del/2023/2772/oj/swe) och i [reviderade ESRS S1-15, punkt 41 b, i EU:s förordning 2026/1563](https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj/swe), en del av regelverket för hållbarhetsrapportering (CSRD). Reviderade ESRS får tillämpas i förtid för räkenskapsår som börjar 2026 och gäller berörda företag för räkenskapsår som börjar den 1 januari 2027 eller senare. Båda beteckningarna används i vår källsökning.
 
 - Inga egna uppskattningar av ersättningskvoter.
 - Genomsnittsbaserade kvoter visas utan färgklassning.

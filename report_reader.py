@@ -14,6 +14,8 @@ MAX_REPORTS=75
 MAX_PER_COMPANY=5
 PATTERNS={
     'ESRS S1-16':r'\bS1\s*[-–−]\s*16\b',
+    'ESRS S1-15':r'\bS1\s*[-–−]\s*15\b',
+    '41(b)':r'\b41\s*(?:\(\s*b\s*\)|b\b)',
     '97(b)':r'\b97\s*(?:\(\s*b\s*\)|b\b)',
     'ersättningskvot':r'ersättnings(?:kvot|grad)|total\s+remuneration\s+ratio|annual\s+total\s+compensation\s+ratio',
     'högst betald':r'highest[\s-]+paid|högst\s+betald',
@@ -44,7 +46,7 @@ def analyze_pages(pages):
                     n=n.strip()
                     if not PERIOD.fullmatch(n) and n not in nums:
                         nums.append(n)
-        score=5*direct+3*('medianersättning' in tags)+2*('ESRS S1-16' in tags)+2*bool(nums)+int(omission)
+        score=5*direct+3*('medianersättning' in tags)+2*bool(set(tags)&{'ESRS S1-16','ESRS S1-15'})+2*bool(nums)+int(omission)
         hits.append({'page':page,'terms':tags,'nearby_numbers':nums[:10],'possible_omission':omission,'score':score})
     return sorted(hits,key=lambda h:(-h['score'],h['page']))[:3]
 

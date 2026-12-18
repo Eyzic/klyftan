@@ -46,6 +46,19 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(result['events'][0]['kind'],'report_finding')
         self.assertIn('#page=2',make_body(result['events'],set()))
         self.assertEqual(review_candidates({'events':[lead]},lambda u:[],0)['events'],[])
+    def test_both_esrs_versions(self):
+        pages=[
+            'ESRS S1-16 97(b) Total remuneration ratio 13.2',
+            'ESRS S1-15 41(b) Annual total remuneration ratio 14.1',
+            'ESRS S1-16 Discrimination and human rights incidents 3',
+            'ESRS S1-15 Work-life balance',
+            'ESRS S1-15 41(b) contents',
+            'GRI 2-21 CEO pay ratio 12.5'
+        ]
+        hits=analyze_pages(pages)
+        self.assertEqual({h['page'] for h in hits},{1,2,6})
+        self.assertIn('41(b)',next(h for h in hits if h['page']==2)['terms'])
+        self.assertIn('97(b)',next(h for h in hits if h['page']==1)['terms'])
     def test_status_aware(self):
         url='https://example.com/annual-report-2025.pdf'
         rows=[{'name':'A','year':'2025','status':'reported','sources':[{'label':'Annual report 2025','url':url}]},{'name':'B','year':'2025','status':'ambiguous','sources':[{'label':'Annual report 2025','url':url}]}]
