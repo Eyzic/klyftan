@@ -2948,3 +2948,258 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Maintainer verified Nike; add six relevant consumer groups with no approved comparable ratio.
+Object.assign(data.find(r=>r.id==='nike'),{
+  "type": "reported",
+  "ratio": 746,
+  "ratingExcluded": true,
+  "status": "incomparable",
+  "note": [
+    "Bolagsredovisad global VD/mediankvot enligt amerikanska SEC-regler: 746:1. VD 36 340 876 USD; medianperson 48 695 USD. Medianpersonen identifierades 2025 och återanvändes 2026; timanställdas ersättning beräknades från schemalagd arbetstid. Ingen generell heltidsomräkning. Ingen färgklassning på grund av metodskillnader, inte för att medianpersonen arbetar i Storbritannien.",
+    "Company-reported global CEO-to-median ratio under US SEC rules: 746:1. CEO USD 36,340,876; median employee USD 48,695. Median employee identified in 2025 and reused in 2026; hourly workers' compensation was based on scheduled hours. No general full-time adjustment. No colour rating because of methodology differences, not because the median employee works in the UK."
+  ],
+  "sources": [
+    {
+      "label": "2026 proxy statement · CEO pay ratio, pp. 55–56",
+      "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm"
+    },
+    {
+      "label": "Nike · Swedish retail stores",
+      "url": "https://www.nike.com/se/en/retail/directory/sweden"
+    }
+  ],
+  "history": [
+    {
+      "year": "2026",
+      "ratio": 746
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "CEO Pay Ratio, pp. 55–56",
+    "method": "report-text",
+    "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2026",
+    "ratio": 746,
+    "source": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm"
+  }
+});
+data.push(...[
+  {
+    "name": "Apple",
+    "id": "apple",
+    "cat": "electronics",
+    "scope": "Apple Inc. · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Global VD/mediankvot enligt amerikanska SEC-regler finns i proxyrapporten; manuell kontroll och bedömning av jämförbarhet återstår. Egna svenska butiker och direktförsäljning online.",
+      "Global CEO-to-median ratio under US SEC rules appears in the proxy statement; maintainer verification and comparability review pending. Own Swedish stores and direct online sales."
+    ],
+    "sources": [
+      {
+        "label": "2026 proxy statement · CEO Pay Ratio 2025, printed p. 62",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl_courtesy-pdf.pdf#page=64"
+      },
+      {
+        "label": "SEC filing · 2026 proxy statement",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm"
+      },
+      {
+        "label": "Apple Store · Sweden",
+        "url": "https://www.apple.com/se/retail/storelist/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Musti Group",
+    "id": "musti-group",
+    "cat": "other",
+    "scope": "Musti Group Oyj · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notDisclosed",
+    "note": [
+      "S1-16: uppgifter om ersättningskvot saknas för 2025. En ny HR-systemfunktion ska färdigställas 2026 för att möjliggöra rapportering. Ingen kvot eller färgklassning.",
+      "S1-16: remuneration ratio data unavailable for 2025. A new HR system feature is to be completed in 2026 to enable reporting. No ratio or colour rating."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, PDF p. 92",
+        "url": "https://www.mustigroup.com/wp-content/uploads/2026/03/Musti-Group-Annual-Report-2025.pdf#page=92"
+      },
+      {
+        "label": "Musti Group · stores and brands",
+        "url": "https://www.mustigroup.com/our-stores/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Arken Zoo · VetZoo",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Arken Zoo",
+          "VetZoo"
+        ],
+        "url": "https://www.mustigroup.com/our-stores/"
+      }
+    ]
+  },
+  {
+    "name": "Kid",
+    "id": "kid",
+    "cat": "home",
+    "scope": "Kid ASA · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notMaterial",
+    "note": [
+      "ESRS S1-16 97(b) klassas som ej väsentlig i årsrapportens tabell på s. 85. Ingen aktuell mediankvot verifierad.",
+      "ESRS S1-16 97(b) is designated not material in the annual report table on p. 85. No current median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · ESRS datapoints, p. 85",
+        "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/04/08/670165_Kid%20ASA%20-%20Annual%20Report%202025.pdf#page=85"
+      },
+      {
+        "label": "Kid · reports and brands",
+        "url": "https://investor.kid.no/reports-and-presentations/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Hemtex · Kid Interior",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Hemtex",
+          "Kid Interior"
+        ],
+        "url": "https://investor.kid.no/reports-and-presentations/"
+      }
+    ]
+  },
+  {
+    "name": "Europris",
+    "id": "europris",
+    "cat": "home",
+    "scope": "Europris ASA · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notDisclosed",
+    "note": [
+      "2025 års rapport anger att S1-16 tagits bort efter översyn av väsentlighetsbedömningen. Ingen aktuell mediankvot verifierad.",
+      "The 2025 report states that S1-16 was removed following a review of the materiality assessment. No current median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · own workforce, p. 71",
+        "url": "https://s21.q4cdn.com/815767348/files/doc_financials/2025/ar/Europris-ASA-Annual-report-2025.pdf#page=71"
+      },
+      {
+        "label": "Europris · annual report 2025",
+        "url": "https://s21.q4cdn.com/815767348/files/doc_financials/2025/ar/Europris-ASA-Annual-report-2025.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ÖoB",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ÖoB"
+        ],
+        "url": "https://s21.q4cdn.com/815767348/files/doc_financials/2025/ar/Europris-ASA-Annual-report-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Flügger",
+    "id": "flugger",
+    "cat": "home",
+    "scope": "Flügger group A/S · group",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Årsrapporten s. 35 anger att bolaget inte längre omfattas av CSRD-kraven från 2025/26. Ingen aktuell jämförbar mediankvot verifierad; äldre rapporter kvarstår för granskning.",
+      "Annual report p. 35 states that the company is no longer subject to CSRD reporting from 2025/26. No current comparable median ratio verified; older reports remain to be reviewed."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025/26 · reporting basis, p. 35",
+        "url": "https://www.flugger.com/wp-content/uploads/2026/07/Flugger-arsrapport-2025-26-1.pdf#page=35"
+      },
+      {
+        "label": "Flügger · annual report archive",
+        "url": "https://www.flugger.com/en/investor_eng/reports/"
+      },
+      {
+        "label": "Flügger · Swedish stores",
+        "url": "https://www.flugger.se/kontakt/hitta-butik/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "HelloFresh",
+    "id": "hellofresh",
+    "cat": "food",
+    "scope": "HelloFresh SE · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Årsrapportens hållbarhetsdel lokaliserad. Ingen jämförbar mediankvot hittad i tillgänglig rapporttext. Fortsatt under granskning.",
+      "Annual report sustainability section located. No comparable median ratio found in available report text. Remains under review."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · non-financial report",
+        "url": "https://www.moreir.de/media/document/9cffaffe-61ae-468c-b5df-9ad9e13f1df4/assets/Annual_Report_2025.pdf?disposition=inline"
+      },
+      {
+        "label": "HelloFresh · Sweden",
+        "url": "https://www.hellofresh.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

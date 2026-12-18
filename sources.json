@@ -1278,10 +1278,10 @@
     "name": "Nike",
     "scope": "NIKE, Inc. · global group",
     "year": "2026",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
-        "label": "2026 proxy statement · CEO pay ratio, p. 55",
+        "label": "2026 proxy statement · CEO pay ratio, pp. 55–56",
         "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm"
       },
       {
@@ -1355,6 +1355,122 @@
       {
         "label": "Swatch · Stockholm store",
         "url": "https://www.swatch.com/en-en/storedetails?sid=R552328"
+      }
+    ]
+  },
+  {
+    "name": "Apple",
+    "scope": "Apple Inc. · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "2026 proxy statement · CEO Pay Ratio 2025, printed p. 62",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl_courtesy-pdf.pdf#page=64"
+      },
+      {
+        "label": "SEC filing · 2026 proxy statement",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm"
+      },
+      {
+        "label": "Apple Store · Sweden",
+        "url": "https://www.apple.com/se/retail/storelist/"
+      }
+    ]
+  },
+  {
+    "name": "Musti Group",
+    "scope": "Musti Group Oyj · group",
+    "year": "2025",
+    "status": "notDisclosed",
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, PDF p. 92",
+        "url": "https://www.mustigroup.com/wp-content/uploads/2026/03/Musti-Group-Annual-Report-2025.pdf#page=92"
+      },
+      {
+        "label": "Musti Group · stores and brands",
+        "url": "https://www.mustigroup.com/our-stores/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.mustigroup.com/our-stores/"
+      }
+    ]
+  },
+  {
+    "name": "Kid",
+    "scope": "Kid ASA · group",
+    "year": "2025",
+    "status": "notMaterial",
+    "sources": [
+      {
+        "label": "Annual report 2025 · ESRS datapoints, p. 85",
+        "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/04/08/670165_Kid%20ASA%20-%20Annual%20Report%202025.pdf#page=85"
+      },
+      {
+        "label": "Kid · reports and brands",
+        "url": "https://investor.kid.no/reports-and-presentations/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://investor.kid.no/reports-and-presentations/"
+      }
+    ]
+  },
+  {
+    "name": "Europris",
+    "scope": "Europris ASA · group",
+    "year": "2025",
+    "status": "notDisclosed",
+    "sources": [
+      {
+        "label": "Annual report 2025 · own workforce, p. 71",
+        "url": "https://s21.q4cdn.com/815767348/files/doc_financials/2025/ar/Europris-ASA-Annual-report-2025.pdf#page=71"
+      },
+      {
+        "label": "Europris · annual report 2025",
+        "url": "https://s21.q4cdn.com/815767348/files/doc_financials/2025/ar/Europris-ASA-Annual-report-2025.pdf"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://s21.q4cdn.com/815767348/files/doc_financials/2025/ar/Europris-ASA-Annual-report-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Flügger",
+    "scope": "Flügger group A/S · group",
+    "year": "2025/26",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025/26 · reporting basis, p. 35",
+        "url": "https://www.flugger.com/wp-content/uploads/2026/07/Flugger-arsrapport-2025-26-1.pdf#page=35"
+      },
+      {
+        "label": "Flügger · annual report archive",
+        "url": "https://www.flugger.com/en/investor_eng/reports/"
+      },
+      {
+        "label": "Flügger · Swedish stores",
+        "url": "https://www.flugger.se/kontakt/hitta-butik/"
+      }
+    ]
+  },
+  {
+    "name": "HelloFresh",
+    "scope": "HelloFresh SE · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · non-financial report",
+        "url": "https://www.moreir.de/media/document/9cffaffe-61ae-468c-b5df-9ad9e13f1df4/assets/Annual_Report_2025.pdf?disposition=inline"
+      },
+      {
+        "label": "HelloFresh · Sweden",
+        "url": "https://www.hellofresh.se/"
       }
     ]
   }
