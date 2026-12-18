@@ -6,3 +6,9 @@ private/
 monitor-state.json
 review-queue.json
 _site/
+
+reports-queue.json
+companies-queue.json
+queues/
+.env
+.env.*

@@ -58,7 +58,7 @@ Registret finns i `data.js`. Aktuella mediankvoter måste motsvara en manuell go
 ```sh
 node sync-sources.js
 node validate-launch.js --publish
-python -m unittest test_monitor.py
+python -m unittest test_monitor.py test_editorial.py
 node build-site.js
 node smoke-test.js
 ```
@@ -72,6 +72,8 @@ Webbläsartesterna kräver Chrome. Ange `CHROME_BIN` vid behov. Bygget bäddar i
 - Publicera via GitHub Actions med `launchApproved: true` i `site-config.js`.
 - Granska resultatet från **Publish Klyftan** innan ändringen betraktas som publicerad.
 
-**Weekly public source check** körs på måndagar 06.17 UTC. Den upptäcker ändringar i kända källor och länkfel, inte alla nya rapporter. Endast metadata och kontrollsummor sparas. Rapportinnehåll arkiveras inte och kvoter uppdateras aldrig automatiskt. Granska rapportarkiv och kör vid behov arbetsflödet manuellt.
+**Weekly public source check** körs på måndagar 06.17 UTC. Två uppgifter kontrollerar kända källor och hittar nya rapportlänkar på kända publiceringssidor. En sammanställning skapar vid behov ett GitHub-ärende med nya granskningsförslag, tilldelat projektets ansvariga. Tidigare automatiska ärenden används för att undvika dubbletter. Baslinjer och vanliga HTML-ändringar genererar inte ärenden. Rapportinnehåll arkiveras inte och kvoter uppdateras aldrig automatiskt. Rapportupptäckten är inte en heltäckande webbsökning; fler rapportarkiv behöver läggas till efter hand. Kör arbetsflödet manuellt för att testa.
+
+Företagsupptäckt via SCB är planerad som en separat uppgift. API-åtkomst och teknisk kontroll återstår. Använd aldrig en API-nyckel i kod, ärenden eller loggar. SCB-uppgifter ska källanges och personuppgifter uteslutas.
 
 Bidrag omfattas av projektets [AGPL-3.0-licens](LICENSE) i den mån bidragsgivaren har rätt att licensiera dem. Tredje parts material omfattas inte.

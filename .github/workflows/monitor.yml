@@ -5,8 +5,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: weekly-editorial-review
+  cancel-in-progress: false
 jobs:
-  monitor:
+  integrity:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -19,6 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m unittest test_monitor.py
       - run: python monitor.py
       - uses: actions/cache/save@v4
         with:
@@ -26,16 +30,39 @@ jobs:
           key: source-monitor-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         with:
-          name: editorial-review-queue
+          name: integrity-queue
           path: review-queue.json
-      - name: Summarize review leads
-        run: |
-          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json
-          from collections import Counter
-          data = json.load(open('review-queue.json'))
-          print('## Public source review leads')
-          for kind, count in Counter(e['kind'] for e in data['events']).items():
-              print(f'- {kind}: {count}')
-          print('Download the editorial-review-queue artifact. Ratings are unchanged.')
-          PY
+          retention-days: 7
+  reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest test_editorial.py
+      - run: python discover_reports.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reports-queue
+          path: reports-queue.json
+          retention-days: 7
+  review:
+    if: ${{ always() && !cancelled() && (needs.integrity.result == 'success' || needs.reports.result == 'success') }}
+    needs: [integrity, reports]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: '*-queue'
+          path: queues
+      - run: python -m unittest test_editorial.py
+      - name: Create editorial review issue if needed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python editorial_review.py
