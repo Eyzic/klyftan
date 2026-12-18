@@ -997,5 +997,57 @@
         "url": "https://www.kesko.fi/en/media/news-and-releases/news/2023/kesko-sweden-to-concentrate-its-building-and-home-improvement-trade-operations-under-the-k-bygg-chain/"
       }
     ]
+  },
+  {
+    "name": "Lars Larsen Group",
+    "scope": "Lars Larsen Group · group (Denmark)",
+    "year": "2025/26",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Lars Larsen Group · annual report 2025/26 publication",
+        "url": "https://www.larslarsengroup.com/en/my-news-desk/lars-larsen-group-delivers-record-revenue-and-record-profit-for-fy26-3488558"
+      },
+      {
+        "label": "JYSK · data transparency and CSRD reporting",
+        "url": "https://www.jysk.com/data-transparency"
+      },
+      {
+        "label": "Lars Larsen Group · annual report 2024/25, pp. 50–51",
+        "url": "https://www.larslarsengroup.com/download/2539892#page=27"
+      },
+      {
+        "label": "JYSK · annual reports",
+        "url": "https://jysk.com/index.php/annual-report"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.larslarsengroup.com/en/my-news-desk/lars-larsen-group-delivers-record-revenue-and-record-profit-for-fy26-3488558"
+      }
+    ]
+  },
+  {
+    "name": "Varner",
+    "scope": "Varner Group · Norway and other Nordic markets",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Varner · Sustainability Report 2025 (PDF)",
+        "url": "https://varner.com/globalassets/sustainability/sustainability/sustainability-report/varner-sustainability-report-2025-komprimert.pdf"
+      },
+      {
+        "label": "Varner · brands and operations",
+        "url": "https://varner.com/en/about-us/"
+      },
+      {
+        "label": "Varner · sustainability and report archive",
+        "url": "https://varner.com/en/sustainability/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://varner.com/en/about-us/"
+      }
+    ]
   }
 ]

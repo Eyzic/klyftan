@@ -1962,3 +1962,103 @@ Object.assign(data.find(r=>r.name==='Systembolaget'),{"year":"2025","status":"no
 data.find(r=>r.name==='Systembolaget').sources.unshift({"label":"Responsibility report 2025 · S1-16 97(b), p. 114","url":"https://www.omsystembolaget.se/globalassets/pdf/ansvarsredovisning/ansvarsredovisning_utskriftsversion_2025.pdf#page=114"});
 
 data.find(r=>r.name==='Bokusgruppen').sources.push({"label":"Annual and sustainability report 2025 · p. 92 (CEO remuneration cross-check)","url":"https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf#page=92"});
+
+// Relevant consumer retailers; no verified median ratio yet.
+data.push(...[
+  {
+    "name": "Lars Larsen Group",
+    "id": "lars-larsen-group",
+    "cat": "home",
+    "alias": "JYSK",
+    "scope": "Lars Larsen Group · group (Denmark)",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "JYSK anger att CSRD-rapportering inleds 2027 via moderbolaget Lars Larsen Group. Koncernens årsredovisning 2024/25 anger FY28 (2027/28). Ingen jämförbar mediankvot verifierad; framtida rapportering garanterar inte att måttet redovisas.",
+      "JYSK states that CSRD reporting begins in 2027 through its parent Lars Larsen Group. The group's 2024/25 annual report specifies FY28 (2027/28). No comparable median ratio verified; future reporting does not guarantee disclosure of the metric."
+    ],
+    "sources": [
+      {
+        "label": "Lars Larsen Group · annual report 2025/26 publication",
+        "url": "https://www.larslarsengroup.com/en/my-news-desk/lars-larsen-group-delivers-record-revenue-and-record-profit-for-fy26-3488558"
+      },
+      {
+        "label": "JYSK · data transparency and CSRD reporting",
+        "url": "https://www.jysk.com/data-transparency"
+      },
+      {
+        "label": "Lars Larsen Group · annual report 2024/25, pp. 50–51",
+        "url": "https://www.larslarsengroup.com/download/2539892#page=27"
+      },
+      {
+        "label": "JYSK · annual reports",
+        "url": "https://jysk.com/index.php/annual-report"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter i urval",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "JYSK"
+        ],
+        "url": "https://www.larslarsengroup.com/en/my-news-desk/lars-larsen-group-delivers-record-revenue-and-record-profit-for-fy26-3488558"
+      }
+    ]
+  },
+  {
+    "name": "Varner",
+    "id": "varner",
+    "cat": "fashion",
+    "alias": "Dressmann · Dressmann XL · Cubus · Bik Bok · Carlings · Volt · Junkyard",
+    "scope": "Varner Group · Norway and other Nordic markets",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Hållbarhetsrapport 2025 lokaliserad. Projektansvarig har inte hittat en ersättningskvot; ingen jämförbar mediankvot verifierad. Uppgiften är fortsatt under granskning, inte ett konstaterande att bolaget saknar redovisning.",
+      "2025 sustainability report located. The project maintainer did not find a pay ratio; no comparable median ratio has been verified. This remains under review, not a finding that the company does not disclose the metric."
+    ],
+    "sources": [
+      {
+        "label": "Varner · Sustainability Report 2025 (PDF)",
+        "url": "https://varner.com/globalassets/sustainability/sustainability/sustainability-report/varner-sustainability-report-2025-komprimert.pdf"
+      },
+      {
+        "label": "Varner · brands and operations",
+        "url": "https://varner.com/en/about-us/"
+      },
+      {
+        "label": "Varner · sustainability and report archive",
+        "url": "https://varner.com/en/sustainability/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter i urval",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Dressmann",
+          "Dressmann XL",
+          "Cubus",
+          "Bik Bok",
+          "Carlings",
+          "Volt",
+          "Junkyard"
+        ],
+        "url": "https://varner.com/en/about-us/"
+      }
+    ]
+  }
+]);
