@@ -1,0 +1,41 @@
+name: Weekly public source check
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: monitor-state.json
+          key: source-monitor-${{ github.run_id }}
+          restore-keys: source-monitor-
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python monitor.py
+      - uses: actions/cache/save@v4
+        with:
+          path: monitor-state.json
+          key: source-monitor-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-review-queue
+          path: review-queue.json
+      - name: Summarize review leads
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from collections import Counter
+          data = json.load(open('review-queue.json'))
+          print('## Public source review leads')
+          for kind, count in Counter(e['kind'] for e in data['events']).items():
+              print(f'- {kind}: {count}')
+          print('Download the editorial-review-queue artifact. Ratings are unchanged.')
+          PY
