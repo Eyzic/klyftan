@@ -3508,3 +3508,351 @@ data.push(...[
     ]
   }
 ]);
+
+// Maintainer verified Levi Strauss; next consumer retail group batch.
+Object.assign(data.find(r=>r.id==='levi-strauss'),{
+  "type": "reported",
+  "ratio": 1004,
+  "ratingExcluded": true,
+  "status": "incomparable",
+  "note": [
+    "Bolagsredovisad global VD/mediankvot enligt amerikanska SEC-regler: 1 004:1. VD 16 145 173 USD; medianperson 16 077 USD. Medianpersonen arbetade deltid i USA. Urvalet bygger på beskattningsbar lön för anställda den 1 september 2025; ingen generell heltidsomräkning anges. Ingen färgklassning på grund av metodskillnader.",
+    "Company-reported global CEO-to-median ratio under US SEC rules: 1,004:1. CEO USD 16,145,173; median employee USD 16,077. The median employee worked part-time in the US. Selection used taxable wages of employees on 1 September 2025; no general full-time adjustment is stated. No colour rating because of methodology differences."
+  ],
+  "history": [
+    {
+      "year": "2025",
+      "ratio": 1004
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "58 (pay ratio)",
+    "method": "report-text",
+    "url": "https://www.sec.gov/Archives/edgar/data/94845/000130817926000050/levi_courtesy-pdf.pdf#page=58"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 1004,
+    "source": "https://www.sec.gov/Archives/edgar/data/94845/000130817926000050/levi_courtesy-pdf.pdf#page=58"
+  }
+});
+Object.assign(data.find(r=>r.id==='mq-marqet'),{
+  "note": [
+    "Projektansvarig har granskat tillgänglig rapportering utan att hitta en mediankvot. Årsredovisningens genomsnittliga lön är inte medianlön. Ingen jämförbar kvot verifierad; fortsatt under granskning.",
+    "The maintainer reviewed available reporting without finding a median ratio. Average salary in financial statements is not median pay. No comparable ratio verified; remains under review."
+  ]
+});
+data.push(...[
+  {
+    "name": "Adlibris",
+    "id": "adlibris",
+    "cat": "books",
+    "scope": "Adlibris AB · Bonnier-owned retail operations",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ingår i Bonnier. Bonniers bredare koncern omfattar även media och andra verksamheter. Ingen jämförbar mediankvot för Adlibris verifierad.",
+      "Part of Bonnier, whose wider group also includes media and other businesses. No comparable median ratio for Adlibris verified."
+    ],
+    "sources": [
+      {
+        "label": "Bonnier · financial reports 2025",
+        "url": "https://www.bonnier.com/en/financials/"
+      },
+      {
+        "label": "Bonnier · subsidiary sustainability work",
+        "url": "https://www.bonnier.com/hallbarhetsarbetet-i-bonniers-dotterbolag/"
+      },
+      {
+        "label": "Adlibris · climate reporting",
+        "url": "https://www.adlibris.com/sv/om-adlibris/adlibris-klimatarbete"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jollyroom",
+    "id": "jollyroom",
+    "cat": "home",
+    "scope": "Jollyroom Group AB · Nordic retail",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapport 2025 finns på bolagets webbplats men PDF-filen kunde inte läsas i denna granskning. Ingen jämförbar kvot verifierad.",
+      "2025 sustainability report listed on the company website, but the PDF could not be accessed in this review. No comparable ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Jollyroom · sustainability reports",
+        "url": "https://www.jollyroom.se/kundservice/vart-ansvar/hallbarhetsrapport"
+      },
+      {
+        "label": "Jollyroom · retail operations",
+        "url": "https://www.jollyroom.se/kundservice/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Felleskjøpet Agri",
+    "id": "felleskjopet-agri",
+    "cat": "home",
+    "scope": "Felleskjøpet Agri SA · group, including agricultural and consumer trade",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Granngården ingår i koncernen enligt årsrapporten s. 24. Sökning i tillgänglig rapporttext gav ingen träff på median; ingen jämförbar kvot verifierad.",
+      "Granngården is part of the group according to the annual report p. 24. Available report text returned no match for median; no comparable ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 24, group operations",
+        "url": "https://fka.felleskjopet.no/globalassets/medlem/arsrapporter/aarsrapport_felleskjoepet_2025.pdf#page=24"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://fka.felleskjopet.no/globalassets/medlem/arsrapporter/aarsrapport_felleskjoepet_2025.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Granngården",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Granngården"
+        ],
+        "url": "https://fka.felleskjopet.no/globalassets/medlem/arsrapporter/aarsrapport_felleskjoepet_2025.pdf#page=24"
+      }
+    ]
+  },
+  {
+    "name": "Inet",
+    "id": "inet",
+    "cat": "electronics",
+    "scope": "Inet Group AB · Creades-owned retail operations",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Creades är huvudägare. Inets rapportarkiv innehåller hållbarhetsrapport 2024; ingen jämförbar aktuell mediankvot verifierad. Ingen investmentbolagskvot tillskrivs Inet.",
+      "Creades is the majority owner. Inet's report archive contains the 2024 sustainability report; no comparable current median ratio verified. No investment-company ratio attributed to Inet."
+    ],
+    "sources": [
+      {
+        "label": "Inet · sustainability report archive",
+        "url": "https://www.inet.se/info/741/hallbarhetsrapporter"
+      },
+      {
+        "label": "Creades · Inet ownership and operations",
+        "url": "https://www.creades.se/innehav/inet"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Oda Group",
+    "id": "oda-group",
+    "cat": "food",
+    "scope": "Oda Group AS · Nordic online grocery group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Mathem ingår i Oda Group. Sökning i koncernens svenska hållbarhetsrapport 2025 gav ingen träff på median eller ersättningskvot; ingen jämförbar kvot verifierad.",
+      "Mathem is part of Oda Group. Searches of the group's Swedish 2025 sustainability report returned no match for median or remuneration ratio; no comparable ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Oda Group · annual and sustainability reports 2025",
+        "url": "https://oda.com/no/about/about-oda-group/"
+      },
+      {
+        "label": "Sustainability report 2025 · Swedish version (PDF)",
+        "url": "https://cdn.sanity.io/files/1teetjp9/production/251d5d114f66fafdab88de9a561b8cf15b4fd83a.pdf"
+      },
+      {
+        "label": "Mathem · company and reports",
+        "url": "https://www.mathem.se/se/about/vart-foretag/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Mathem",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Mathem"
+        ],
+        "url": "https://oda.com/no/about/about-oda-group/"
+      }
+    ]
+  },
+  {
+    "name": "Søstrene Grene",
+    "id": "sostrene-grene",
+    "cat": "home",
+    "scope": "Søstrene Grenes Holding ApS · group",
+    "year": "2024/25",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernrapporten 2024/25 omfattar inte alla franchisetagares verksamhet. Ingen jämförbar mediankvot verifierad; butikernas arbetsgivare kan vara fristående.",
+      "The 2024/25 group report does not include all franchisees' operations. No comparable median ratio verified; stores may have separate employers."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2024/25 · Danish filing",
+        "url": "https://regnskaber.cvrapi.dk/xhtml/82304153/amNsb3VkczovLzAzL2E2LzE2LzQ3LzljLzlkYWMtNGNiYS1hOWNjLTYzZjYyMTEzNWNhZg.pdf"
+      },
+      {
+        "label": "Søstrene Grene · responsibility",
+        "url": "https://sostrenegrene.com/en-gb/responsibility"
+      },
+      {
+        "label": "Swedish store operations · company press release",
+        "url": "https://press.sostrenegrene.com/en/corporate-news/soestrene-grene-opens-new-flagship-in-stockholm/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Flying Tiger Copenhagen",
+    "id": "flying-tiger-copenhagen",
+    "cat": "home",
+    "scope": "Flying Tiger Copenhagen · retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Årsrapport och hållbarhetsrapport 2025 annonseras på bolagets webbplats. Ingen jämförbar mediankvot verifierad; fullständig rapportkontroll återstår.",
+      "2025 annual and sustainability reports announced on the company website. No comparable median ratio verified; full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · company publication",
+        "url": "https://flyingtiger.com/sv-se/blogs/news/annual-report-2025"
+      },
+      {
+        "label": "Sustainability reports and policies",
+        "url": "https://flyingtiger.com/en-se/pages/sustainability"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Deichmann",
+    "id": "deichmann",
+    "cat": "fashion",
+    "scope": "Deichmann Group · footwear retail",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Svenska butiker och direktförsäljning online verifierade. Ingen jämförbar aktuell mediankvot eller fullständig aktuell koncernrapport verifierad.",
+      "Swedish stores and direct online sales confirmed. No comparable current median ratio or full current group report verified."
+    ],
+    "sources": [
+      {
+        "label": "Deichmann · Swedish retail operations",
+        "url": "https://www.deichmann-karriar.se/om-oss/"
+      },
+      {
+        "label": "Deichmann · Swedish consumer terms",
+        "url": "https://www.deichmann.com/sv-se/s/termsandconditions"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hunkemöller",
+    "id": "hunkemoller",
+    "cat": "fashion",
+    "scope": "Hunkemöller · retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapport 2025 s. 87 innehåller en redovisad mediankvot under S1-15. Manuell kontroll av originaluppgift och ersättningsdefinition återstår.",
+      "2025 sustainability report p. 87 contains a reported median ratio under S1-15. Human verification of original disclosure and remuneration definition pending."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · S1-15, p. 87",
+        "url": "https://eu-assets.contentstack.com/v3/assets/bltfd5061d1d103c767/blt9990699294481ad9/HKM-Sustainability-Report-2025.pdf#page=87"
+      },
+      {
+        "label": "Hunkemöller · Swedish stores",
+        "url": "https://www.hunkemoller.se/butik"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Polarn O. Pyret",
+    "id": "polarn-o-pyret",
+    "cat": "fashion",
+    "scope": "Polarn O. Pyret AB · group",
+    "year": "2024/25",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapporten omfattar Polarn O. Pyret AB och dotterbolag. Ägs av Procuritas; ingen mediankvot hittad i tillgänglig rapporttext.",
+      "Sustainability report covers Polarn O. Pyret AB and subsidiaries. Owned by Procuritas; no median ratio found in available report text."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2024/25 (PDF)",
+        "url": "https://www.polarnopyret.se/siteassets/sustainability/reports-policys/pop_sustainability_report_a4_2024-2025_lowres.pdf"
+      },
+      {
+        "label": "Procuritas · Polarn O. Pyret",
+        "url": "https://www.procuritas.com/companies/polarn-o-pyret"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

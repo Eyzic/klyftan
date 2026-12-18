@@ -1598,7 +1598,7 @@
     "name": "Levi Strauss & Co.",
     "scope": "Levi Strauss & Co. · global group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "2026 proxy statement · pay-ratio information, p. 58",
@@ -1615,6 +1615,186 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://locations.levi.com/sv-se/"
+      }
+    ]
+  },
+  {
+    "name": "Adlibris",
+    "scope": "Adlibris AB · Bonnier-owned retail operations",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Bonnier · financial reports 2025",
+        "url": "https://www.bonnier.com/en/financials/"
+      },
+      {
+        "label": "Bonnier · subsidiary sustainability work",
+        "url": "https://www.bonnier.com/hallbarhetsarbetet-i-bonniers-dotterbolag/"
+      },
+      {
+        "label": "Adlibris · climate reporting",
+        "url": "https://www.adlibris.com/sv/om-adlibris/adlibris-klimatarbete"
+      }
+    ]
+  },
+  {
+    "name": "Jollyroom",
+    "scope": "Jollyroom Group AB · Nordic retail",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Jollyroom · sustainability reports",
+        "url": "https://www.jollyroom.se/kundservice/vart-ansvar/hallbarhetsrapport"
+      },
+      {
+        "label": "Jollyroom · retail operations",
+        "url": "https://www.jollyroom.se/kundservice/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Felleskjøpet Agri",
+    "scope": "Felleskjøpet Agri SA · group, including agricultural and consumer trade",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 24, group operations",
+        "url": "https://fka.felleskjopet.no/globalassets/medlem/arsrapporter/aarsrapport_felleskjoepet_2025.pdf#page=24"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://fka.felleskjopet.no/globalassets/medlem/arsrapporter/aarsrapport_felleskjoepet_2025.pdf"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://fka.felleskjopet.no/globalassets/medlem/arsrapporter/aarsrapport_felleskjoepet_2025.pdf#page=24"
+      }
+    ]
+  },
+  {
+    "name": "Inet",
+    "scope": "Inet Group AB · Creades-owned retail operations",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Inet · sustainability report archive",
+        "url": "https://www.inet.se/info/741/hallbarhetsrapporter"
+      },
+      {
+        "label": "Creades · Inet ownership and operations",
+        "url": "https://www.creades.se/innehav/inet"
+      }
+    ]
+  },
+  {
+    "name": "Oda Group",
+    "scope": "Oda Group AS · Nordic online grocery group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Oda Group · annual and sustainability reports 2025",
+        "url": "https://oda.com/no/about/about-oda-group/"
+      },
+      {
+        "label": "Sustainability report 2025 · Swedish version (PDF)",
+        "url": "https://cdn.sanity.io/files/1teetjp9/production/251d5d114f66fafdab88de9a561b8cf15b4fd83a.pdf"
+      },
+      {
+        "label": "Mathem · company and reports",
+        "url": "https://www.mathem.se/se/about/vart-foretag/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://oda.com/no/about/about-oda-group/"
+      }
+    ]
+  },
+  {
+    "name": "Søstrene Grene",
+    "scope": "Søstrene Grenes Holding ApS · group",
+    "year": "2024/25",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2024/25 · Danish filing",
+        "url": "https://regnskaber.cvrapi.dk/xhtml/82304153/amNsb3VkczovLzAzL2E2LzE2LzQ3LzljLzlkYWMtNGNiYS1hOWNjLTYzZjYyMTEzNWNhZg.pdf"
+      },
+      {
+        "label": "Søstrene Grene · responsibility",
+        "url": "https://sostrenegrene.com/en-gb/responsibility"
+      },
+      {
+        "label": "Swedish store operations · company press release",
+        "url": "https://press.sostrenegrene.com/en/corporate-news/soestrene-grene-opens-new-flagship-in-stockholm/"
+      }
+    ]
+  },
+  {
+    "name": "Flying Tiger Copenhagen",
+    "scope": "Flying Tiger Copenhagen · retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · company publication",
+        "url": "https://flyingtiger.com/sv-se/blogs/news/annual-report-2025"
+      },
+      {
+        "label": "Sustainability reports and policies",
+        "url": "https://flyingtiger.com/en-se/pages/sustainability"
+      }
+    ]
+  },
+  {
+    "name": "Deichmann",
+    "scope": "Deichmann Group · footwear retail",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Deichmann · Swedish retail operations",
+        "url": "https://www.deichmann-karriar.se/om-oss/"
+      },
+      {
+        "label": "Deichmann · Swedish consumer terms",
+        "url": "https://www.deichmann.com/sv-se/s/termsandconditions"
+      }
+    ]
+  },
+  {
+    "name": "Hunkemöller",
+    "scope": "Hunkemöller · retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · S1-15, p. 87",
+        "url": "https://eu-assets.contentstack.com/v3/assets/bltfd5061d1d103c767/blt9990699294481ad9/HKM-Sustainability-Report-2025.pdf#page=87"
+      },
+      {
+        "label": "Hunkemöller · Swedish stores",
+        "url": "https://www.hunkemoller.se/butik"
+      }
+    ]
+  },
+  {
+    "name": "Polarn O. Pyret",
+    "scope": "Polarn O. Pyret AB · group",
+    "year": "2024/25",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Sustainability report 2024/25 (PDF)",
+        "url": "https://www.polarnopyret.se/siteassets/sustainability/reports-policys/pop_sustainability_report_a4_2024-2025_lowres.pdf"
+      },
+      {
+        "label": "Procuritas · Polarn O. Pyret",
+        "url": "https://www.procuritas.com/companies/polarn-o-pyret"
       }
     ]
   }
