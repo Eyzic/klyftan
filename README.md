@@ -8,6 +8,11 @@ Independent noncommercial consumer information project about disclosed pay ratio
 - No permanent report copies and no private archive. The monitor reads public source bytes in memory and stores hashes and link metadata only, not report contents. Respect applicable access and copying restrictions; no circumvention. Never commit or attach full reports, screenshots, personal information, confidential material or credentials. Public Git history and forks can retain deleted content. The ignore rules are a convenience, not a security guarantee.
 - Corrections and new public source links can be submitted via public GitHub Issues or pull requests. A GitHub account is required. Review before changing data; update `correction-log.js` for material corrections. Do not submit personal information or confidential documents. GitHub is a third-party service; a separate private channel may be needed for privacy or legal requests.
 
+## Sources and brand relationships
+- Prefer issuer websites, official regulatory filings, and issuer-authorized report distribution services. Public source links do not imply permission to redistribute documents. Do not rely on commercial filing aggregators for routine monitoring.
+- Brand relationships have separately cited sources and distinguish group businesses, private labels, affiliated stores and partial ownership. A group ratio is not a separate brand or franchisee ratio. The initial brand list is selective and checked on 2026-12-18.
+- Source migration does not change ratings or constitute a fresh audit of every report. Some PDF files could not be opened during this review; the issuer's publication pages are included as alternate access points.
+
 ## Deployment
 1. Review the dataset, publication responsibilities, copyright and privacy policy. The project is not exempt from law because it is noncommercial. The repository is public even if Pages is off.
 2. Set `launchApproved` to true in `site-config.js` after review. Run `node sync-sources.js`, `node validate-launch.js --publish` and `python -m unittest test_monitor.py`.

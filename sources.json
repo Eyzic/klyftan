@@ -5,12 +5,16 @@
     "year": "2025/26",
     "sources": [
       {
-        "label": "Annual report 2025/26 · S1-16, p. 81",
-        "url": "https://financialfilings.com/filings/clas-ohlson-ab/annual-report-esef/2026/69664699/"
+        "label": "Annual report 2025/26 · S1-16 (PDF)",
+        "url": "https://about.clasohlson.com/files/documents/co-annualreport-2526.pdf"
       },
       {
-        "label": "Clas Ohlson · original annual report PDF",
-        "url": "https://mb.cision.com/Main/1116/4370483/4179926.pdf"
+        "label": "Clas Ohlson · official report archive",
+        "url": "https://about.clasohlson.com/en/sustainability/reports_and_documents"
+      },
+      {
+        "label": "Brand relationship · Group brands and sales channels",
+        "url": "https://about.clasohlson.com/en/about_us/brands_and_sales_channels"
       }
     ]
   },
@@ -20,20 +24,36 @@
     "year": "2025",
     "sources": [
       {
-        "label": "Annual report 2025 · p. 83",
-        "url": "https://financialfilings.com/filings/axfood/annual-report-esef/2026/32536638/"
-      },
-      {
-        "label": "Axfood · Investor relations",
-        "url": "https://www.axfood.com/investors/"
-      },
-      {
-        "label": "Annual report 2024 · p. 79 (historical method)",
-        "url": "https://www.solberg.se/media/ialjspw3/axfood-asr-2024-en.pdf#page=79"
-      },
-      {
-        "label": "Axfood · original annual report PDF",
+        "label": "Annual report 2025 · p. 83 (PDF)",
         "url": "https://mb.cision.com/Main/1306/4310375/3943712.pdf#page=83"
+      },
+      {
+        "label": "Axfood · annual report 2025 publication",
+        "url": "https://www.axfood.com/newsroom/press-releases/2026/02/axfood-publishes-annual-and-sustainability-report-2025/"
+      },
+      {
+        "label": "Axfood · annual report 2024 publication (historical comparison, p. 79)",
+        "url": "https://www.axfood.com/newsroom/press-releases/2025/02/axfood-publishes-annual-and-sustainability-report-2024/"
+      },
+      {
+        "label": "Axfood · official annual report archive",
+        "url": "https://www.axfood.com/investors/reports-and-presentations/annual-reports/"
+      },
+      {
+        "label": "Brand relationship · Chains and operations",
+        "url": "https://www.axfood.se/om-axfood/bolagsfamilj/"
+      },
+      {
+        "label": "Brand relationship · Affiliated store concepts",
+        "url": "https://www.axfood.se/om-axfood/bolagsfamilj/"
+      },
+      {
+        "label": "Brand relationship · Part-owned businesses",
+        "url": "https://www.axfood.com/newsroom/press-releases/2026/02/axfood-publishes-annual-and-sustainability-report-2025/"
+      },
+      {
+        "label": "Brand relationship · Private-label products (selection)",
+        "url": "https://www.axfood.se/om-axfood/egna-varor/vara-varumarken/"
       }
     ]
   },
@@ -43,12 +63,16 @@
     "year": "2025",
     "sources": [
       {
-        "label": "Annual report 2025 · remuneration metrics",
-        "url": "https://financialfilings.com/filings/hm-hennes-mauritz/annual-report-esef/2026/33045500/"
+        "label": "Annual report 2025 · printed p. 102 (PDF)",
+        "url": "https://hmgroup.com/wp-content/uploads/2026/03/HM-Group-Annual-and-sustainability-report-2025.pdf#page=53"
       },
       {
-        "label": "H&M · original annual report PDF",
-        "url": "https://hmgroup.com/wp-content/uploads/2026/03/HM-Group-Annual-and-Sustainability-Report-2025.pdf"
+        "label": "H&M Group · annual report 2025 publication",
+        "url": "https://hmgroup.com/news/h-m-hennes-mauritz-ab-publishes-its-annual-and-sustainability-report-2025/"
+      },
+      {
+        "label": "Brand relationship · Group brands and businesses",
+        "url": "https://hmgroup.com/about-us/corporate-governance/company-management/"
       }
     ]
   },
@@ -58,12 +82,16 @@
     "year": "2025",
     "sources": [
       {
-        "label": "Annual report 2025 · S1-16",
-        "url": "https://financialfilings.com/filings/stockmann-oyj-abp/annual-report-esef/2026/32869586/"
+        "label": "Lindex Group · annual report 2025 · S1-16 (PDF)",
+        "url": "https://www.lindexgroup.com/wp-content/uploads/sites/5/2026/03/LindexGroup-Ar-2025.pdf"
       },
       {
-        "label": "Lindex · original annual report PDF",
-        "url": "https://mb.cision.com/Public/13644/4315503/a1eabdd00526f21b.pdf"
+        "label": "Lindex Group · official annual report archive (2025 and 2024)",
+        "url": "https://www.lindexgroup.com/en/investors/reports-and-publications/annual-reports-in-pdf-format/"
+      },
+      {
+        "label": "Brand relationship · Group businesses",
+        "url": "https://www.lindexgroup.com/en/lindex-group/information-about-the-group/"
       }
     ]
   },
@@ -73,12 +101,16 @@
     "year": "2025",
     "sources": [
       {
-        "label": "Annual report 2025 · pp. 65–66",
+        "label": "Annual report 2025 · pp. 65–66 (PDF)",
         "url": "https://storage.mfn.se/dfadd7c7-d227-4293-b084-99295099a7a2/uk-boozt-annual-report-2025.pdf#page=65"
       },
       {
-        "label": "CSRD Report Reviews · Boozt",
-        "url": "https://csrd.bwdstrategic.com/company/boozt"
+        "label": "Boozt Group · official reports and presentations",
+        "url": "https://www.booztgroup.com/reports-and-presentations"
+      },
+      {
+        "label": "Brand relationship · Group webstores",
+        "url": "https://www.booztgroup.com/whoweare"
       }
     ]
   },
@@ -88,12 +120,16 @@
     "year": "2025",
     "sources": [
       {
-        "label": "Annual report 2025 · remuneration, note 9, FTE count",
-        "url": "https://financialfilings.com/filings/lyko-group-a/annual-report/2026/72576723/"
+        "label": "Annual report 2025 · remuneration, note 9, FTE count (PDF)",
+        "url": "https://storage.mfn.se/b54fa2de-ec4f-42d5-8742-e335a44c673a/lyko-2025-eng-final.pdf"
       },
       {
-        "label": "Swedish annual report · CEO compensation",
-        "url": "https://financialfilings.com/filings/lyko-group-a/annual-report/2026/72576739/"
+        "label": "Lyko · annual report 2025 publication (Swedish and English reports)",
+        "url": "https://lyko.com/sv/om-lyko/investerare/finansiella-rapporter/lykos-ars---hallbarhetsredovisning-2025-har-publicerats"
+      },
+      {
+        "label": "Brand relationship · Own brands and concepts (selection)",
+        "url": "https://lyko.com/sv/om-lyko/investerare/finansiella-rapporter/lykos-ars---hallbarhetsredovisning-2025-har-publicerats"
       }
     ]
   },
@@ -107,7 +143,16 @@
     "name": "ICA Gruppen",
     "scope": "ICA Gruppen",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Brand relationship · Group businesses",
+        "url": "https://www.icagruppen.se/en/about-ica-gruppen/our-business/"
+      },
+      {
+        "label": "Brand relationship · Independently owned retail network",
+        "url": "https://www.icagruppen.se/om-ica-gruppen/var-verksamhet/vara-bolag/ica-sverige/"
+      }
+    ]
   },
   {
     "name": "Mio",
@@ -125,7 +170,12 @@
     "name": "Kappahl",
     "scope": "Kappahl",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Brand relationship · Group brands",
+        "url": "https://www.kappahl.com/en-us/om-kappahl-group/this-is-kappahl-group"
+      }
+    ]
   },
   {
     "name": "Coop Sverige",
@@ -137,7 +187,12 @@
     "name": "Apotek Hjärtat",
     "scope": "Swedish entity · ICA Gruppen",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Brand relationship · Parent group",
+        "url": "https://www.icagruppen.se/om-ica-gruppen/var-verksamhet/vara-bolag/apotek-hjartat/"
+      }
+    ]
   },
   {
     "name": "Cellbes",
@@ -149,7 +204,16 @@
     "name": "Bygghemma",
     "scope": "Swedish division · BHG Group",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Brand relationship · Parent group and fellow group retailers (selection)",
+        "url": "https://careers.wearebhg.com/"
+      },
+      {
+        "label": "Brand relationship · Group brand portfolio",
+        "url": "https://www.wearebhg.com/brands/"
+      }
+    ]
   },
   {
     "name": "IKEA Sverige",
@@ -185,7 +249,12 @@
     "name": "Kjell & Company",
     "scope": "Kjell & Company",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Brand relationship · Group and sister retailer",
+        "url": "https://kjellgroup.com/en/about-us/"
+      }
+    ]
   },
   {
     "name": "Apotea",
@@ -199,12 +268,20 @@
     "year": "2025",
     "sources": [
       {
-        "label": "Annual report 2025 · S1-16, p. 57",
-        "url": "https://financialfilings.com/filings/byggmax-group/annual-report/2026/33116284/"
+        "label": "Annual report 2025 · S1-16, p. 57 (PDF)",
+        "url": "https://om.byggmax.se/sites/byggmax/files/pr/202603302514-1.pdf?ts=1774968856#page=57"
       },
       {
-        "label": "Byggmax · original annual report PDF",
-        "url": "https://om.byggmax.se/sites/byggmax/files/pr/202603302514-1.pdf?ts=1774968856#page=57"
+        "label": "Byggmax · annual report 2025 publication",
+        "url": "https://om.byggmax.se/en/investors/financial-reports/byggmax-group-ab-publ-publishes-annual-and-sustainability-report-2025"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://om.byggmax.se/sites/byggmax/files/pr/202603302514-1.pdf?ts=1774968856#page=15"
+      },
+      {
+        "label": "Brand relationship · Group operations",
+        "url": "https://www.byggmax.se/"
       }
     ]
   }
