@@ -12,3 +12,5 @@ companies-queue.json
 queues/
 .env
 .env.*
+
+scb-openapi.json

@@ -14,6 +14,15 @@ class CompanyTests(unittest.TestCase):
         self.assertEqual(params['naringsgren'],'47')
         self.assertEqual(params['limit'],'1000')
         self.assertEqual(cursor,'cursorId')
+    def test_version_placeholder(self):
+        spec=json.loads(json.dumps(SPEC))
+        old='/v1/juridiskaenheter/jurform/{jurform}/full'
+        new='/v{v}/juridiskaenheter/jurform/{jurform}/full'
+        spec['paths'][new]=spec['paths'].pop(old)
+        spec['paths'][new]['get']['parameters'].append(parameter('v','path'))
+        path,params,cursor=query_for(spec)
+        self.assertEqual(path,'/v1/juridiskaenheter/jurform/49/full')
+        self.assertEqual(params['naringsgren'],'47')
     def test_no_broad_query(self):
         bad=json.loads(json.dumps(SPEC))
         bad['paths']['/v1/juridiskaenheter/jurform/{jurform}/full']['get']['parameters'].pop(1)

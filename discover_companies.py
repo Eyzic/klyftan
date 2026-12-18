@@ -43,7 +43,7 @@ def request(path, key=None):
         raise SafeError('SCB connection or decoding failed.') from None
 
 def load_spec():
-    candidates=['/openapi/v1.json','/swagger/v1/swagger.json','/scalar/v1/openapi.json']
+    candidates=['/swagger/v1/swagger.json','/openapi/v1.json','/scalar/v1/openapi.json']
     try:
         html=request('/scalar/')
         # Read only same-origin JSON spec paths, never follow arbitrary URLs.
@@ -86,10 +86,25 @@ def param_kind(name):
         return 'active'
     return ''
 
+def versioned(path):
+    return re.sub(r'^/v\{v\}(?=/)', '/v1', path, flags=re.I)
+
+def legal_routes(spec):
+    return [(path,item) for path,item in spec['paths'].items() if versioned(path).lower().startswith('/v1/juridiskaenheter') and isinstance(item.get('get'),dict)]
+
+def describe_legal_routes(spec):
+    result=[]
+    for path,item in legal_routes(spec):
+        params=[resolve(spec,p) for p in item.get('parameters',[])+item['get'].get('parameters',[])]
+        line={'path':path,'parameters':[{'name':p.get('name'),'in':p.get('in'),'required':p.get('required',False),'schema':p.get('schema',{})} for p in params]}
+        result.append(line)
+    return result
+
 def routes(spec):
     choices=[]
-    for path,item in spec['paths'].items():
-        if not path.lower().startswith('/v1/juridiskaenheter') or not path.lower().endswith('/full') or not isinstance(item.get('get'),dict):
+    for original,item in legal_routes(spec):
+        path=versioned(original)
+        if not path.lower().endswith('/full'):
             continue
         op=item['get']
         params=[resolve(spec,p) for p in item.get('parameters',[])+op.get('parameters',[])]
@@ -98,6 +113,8 @@ def routes(spec):
         for p in params:
             name=p.get('name','')
             kind=param_kind(name)
+            if name.lower()=='v' and p.get('in')=='path' and path!=original:
+                continue
             if kind and p.get('in') in ('path','query'):
                 fields[kind]=p
             elif p.get('in')=='path' or (p.get('required') and p.get('in')=='query' and name.lower() not in ('limit','cursorid')):
@@ -110,7 +127,8 @@ def query_for(spec):
     options=routes(spec)
     if not options:
         # Metadata only, no response rows and no credentials in diagnostic.
-        print('Documented legal-entity full routes:', ', '.join(p for p in spec['paths'] if p.lower().startswith('/v1/juridiskaenheter') and p.lower().endswith('/full')))
+        print('Documented legal-entity routes and parameters (public OpenAPI metadata only):')
+        print(json.dumps(describe_legal_routes(spec),ensure_ascii=False,indent=2))
         raise SafeError('No documented full-list route supports both legal form and industry filters; no company request was made.')
     path,fields,params=options[0]
     values={'legal':'49','industry':'47','active':'1'}
@@ -205,7 +223,10 @@ def main():
     if not key:
         raise SafeError('SCB_API_KEY is missing.')
     known={norm(r[k]) for r in json.loads((ROOT/'sources.json').read_text()) for k in ('name','scope')}
-    events=collect(load_spec(),key,known)
+    spec=load_spec()
+    # The OpenAPI specification is public; make a copy for debugging independently of credentials.
+    (ROOT/'scb-openapi.json').write_text(json.dumps(spec,ensure_ascii=False,indent=2)+'\n')
+    events=collect(spec,key,known)
     out={'events':events,'note':'Källa: SCB, egen bearbetning. Kandidater; storleksklasser är inte verifierad nettoomsättning. Reklamspärrar bevaras. Inga kontaktuppgifter eller rådata sparas.'}
     (ROOT/'companies-queue.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
     print(f'{len(events)} candidate legal entities. No raw records or contact details saved.')
