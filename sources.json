@@ -166,7 +166,7 @@
   {
     "name": "ICA Gruppen",
     "scope": "ICA Gruppen",
-    "year": "—",
+    "year": "2025",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -206,7 +206,7 @@
   {
     "name": "Kappahl",
     "scope": "Kappahl",
-    "year": "—",
+    "year": "2025",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -273,8 +273,12 @@
   {
     "name": "Rusta",
     "scope": "Rusta",
-    "year": "—",
+    "year": "2025/26",
     "sources": [
+      {
+        "label": "Annual report 2025/26 · ESRS S1-16 97(b), p. 90 (PDF)",
+        "url": "https://storage.mfn.se/ee98d318-828d-410d-8de5-bc10a5702357/rusta-ar2526-eng.pdf#page=90"
+      },
       {
         "label": "Official report / report publication",
         "url": "https://investors.rusta.com/en/rusta-publishes-annual-and-sustainability-report-for-the-financial-year-2025-26/"
@@ -364,7 +368,7 @@
   {
     "name": "Bokusgruppen",
     "scope": "Bokusgruppen AB (publ) · group",
-    "year": "—",
+    "year": "2025",
     "sources": [
       {
         "label": "Annual and sustainability report 2025 · p. 51 (PDF)",
@@ -383,7 +387,7 @@
   {
     "name": "New Wave Group",
     "scope": "New Wave Group AB (publ) · group",
-    "year": "—",
+    "year": "2025",
     "sources": [
       {
         "label": "Sustainability report 2025 · printed p. 82 (PDF)",
@@ -402,7 +406,7 @@
   {
     "name": "BHG Group",
     "scope": "BHG Group AB (publ) · group",
-    "year": "—",
+    "year": "2025",
     "sources": [
       {
         "label": "Annual report 2025 · p. 67 (PDF)",
@@ -421,7 +425,7 @@
   {
     "name": "Synsam",
     "scope": "Synsam AB (publ) · group",
-    "year": "—",
+    "year": "2025",
     "sources": [
       {
         "label": "Annual report 2025 · p. 84 (PDF)",
@@ -811,8 +815,12 @@
   {
     "name": "Thule",
     "scope": "Thule Group AB (publ) · group, direct-to-consumer sales",
-    "year": "—",
+    "year": "2025",
     "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, p. 121 (PDF)",
+        "url": "https://www.thulegroup.com/sites/thulegroup/files/pr/20260414-20843e5a-a811-4133-8363-2953374c1f64-1.pdf#page=121"
+      },
       {
         "label": "Official report / report publication",
         "url": "https://www.thulegroup.com/en/press/thule-publishes-its-annual-report-and-sustainability-report-2025-2442813"

@@ -23,7 +23,7 @@ jobs:
       - name: Stage public assets only
         run: |
           mkdir _site
-          cp index.html company.html corrections.html data.js site-config.js correction-log.js _site/
+          cp index.html company.html corrections.html median.html data.js site-config.js correction-log.js _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

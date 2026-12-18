@@ -1,13 +1,9 @@
 ---
-name: Rättelse eller ny uppgift
-about: Föreslå en rättelse, ett nytt företag eller en uppdaterad uppgift
+name: Offentlig uppgift / Public information
+about: Föreslå en rättelse eller ny uppgift med offentlig källänk
 ---
-**Företag / koncern:**
+**Förklaring / Explanation:**
 
-**Räkenskapsår:**
+**Offentlig källänk / Public source link:**
 
-**Offentlig källa (länk och sida):**
-
-**Föreslagen ändring och motivering:**
-
-Lämna endast företagsuppgifter och länkar. Ärendet är offentligt. Bifoga inte rapportkopior, personuppgifter eller konfidentiella handlingar.
+Endast offentligt tillgängliga länkar. Inga bilagor, personuppgifter eller konfidentiella handlingar. Alla uppgifter granskas före publicering. / Publicly accessible links only. No attachments, personal data or confidential material. All submissions are reviewed before publication.

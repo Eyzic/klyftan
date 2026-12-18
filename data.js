@@ -5,7 +5,7 @@ const data=[
 {name:'H&M',alias:'COS · ARKET · & Other Stories · H&M Home',cat:'fashion',scope:'H&M Group · global',year:'2025',type:'reported',ratio:90.4,note:['Högst betald / medianersättning, global personal.','Highest paid / median remuneration, global workforce.'],sources:[{"label":"Annual report 2025 · printed p. 102 (PDF)","url":"https://hmgroup.com/wp-content/uploads/2026/03/HM-Group-Annual-and-sustainability-report-2025.pdf#page=53"},{"label":"H&M Group · annual report 2025 publication","url":"https://hmgroup.com/news/h-m-hennes-mauritz-ab-publishes-its-annual-and-sustainability-report-2025/"}]},
 {name:'Lindex',alias:'Stockmann',cat:'fashion',scope:'Lindex Group (Finland)',year:'2025',type:'reported',ratio:17.81,note:['Koncernmedian, heltidsjusterad. Metoden ändrades 2025.','Group median, full-time adjusted. Method changed in 2025.'],sources:[{"label":"Lindex Group · annual report 2025 · S1-16 (PDF)","url":"https://www.lindexgroup.com/wp-content/uploads/sites/5/2026/03/LindexGroup-Ar-2025.pdf"},{"label":"Lindex Group · official annual report archive (2025 and 2024)","url":"https://www.lindexgroup.com/en/investors/reports-and-publications/annual-reports-in-pdf-format/"}]},
 {name:'Boozt',alias:'Booztlet',cat:'fashion',scope:'Boozt Group',year:'2025',type:'reported',ratio:29,note:['Koncernmedian; lön, förmåner, pension och periodiserad bonus.','Group median; salary, benefits, pension and period-adjusted bonus.'],sources:[{"label":"Annual report 2025 · pp. 65–66 (PDF)","url":"https://storage.mfn.se/dfadd7c7-d227-4293-b084-99295099a7a2/uk-boozt-annual-report-2025.pdf#page=65"},{"label":"Boozt Group · official reports and presentations","url":"https://www.booztgroup.com/reports-and-presentations"}]},
-{name:'Lyko',cat:'beauty',scope:'Lyko Group',year:'2025',type:'proxy',ratio:2600000/(394400000/889),numerator:2600000,denominator:394400000/889,note:['VD:s totala ersättning / genomsnittlig lön per heltidstjänst (394,4 mkr / 889). Olika ersättningskomponenter; median saknas.','Total CEO compensation / average wage per FTE (SEK 394.4m / 889). Components differ; median unavailable.'],sources:[{"label":"Annual report 2025 · remuneration, note 9, FTE count (PDF)","url":"https://storage.mfn.se/b54fa2de-ec4f-42d5-8742-e335a44c673a/lyko-2025-eng-final.pdf"},{"label":"Lyko · annual report 2025 publication (Swedish and English reports)","url":"https://lyko.com/sv/om-lyko/investerare/finansiella-rapporter/lykos-ars---hallbarhetsredovisning-2025-har-publicerats"}]},
+{name:'Lyko',cat:'beauty',scope:'Lyko Group',year:'2025',type:'unknown',ratio:null,note:['Ingen bolagsredovisad jämförbar ersättningskvot verifierad. Tidigare egen uppskattning har tagits bort enligt vår metod.','No comparable company-reported ratio verified. The previous project estimate has been withdrawn under our methodology.'],sources:[{"label":"Annual report 2025 · remuneration, note 9, FTE count (PDF)","url":"https://storage.mfn.se/b54fa2de-ec4f-42d5-8742-e335a44c673a/lyko-2025-eng-final.pdf"},{"label":"Lyko · annual report 2025 publication (Swedish and English reports)","url":"https://lyko.com/sv/om-lyko/investerare/finansiella-rapporter/lykos-ars---hallbarhetsredovisning-2025-har-publicerats"}]},
 ... [
 ['Alewalds','sport','','Alewalds Sport AB'],['ICA Gruppen','food','ICA · Apotek Hjärtat','ICA Gruppen'],['Mio','home','','Mio'],['Systembolaget','food','','Systembolaget'],['Kappahl','fashion','','Kappahl'],['Coop Sverige','food','','Coop Sverige AB'],['Apotek Hjärtat','health','','Swedish entity · ICA Gruppen'],['Cellbes','fashion','','Cellbes'],['Bygghemma','home','','Swedish division · BHG Group'],['IKEA Sverige','home','','IKEA Svenska Försäljnings AB'],['Hages Radio TV','electronics','','Hages Radio TV'],['Wassén Livs','food','','Independent ICA retailer'],['Y. Carlstedt AB','other','','Y. Carlstedt AB']
 ].map(([name,cat,alias,scope])=>({name,cat,alias,scope,year:'—',type:'unknown',ratio:null,note:['Ingen jämförbar medianbaserad koncernkvot har verifierats.','No comparable group-level median ratio has been verified.'],sources:[]})),
@@ -1436,3 +1436,76 @@ for(const r of data){if(localStoreWarnings[r.name])r.localStoreWarning=localStor
 data.find(d=>d.name==='Axfood').sources.push(...[{"label":"Annual report 2025 · p. 42, reporting scope","url":"https://mb.cision.com/Main/1306/4310375/3943712.pdf#page=42"},{"label":"Axfood · group organization","url":"https://www.axfood.se/om-axfood/organisation/"},{"label":"Konkurrensverket · City Gross acquisition, paras. 153–155","url":"https://www.konkurrensverket.se/globalassets/dokument/konkurrens/beslut/avskrivningsbeslut/24-0505.pdf#page=38"},{"label":"Hemköp · store finder","url":"https://www.hemkop.se/butik-sok"},{"label":"Hemköp · online purchase terms and store seller","url":"https://www.hemkop.se/artikel/anvandarvillkor"}]);
 // Below-threshold standalone records, without verified median ratios; group coverage may be reconsidered.
 for(const name of ["Wassén Livs","Hages Radio TV","Y. Carlstedt AB"]){const i=data.findIndex(r=>r.name===name);if(i!==-1)data.splice(i,1);}
+
+// Disclosure review: only directly reported group ratios; mean values remain unclassified.
+const disclosurePatches={
+  "Synsam": {
+    "type": "mean",
+    "ratio": 34.4,
+    "year": "2025",
+    "note": [
+      "Bolagets rapporterade kvot: VD jämfört med genomsnittlig lön för övriga anställda. Förmåner och pension ingår; sociala avgifter exkluderas. Median saknas.",
+      "Company-reported CEO-to-mean ratio, excluding the CEO from employee pay. Benefits and pensions included; social contributions excluded. Median unavailable."
+    ]
+  },
+  "Rusta": {
+    "status": "notMaterial",
+    "year": "2025/26",
+    "note": [
+      "Bolaget anger att uppgiften om VD:s ersättningskvot enligt ESRS S1-16 97(b) är ej väsentlig (Not material), års- och hållbarhetsredovisning 2025/26, s. 90. Ingen mediankvot redovisas där.",
+      "The company marks the CEO pay-ratio datapoint ESRS S1-16 97(b) as Not material in its 2025/26 annual and sustainability report, p. 90. No median ratio is disclosed there."
+    ]
+  },
+  "Bokusgruppen": {
+    "status": "ambiguous",
+    "year": "2025"
+  },
+  "ICA Gruppen": {
+    "status": "ambiguous",
+    "year": "2025"
+  },
+  "Kappahl": {
+    "status": "ambiguous",
+    "year": "2025"
+  },
+  "BHG Group": {
+    "status": "incomparable",
+    "year": "2025",
+    "note": [
+      "Bolaget redovisar 3,0 som ett genomsnitt av bolagens kvoter. Detta är inte högsta ersättningen dividerad med medianen för hela koncernen. Måttet godtas inte som ersättningskvot här.",
+      "The company reports 3.0 as an average of company-level ratios. This is not the highest remuneration divided by the entire group's employee median. Not accepted as a directory ratio."
+    ]
+  },
+  "New Wave Group": {
+    "status": "incomparable",
+    "year": "2025",
+    "note": [
+      "Bolaget redovisar 3,9 som ett genomsnitt av dotterbolagens VD/median-kvoter. Måttet godtas inte som koncernövergripande ersättningskvot.",
+      "The company reports 3.9 as an average of subsidiary CEO/median ratios. Not accepted as a group-wide remuneration ratio."
+    ]
+  },
+  "Dustin": {
+    "status": "incomparable"
+  },
+  "Thule": {
+    "type": "reported",
+    "ratio": 34,
+    "year": "2025",
+    "history": [
+      {
+        "year": "2025",
+        "ratio": 34
+      }
+    ],
+    "note": [
+      "VD / medianersättning för övriga anställda vid årets slut. Pension och incitament ingår; naturaförmåner exkluderas. Produktionsbonus uppskattas i rapporten.",
+      "CEO / median remuneration of all other employees at year-end. Includes pensions and incentives; excludes benefits in kind. Production bonuses are estimated in the report."
+    ]
+  }
+};
+for(const r of data){if(disclosurePatches[r.name])Object.assign(r,disclosurePatches[r.name]);}
+data.find(r=>r.name==='Rusta').sources.unshift({"label":"Annual report 2025/26 · ESRS S1-16 97(b), p. 90 (PDF)","url":"https://storage.mfn.se/ee98d318-828d-410d-8de5-bc10a5702357/rusta-ar2526-eng.pdf#page=90"});
+data.find(r=>r.name==='Thule').sources.unshift({"label":"Annual report 2025 · S1-16, p. 121 (PDF)","url":"https://www.thulegroup.com/sites/thulegroup/files/pr/20260414-20843e5a-a811-4133-8363-2953374c1f64-1.pdf#page=121"});
+const evidenceStatus=d=>d.type==='reported'?'reported':d.type==='mean'?'mean':d.status||'review';
+const evidenceLabels={sv:{reported:'Bolagsredovisad – median',mean:'Bolagsredovisad – genomsnitt',review:'Under granskning',notMaterial:'Ej väsentlig enligt bolaget',incomparable:'Ej jämförbar',ambiguous:'Oklar redovisning',notDisclosed:'Ej offentligt redovisad'},en:{reported:'Company-reported – median',mean:'Company-reported – mean',review:'Under review',notMaterial:'Deemed non-material by company',incomparable:'Not comparable',ambiguous:'Ambiguous disclosure',notDisclosed:'Not publicly disclosed'}};
+const evidenceLabel=(d,lang)=>evidenceLabels[lang][evidenceStatus(d)];
