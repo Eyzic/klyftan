@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '17 6 * * 1'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/monitor.yml'
+      - 'discover_companies.py'
 permissions:
   contents: read
 concurrency:
@@ -48,9 +53,30 @@ jobs:
           name: reports-queue
           path: reports-queue.json
           retention-days: 7
+  companies:
+    if: github.repository == 'Eyzic/klyftan'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest test_companies.py
+      - name: Discover eligible limited companies
+        env:
+          SCB_API_KEY: ${{ secrets.SCB_API_KEY }}
+        run: python discover_companies.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: companies-queue
+          path: companies-queue.json
+          retention-days: 7
   review:
-    if: ${{ always() && !cancelled() && (needs.integrity.result == 'success' || needs.reports.result == 'success') }}
-    needs: [integrity, reports]
+    if: ${{ always() && !cancelled() && (needs.integrity.result == 'success' || needs.reports.result == 'success' || needs.companies.result == 'success') }}
+    needs: [integrity, reports, companies]
     runs-on: ubuntu-latest
     permissions:
       contents: read

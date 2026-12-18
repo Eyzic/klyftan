@@ -22,5 +22,10 @@ class EditorialTests(unittest.TestCase):
         a={'kind':'changed','companies':['Example'],'url':'https://example.com/report.pdf','sha256':'x'}
         self.assertTrue(make_body([dict(a,sha256='y')],{identifier(a)}))
 
+    def test_company_attribution(self):
+        a={'kind':'company_candidate','company':'Example AB','orgnr':'5560000001','url':'https://www.scb.se/foretagsregistret','sni':['47111'],'employee_class':6,'turnover_class':8,'turnover_year':2025,'advertising_restrictions':{'reklamsparrtyp':1,'telefonsparrtyp':2,'epostsparrtyp':1}}
+        self.assertIn('Källa: SCB, egen bearbetning',make_body([a],set()))
+        self.assertIn('1/2/1',make_body([a],set()))
+        self.assertEqual(make_body([dict(a,company='Changed name')],{identifier(a)}),'')
 if __name__=='__main__':
     unittest.main()

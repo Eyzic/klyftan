@@ -58,7 +58,7 @@ Registret finns i `data.js`. Aktuella mediankvoter måste motsvara en manuell go
 ```sh
 node sync-sources.js
 node validate-launch.js --publish
-python -m unittest test_monitor.py test_editorial.py
+python -m unittest test_monitor.py test_editorial.py test_companies.py
 node build-site.js
 node smoke-test.js
 ```
@@ -72,8 +72,15 @@ Webbläsartesterna kräver Chrome. Ange `CHROME_BIN` vid behov. Bygget bäddar i
 - Publicera via GitHub Actions med `launchApproved: true` i `site-config.js`.
 - Granska resultatet från **Publish Klyftan** innan ändringen betraktas som publicerad.
 
-**Weekly public source check** körs på måndagar 06.17 UTC. Två uppgifter kontrollerar kända källor och hittar nya rapportlänkar på kända publiceringssidor. En sammanställning skapar vid behov ett GitHub-ärende med nya granskningsförslag, tilldelat projektets ansvariga. Tidigare automatiska ärenden används för att undvika dubbletter. Baslinjer och vanliga HTML-ändringar genererar inte ärenden. Rapportinnehåll arkiveras inte och kvoter uppdateras aldrig automatiskt. Rapportupptäckten är inte en heltäckande webbsökning; fler rapportarkiv behöver läggas till efter hand. Kör arbetsflödet manuellt för att testa.
+**Weekly public source check** körs på måndagar 06.17 UTC. Tre uppgifter kontrollerar kända källor, hittar rapportlänkar på kända publiceringssidor och söker företagskandidater via SCB. En sammanställning skapar vid behov ett GitHub-ärende med nya granskningsförslag, tilldelat projektets ansvariga. Tidigare automatiska ärenden används för att undvika dubbletter. Baslinjer och vanliga HTML-ändringar genererar inte ärenden. Rapportinnehåll arkiveras inte och kvoter uppdateras aldrig automatiskt. Rapportupptäckten är inte en heltäckande webbsökning; fler rapportarkiv behöver läggas till efter hand. Kör arbetsflödet manuellt för att testa.
 
-Företagsupptäckt via SCB är planerad som en separat uppgift. API-åtkomst och teknisk kontroll återstår. Använd aldrig en API-nyckel i kod, ärenden eller loggar. SCB-uppgifter ska källanges och personuppgifter uteslutas.
+### Företagsupptäckt via SCB
+
+- Källa: SCB, egen bearbetning. SNI 47, juridisk form 49, verksamhetsstatus 1 samt anställdklass 6–16 eller omsättningsklass 8–12.
+- Omsättningsklassen bygger på momsredovisning, inte verifierad nettoomsättning. Kontrollera urval och koncerntillhörighet manuellt.
+- API-nyckeln hämtas endast av företagsjobbet från GitHub Actions-hemligheten `SCB_API_KEY`. Ingen nyckel i kod, loggar eller ärenden.
+- Den officiella [OpenAPI-specifikationen](https://apiafr.scb.se/scalar/) läses vid körning. Skriptet avbryter om det inte kan verifiera både juridisk form och näringsgren i samma serverfiltrerade fråga. Inga breda registeruttag.
+- Högst 1 000 rader per sida, minst en sekund mellan sidor, endast HTTPS till SCB. Rådata, adresser och kontaktuppgifter sparas inte. Reklamspärrar följer kandidaterna. Inga marknadsföringsutskick.
+- Första riktiga API-körningen måste kontrolleras. Kandidater är granskningsförslag, inte publicerade företag eller ersättningskvoter. GitHub-ärenden är offentliga.
 
 Bidrag omfattas av projektets [AGPL-3.0-licens](LICENSE) i den mån bidragsgivaren har rätt att licensiera dem. Tredje parts material omfattas inte.
