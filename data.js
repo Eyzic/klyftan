@@ -1409,3 +1409,30 @@ data.push(...expansionRows);
 
 // Additional primary source for the Hemköp ownership distinction.
 data.find(d=>d.name==='Axfood').sources.push({"label":"Hemköp · ownership and store counts 2025","url":"https://www.axfood.com/about-axfood/the-axfood-family/hemkop/"});
+
+// Coverage policy: prioritize retail groups or entities with >= SEK 100m net sales or >= 50 employees; smaller verified median ratios qualify as exceptions.
+const coveragePolicy={minNetSalesSEK:100000000,minEmployees:50,verifiedMedianException:true};
+const localStoreWarnings={
+  "Axfood": {
+    "sv": "Kontrollera din lokala butik. Axfoods 28× avser koncernens egen personal, inklusive direktanställda hos dotterbolag som Dagab. Handlarägda Hemköp, Tempo, Handlar’n och Matöppet har egna arbetsgivare. Deras lönekvoter är inte fastställda här. Butikerna har dock affärsavtal med Axfood och får varor via Dagab. Kontrollera ägare och organisationsnummer på kvittot eller fråga butiken innan du använder koncernkvoten för ditt butiksval.",
+    "en": "Check your local store. Axfood's 28× covers its group employees, including direct employees of subsidiaries such as Dagab. Independently owned Hemköp, Tempo, Handlar'n and Matöppet stores have separate employers. Their own pay ratios are not established here. They do have commercial arrangements with Axfood and receive supplies via Dagab. Check the owner and company registration number on your receipt or ask the store before using the group ratio in your shopping decision.",
+    "url": "https://www.hemkop.se/butik-sok",
+    "label": [
+      "Hitta din Hemköpsbutik",
+      "Find your Hemköp store"
+    ]
+  },
+  "ICA Gruppen": {
+    "sv": "Kontrollera din lokala butik. ICA-handlarna äger och driver egna butiksbolag. Koncernens ersättningsuppgifter är inte den enskilda handlarens lönekvot. Kontrollera butiksbolag och organisationsnummer på kvittot eller fråga butiken.",
+    "en": "Check your local store. ICA retailers own and operate separate store companies. Group remuneration information is not the individual retailer's pay ratio. Check the store company and registration number on your receipt or ask the store.",
+    "url": "https://www.icagruppen.se/om-ica-gruppen/var-verksamhet/vara-bolag/ica-sverige/",
+    "label": [
+      "Om ICA:s handlarägda butiker",
+      "About ICA's independent retailers"
+    ]
+  }
+};
+for(const r of data){if(localStoreWarnings[r.name])r.localStoreWarning=localStoreWarnings[r.name];}
+data.find(d=>d.name==='Axfood').sources.push(...[{"label":"Annual report 2025 · p. 42, reporting scope","url":"https://mb.cision.com/Main/1306/4310375/3943712.pdf#page=42"},{"label":"Axfood · group organization","url":"https://www.axfood.se/om-axfood/organisation/"},{"label":"Konkurrensverket · City Gross acquisition, paras. 153–155","url":"https://www.konkurrensverket.se/globalassets/dokument/konkurrens/beslut/avskrivningsbeslut/24-0505.pdf#page=38"},{"label":"Hemköp · store finder","url":"https://www.hemkop.se/butik-sok"},{"label":"Hemköp · online purchase terms and store seller","url":"https://www.hemkop.se/artikel/anvandarvillkor"}]);
+// Below-threshold standalone records, without verified median ratios; group coverage may be reconsidered.
+for(const name of ["Wassén Livs","Hages Radio TV","Y. Carlstedt AB"]){const i=data.findIndex(r=>r.name===name);if(i!==-1)data.splice(i,1);}
