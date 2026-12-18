@@ -62,93 +62,23 @@ def load_spec():
             continue
     raise SafeError('SCB OpenAPI JSON could not be read. Export the specification from Scalar for inspection.')
 
-def resolve(spec,obj):
-    if '$ref' not in obj:
-        return obj
-    ref=obj['$ref']
-    if not ref.startswith('#/'):
-        raise SafeError('External schema references are not allowed.')
-    item=spec
-    for part in ref[2:].split('/'):
-        item=item[part.replace('~1','/').replace('~0','~')]
-    return item
-
-def compact(value):
-    return ''.join(c for c in unicodedata.normalize('NFKD',str(value).lower()) if c.isascii() and c.isalnum())
-
-def param_kind(name):
-    name=compact(name)
-    if name in ('jurform','jurformkod','juridiskform','juridiskformkod','juridiskformkoder','jurformkoder'):
-        return 'legal'
-    if name in ('naringsgren','naringsgrenskod','naringsgrenkod','naringsgrenskoder','sni','snikod','snikoder'):
-        return 'industry'
-    if name in ('ftgstat','foretagsstatus','foretagsstatuskod','ftgstatkod'):
-        return 'active'
-    return ''
-
-def versioned(path):
-    return re.sub(r'^/v\{v\}(?=/)', '/v1', path, flags=re.I)
-
-def legal_routes(spec):
-    return [(path,item) for path,item in spec['paths'].items() if versioned(path).lower().startswith('/v1/juridiskaenheter') and isinstance(item.get('get'),dict)]
-
-def describe_legal_routes(spec):
-    result=[]
-    for path,item in legal_routes(spec):
-        params=[resolve(spec,p) for p in item.get('parameters',[])+item['get'].get('parameters',[])]
-        line={'path':path,'parameters':[{'name':p.get('name'),'in':p.get('in'),'required':p.get('required',False),'schema':p.get('schema',{})} for p in params]}
-        result.append(line)
-    return result
-
-def routes(spec):
-    choices=[]
-    for original,item in legal_routes(spec):
-        path=versioned(original)
-        if not path.lower().endswith('/full'):
-            continue
-        op=item['get']
-        params=[resolve(spec,p) for p in item.get('parameters',[])+op.get('parameters',[])]
-        fields={}
-        unsupported=False
-        for p in params:
-            name=p.get('name','')
-            kind=param_kind(name)
-            if name.lower()=='v' and p.get('in')=='path' and path!=original:
-                continue
-            if kind and p.get('in') in ('path','query'):
-                fields[kind]=p
-            elif p.get('in')=='path' or (p.get('required') and p.get('in')=='query' and name.lower() not in ('limit','cursorid')):
-                unsupported=True
-        if not unsupported and 'legal' in fields and 'industry' in fields:
-            choices.append((path,fields,params))
-    return sorted(choices,key=lambda r:('active' not in r[1],len(r[0])))
-
-def query_for(spec):
-    options=routes(spec)
-    if not options:
-        # Metadata only, no response rows and no credentials in diagnostic.
-        print('Documented legal-entity routes and parameters (public OpenAPI metadata only):')
-        print(json.dumps(describe_legal_routes(spec),ensure_ascii=False,indent=2))
-        raise SafeError('No documented full-list route supports both legal form and industry filters; no company request was made.')
-    path,fields,params=options[0]
-    values={'legal':'49','industry':'47','active':'1'}
-    query={}
-    for kind,p in fields.items():
-        name=p['name']; schema=resolve(spec,p.get('schema',{}))
-        value=values[kind]
-        if schema.get('minLength',0)>len(value) or (schema.get('pattern') and not re.search(schema['pattern'],value)):
-            raise SafeError('SCB requires a more specific filter code; inspect the official schema before querying.')
-        if p['in']=='path':
-            path=path.replace('{'+name+'}',urllib.parse.quote(value,safe=''))
-        else:
-            query[name]=value
-    if '{' in path or '}' in path:
-        raise SafeError('Unresolved SCB path parameter.')
-    names={p['name'].lower():p['name'] for p in params if p.get('in')=='query'}
-    if not {'limit','cursorid'} <= names.keys():
-        raise SafeError('SCB pagination parameters not verified.')
-    query[names['limit']]=str(LIMIT)
-    return path,query,names['cursorid']
+# SCB OpenAPI 3.0.4, v1: list filters are separate. Use partial size-class
+# endpoints, not full records. Partial responses still contain addresses and
+# identifiers, so scanning requires an approved processing environment.
+def validate_contract(spec):
+    for segment,param in [('anstalldaklass','anstKlKod'),('omsattningsklass','omsKlKod')]:
+        path=f'/v{{v}}/juridiskaenheter/{segment}/{{{param}}}'
+        operation=spec['paths'][path]['get']
+        names={(x['name'],x['in']) for x in operation['parameters']}
+        if not {('v','path'),(param,'path'),('limit','query'),('cursorId','query')}<=names:
+            raise SafeError('SCB partial-list parameters changed.')
+        response=operation['responses']['200']['content']['application/json']['schema']
+        if response.get('$ref')!='#/components/schemas/jePartialDataCollectionResponseData':
+            raise SafeError('SCB partial-list response changed.')
+    schema=spec['components']['schemas']['jePartialData']['properties']
+    required={'peOrgNr','orgNr','namn','primarNaringsgren','anstKl','ftgStat','jurform','reklamSparrTyp','telefonSparrTyp','epostSparrTyp'}
+    if not required<=schema.keys():
+        raise SafeError('SCB required partial fields changed.')
 
 def norm(name):
     value=re.sub(r'\s*\(?publ\)?\s*$','',str(name).casefold()).strip()
@@ -161,23 +91,23 @@ def integer(row,key):
     except (TypeError,ValueError):
         return -1
 
-def screen(raw,known):
+def screen(raw,known,turnover=None):
     row={k.lower():v for k,v in raw.items()}
+    # Discard natural persons before processing name, addresses or other fields.
     org=str(row.get('orgnr','')).replace('-','')
     pe=str(row.get('peorgnr',''))
-    # Legal entities only. Reject any response row that violates the legal-form filter.
     if integer(row,'jurform')!=49 or not re.fullmatch(r'55\d{8}',org) or pe!='16'+org:
         return None
     if integer(row,'ftgstat')!=1:
         return None
-    industries=row.get('naringsgrenar') or [row.get('primarnaringsgren')]
-    if not isinstance(industries,list):
+    industry=row.get('primarnaringsgren')
+    if not isinstance(industry,dict):
         return None
-    sni=sorted({str(i.get('naringsgren','')) for i in industries if isinstance(i,dict) and re.fullmatch(r'47\d{3}',str(i.get('naringsgren','')))})
-    if not sni:
+    sni=str(industry.get('naringsgren',''))
+    if not re.fullmatch(r'47\d{3}',sni):
         return None
-    employee,turnover=integer(row,'anstkl'),integer(row,'omskl')
-    if not (6<=employee<=16 or 8<=turnover<=12):
+    employee=integer(row,'anstkl')
+    if not (6<=employee<=16 or turnover is not None and 8<=turnover<=12):
         return None
     name=str(row.get('namn','')).strip()
     if not name or norm(name) in known:
@@ -185,51 +115,66 @@ def screen(raw,known):
     flags={k:integer(row,k) for k in ('reklamsparrtyp','telefonsparrtyp','epostsparrtyp')}
     if any(v<0 for v in flags.values()):
         return None
-    year=integer(row,'omsar')
-    return {'kind':'company_candidate','company':name,'orgnr':org,'sni':sni,'employee_class':employee,'turnover_class':turnover,'turnover_year':year if 1900<=year<=datetime.date.today().year else None,'advertising_restrictions':flags,'url':SOURCE}
+    return {'kind':'company_candidate','company':name,'orgnr':org,'sni':[sni],
+            'employee_class':employee,'turnover_class':turnover,'turnover_year':None,
+            'advertising_restrictions':flags,'url':SOURCE}
 
 def collect(spec,key,known,getter=request,pause=1):
-    path,query,cursor_key=query_for(spec)
-    results,seen={},set()
-    for _ in range(MAX_PAGES):
-        doc=json.loads(getter(path+'?'+urllib.parse.urlencode(query),key))
-        if not isinstance(doc,dict) or not isinstance(doc.get('pagination'),dict):
-            raise SafeError('Unexpected response envelope. No raw response saved.')
-        lists=[v for v in doc.values() if isinstance(v,list)]
-        if len(lists)!=1:
-            raise SafeError('Unexpected result list. No raw response saved.')
-        for raw in lists[0]:
-            if not isinstance(raw,dict):
-                raise SafeError('Unexpected record format.')
-            if integer({k.lower():v for k,v in raw.items()},'jurform')!=49:
-                raise SafeError('Legal-form filter not enforced. Stopping without publishing any rows.')
-            candidate=screen(raw,known)
-            if candidate:
-                results[candidate['orgnr']]=candidate
-        pag=doc['pagination']
-        if pag.get('hasMore') is False:
-            return sorted(results.values(),key=lambda x:(-x['turnover_class'],-x['employee_class'],x['company']))
-        cursor=pag.get('nextCursorId')
-        if not cursor or str(cursor) in seen:
-            raise SafeError('Invalid SCB pagination.')
-        seen.add(str(cursor))
-        query[cursor_key]=str(cursor)
-        if pause:
-            time.sleep(pause)
-    raise SafeError('SCB page limit reached; narrow the query.')
+    validate_contract(spec)
+    result={}
+    # Turnover route establishes the class; partial data does not contain omsKl/omsAr.
+    # Run larger companies first. Never fetch the unfiltered registry or /full.
+    groups=[('omsattningsklass',n) for n in range(12,7,-1)]+[('anstalldaklass',n) for n in range(16,5,-1)]
+    for segment,code in groups:
+        path=f'/v1/juridiskaenheter/{segment}/{code}'
+        query={'limit':LIMIT}
+        seen=set()
+        for _ in range(MAX_PAGES):
+            doc=json.loads(getter(path+'?'+urllib.parse.urlencode(query),key))
+            if not isinstance(doc,dict) or not isinstance(doc.get('pagination'),dict) or not isinstance(doc.get('jes'),list):
+                raise SafeError('Unexpected SCB list response; no raw response saved.')
+            for raw in doc['jes']:
+                if not isinstance(raw,dict):
+                    raise SafeError('Unexpected SCB record.')
+                candidate=screen(raw,known,code if segment=='omsattningsklass' else None)
+                if candidate:
+                    org=candidate['orgnr']
+                    if org not in result or (candidate['turnover_class'] or 0)>(result[org]['turnover_class'] or 0):
+                        result[org]=candidate
+            pag=doc['pagination']
+            if pause:
+                time.sleep(pause)
+            if pag.get('hasMore') is False:
+                break
+            cursor=pag.get('nextCursorId')
+            if not isinstance(cursor,int) or cursor in seen:
+                raise SafeError('Invalid SCB cursor.')
+            seen.add(cursor)
+            query['cursorId']=cursor
+        else:
+            raise SafeError('SCB page cap reached; no incomplete candidate list published.')
+    return sorted(result.values(),key=lambda x:(-(x['turnover_class'] or 0),-x['employee_class'],x['company']))
 
 def main():
     key=os.environ.get('SCB_API_KEY')
     if not key:
         raise SafeError('SCB_API_KEY is missing.')
-    known={norm(r[k]) for r in json.loads((ROOT/'sources.json').read_text()) for k in ('name','scope')}
     spec=load_spec()
-    # The OpenAPI specification is public; make a copy for debugging independently of credentials.
-    (ROOT/'scb-openapi.json').write_text(json.dumps(spec,ensure_ascii=False,indent=2)+'\n')
+    validate_contract(spec)
+    # A count has no personal records and tests actual authentication.
+    response=json.loads(request('/v1/juridiskaenheter/juridiskform/49/count',key))
+    if not isinstance(response,dict) or not isinstance(response.get('count'),int):
+        raise SafeError('Unexpected SCB count response.')
+    print('SCB authentication and count-only request succeeded.')
+    if os.getenv('SCB_SCAN_APPROVED')!='true':
+        print('Company scan disabled: approve the processing environment before retrieving mixed-entity partial records.')
+        return
+    time.sleep(1)
+    known={norm(r[k]) for r in json.loads((ROOT/'sources.json').read_text()) for k in ('name','scope')}
     events=collect(spec,key,known)
     out={'events':events,'note':'Källa: SCB, egen bearbetning. Kandidater; storleksklasser är inte verifierad nettoomsättning. Reklamspärrar bevaras. Inga kontaktuppgifter eller rådata sparas.'}
     (ROOT/'companies-queue.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
-    print(f'{len(events)} candidate legal entities. No raw records or contact details saved.')
+    print(f'{len(events)} candidate limited companies. No raw records or contact details saved.')
 
 if __name__=='__main__':
     try:

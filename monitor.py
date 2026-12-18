@@ -22,15 +22,18 @@ def check(records, state, getter=fetch, pause=1):
             u = urllib.parse.urldefrag(s['url']).url
             urls.setdefault(u, set()).add(r['name'])
     events=[]
+    failures=state.setdefault('__consecutive_failures__',{})
     for url, companies in sorted(urls.items()):
         try:
             digest, resolved = getter(url)
+            failures.pop(url,None)
             before = state.get(url)
             if before != digest:
                 events.append({'kind':'baseline' if before is None else 'changed', 'url':url,'resolved':resolved,'companies':sorted(companies),'previous_sha256':before,'sha256':digest})
                 state[url]=digest
         except Exception as e:
-            events.append({'kind':'fetch_failed','url':url,'companies':sorted(companies),'error':str(e)})
+            failures[url]=failures.get(url,0)+1
+            events.append({'kind':'fetch_failed','url':url,'companies':sorted(companies),'error':str(e),'consecutive_failures':failures[url]})
         if pause: time.sleep(pause)
     return events
 

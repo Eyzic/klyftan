@@ -68,19 +68,13 @@ jobs:
       - name: Discover eligible limited companies
         env:
           SCB_API_KEY: ${{ secrets.SCB_API_KEY }}
+          SCB_SCAN_APPROVED: ${{ vars.SCB_SCAN_APPROVED }}
         run: python discover_companies.py
-      - name: Save public SCB API specification for troubleshooting
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: scb-public-openapi
-          path: scb-openapi.json
-          if-no-files-found: ignore
-          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: companies-queue
           path: companies-queue.json
+          if-no-files-found: ignore
           retention-days: 7
   review:
     if: ${{ always() && !cancelled() && (needs.integrity.result == 'success' || needs.reports.result == 'success' || needs.companies.result == 'success') }}

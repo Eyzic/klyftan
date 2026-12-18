@@ -65,7 +65,8 @@ def discover(records, getter=get, pause=.7, year=None):
         y = re.search(r'(20\d{2})/(\d{2})$',row.get('year',''))
         if y:
             existing.append(int(y[1][:2]+y[2]))
-        threshold = max([year-1, *existing])
+        threshold = max([year-1, *(x+1 for x in existing)])
+        company_years = set()
         seeds = [s['url'] for s in row['sources'] if SEED.search(s['label']) and '.pdf' not in s['url'].lower() and '(PDF)' not in s['label']]
         for source in dict.fromkeys(seeds):
             try:
@@ -77,14 +78,21 @@ def discover(records, getter=get, pause=.7, year=None):
                     url = clean(urllib.parse.urljoin(base, href))
                     if not url or url in known or not allowed(url, base):
                         continue
-                    description = urllib.parse.unquote(url+' '+title)
-                    years = [int(x) for x in YEAR.findall(description)]
+                    filename=urllib.parse.unquote(urllib.parse.urlsplit(url).path.rsplit('/',1)[-1])
+                    if not filename.lower().endswith('.pdf') or re.match(r'(?i)pr[-_ ]',filename) or re.search(r'(?i)press[-_ ]release|pressmeddelande',filename):
+                        continue
+                    description = filename+' '+title
+                    years = [int(x) for x in YEAR.findall(title)] or [int(x) for x in YEAR.findall(filename)]
+                    period=re.search(r'(20\d{2})\s*[-_/]\s*(\d{2}|20\d{2})(?!\d)',description)
+                    if period and len(period[2])==2 and int(period[2])==int(period[1][-2:])+1:
+                        years.append(int(period[1][:2]+period[2]))
                     if not REPORT.search(description) or not years or not threshold <= max(years) <= year+1:
                         continue
                     key = (row['name'], url)
-                    if key not in seen:
+                    if key not in seen and max(years) not in company_years:
                         seen.add(key)
-                        events.append({'kind':'report_candidate','company':row['name'],'url':url,'source':source})
+                        company_years.add(max(years))
+                        events.append({'kind':'report_candidate','company':row['name'],'url':url,'source':source,'period_hint':max(years)})
             except Exception:
                 failures += 1
             if pause:

@@ -10,6 +10,17 @@ class EditorialTests(unittest.TestCase):
         html='<a href="/annual-report-2026.pdf">Annual report 2026</a><a href="/annual-report-2025.pdf">Annual report 2025</a><a href="/annual-report-2021.pdf">Annual report 2021</a><a href="https://elsewhere.test/annual-report-2026.pdf">Annual report 2026</a><a href="/annual-report-2026.pdf#p=2">Annual report 2026</a>'
         result=discover(rows,lambda u:(html,base),0,2026)
         self.assertEqual([x['url'] for x in result['events']],['https://example.com/annual-report-2026.pdf'])
+    def test_ignore_images_and_duplicate_year(self):
+        base='https://example.com/archive'
+        rows=[{'name':'Example','year':'2025','sources':[{'label':'official report archive','url':base}]}]
+        html='<a href="/annual-report-2026.jpg">Annual report 2026</a><a href="/annual-report-2025.pdf">Annual report 2025</a><a href="/annual-report-2026.pdf">Annual report 2026</a><a href="/annual-report-2026-sv.pdf">Annual report 2026</a>'
+        result=discover(rows,lambda u:(html,base),0,2026)
+        self.assertEqual(len(result['events']),1)
+        self.assertEqual(result['events'][0]['period_hint'],2026)
+    def test_transient_failure_not_actionable(self):
+        e={'kind':'fetch_failed','companies':['Example'],'url':'https://example.com/report.pdf','consecutive_failures':1}
+        self.assertEqual(make_body([e],set()),'')
+        self.assertTrue(make_body([dict(e,consecutive_failures=2)],set()))
     def test_issue_dedup(self):
         e={'kind':'report_candidate','company':'Example','url':'https://example.com/annual-report-2026.pdf'}
         self.assertIn('Example',make_body([e,e],set()))
