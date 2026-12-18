@@ -28,7 +28,9 @@ Värderingsskalan är Klyftans eget ställningstagande och avser ersättningskly
 
 ## Urval
 
-Företag inom svensk handel med minst 100 miljoner kronor i årlig nettoomsättning eller minst 50 anställda. Mindre företag kan inkluderas om de redovisar en verifierbar medianbaserad ersättningskvot.
+Företag som bedriver konsumenthandel i Sverige, oavsett moderbolagets säte, med minst 100 miljoner kronor i årlig nettoomsättning eller minst 50 anställda. Mindre företag kan inkluderas om de redovisar en verifierbar medianbaserad ersättningskvot.
+
+Klyftan granskar företag som bedriver konsumenthandel i Sverige, oavsett moderbolagets säte. Ersättningskvoter avser normalt hela koncernen, inklusive internationell verksamhet, och beskriver därför inte nödvändigtvis löneklyftan bland svenska anställda. Rapportens personalomfattning anges för varje företag. Företag utan verifierad kvot kan ingå utan färgklassning.
 
 ## Bidra
 

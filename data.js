@@ -2567,3 +2567,160 @@ Object.assign(data.find(r=>r.id==="elgiganten"),{
     }
   ]
 });
+
+// Swedish consumer-market coverage; global reporting population identified explicitly.
+data.find(r=>r.id==='avolta').cat='travel';
+data.push(...[
+  {
+    "name": "adidas",
+    "id": "adidas",
+    "cat": "sport",
+    "scope": "adidas AG · global group",
+    "year": "2025",
+    "type": "reported",
+    "ratio": 185,
+    "note": [
+      "Global ESRS S1-16. Medianpersonen identifieras med avtalsenlig/målsatt direkt ersättning omräknad till heltid; faktisk totalersättning inklusive förmåner jämförs. Formeln anger ×100 trots att texten anger kvoten 185 (2024: 177). Tolkning som multipel; ingen bekräftad rättelse eller oberoende medianberäkning. Tysklands genomsnittskvot 61 är ett annat mått.",
+      "Global ESRS S1-16. Median employee identified using contractual/target direct compensation adjusted to full time; actual total compensation including benefits is compared. The formula says ×100 although the text reports a ratio of 185 (2024: 177). Interpreted as a multiple; no issuer correction or independent median calculation. Germany's mean ratio of 61 is a different metric."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, total remuneration",
+        "url": "https://report.adidas-group.com/2025/en/group-management-report-sustainability-statement/esrs-s1-own-workforce/metrics-and-targets.html"
+      },
+      {
+        "label": "adidas · Swedish retail stores",
+        "url": "https://www.adidas.se/stores/sweden/stockholm"
+      }
+    ],
+    "history": [
+      {
+        "year": "2024",
+        "ratio": 177
+      },
+      {
+        "year": "2025",
+        "ratio": 185
+      }
+    ],
+    "comparable": false,
+    "historyNote": null,
+    "review": {
+      "date": "2026-12-19",
+      "page": "S1-16 · Total remuneration",
+      "method": "report-text",
+      "url": "https://report.adidas-group.com/2025/en/group-management-report-sustainability-statement/esrs-s1-own-workforce/metrics-and-targets.html"
+    },
+    "manualReview": {
+      "date": "2026-12-19",
+      "period": "2025",
+      "ratio": 185,
+      "source": "https://report.adidas-group.com/2025/en/group-management-report-sustainability-statement/esrs-s1-own-workforce/metrics-and-targets.html"
+    }
+  },
+  {
+    "name": "PUMA",
+    "id": "puma",
+    "cat": "sport",
+    "scope": "PUMA SE · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Koncernkvot finns i tabell T.65; manuell kontroll återstår.",
+      "Group ratio appears in table T.65; human verification pending."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, T.65",
+        "url": "https://annual-report.puma.com/2025/en/combined-management-report/sustainability-statement/social-information/s1-own-workforce/index.html"
+      },
+      {
+        "label": "PUMA · Swedish direct consumer sales",
+        "url": "https://eu.puma.com/se/en/help/faq"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Zalando",
+    "id": "zalando",
+    "cat": "fashion",
+    "scope": "Zalando SE · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "S. 195: medianbaserad kvot trots benämningen average remuneration ratio. Styrelseledningen exkluderas från medianen. ABOUT YOU ingår sedan juli 2025. Manuell kontroll återstår.",
+      "P. 195: median-based despite the label average remuneration ratio. Management board members excluded from the median. ABOUT YOU joined in July 2025. Human verification pending."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 195",
+        "url": "https://corporate.zalando.com/sites/default/files/media-download/zalando-se_en_full-csrd-esrs-report_annual-report_2025.pdf#page=195"
+      },
+      {
+        "label": "Zalando · ABOUT YOU acquisition",
+        "url": "https://corporate.zalando.com/en/investor-relations/zalando-and-about-you-successfully-complete-transaction"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ABOUT YOU",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ABOUT YOU"
+        ],
+        "url": "https://corporate.zalando.com/en/investor-relations/zalando-and-about-you-successfully-complete-transaction"
+      }
+    ]
+  },
+  {
+    "name": "LVMH",
+    "id": "lvmh",
+    "cat": "beauty",
+    "scope": "LVMH SE · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "VD / medianersättning för 99 % av tillsvidareanställda globalt: 72,9 enligt rapporten, men aktieprogram exkluderas. Ingen jämförbar totalersättningskvot; ingen färgklassning.",
+      "CEO / median pay of 99% of permanent employees globally: 72.9 as reported, excluding share plans. No comparable total remuneration ratio; no colour rating."
+    ],
+    "sources": [
+      {
+        "label": "Universal Registration Document 2025 · Social 1.4.2 (p. 146)",
+        "url": "https://urd.lvmh.com/en/2025"
+      },
+      {
+        "label": "Sephora Sweden · LVMH ownership",
+        "url": "https://www.sephora.se/om-sephora_SC.html"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "status": "incomparable",
+    "alias": "Sephora",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Sephora"
+        ],
+        "url": "https://www.sephora.se/om-sephora_SC.html"
+      }
+    ]
+  }
+]);

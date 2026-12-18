@@ -1201,5 +1201,77 @@
         "url": "https://jobb.dufry.se/"
       }
     ]
+  },
+  {
+    "name": "adidas",
+    "scope": "adidas AG · global group",
+    "year": "2025",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, total remuneration",
+        "url": "https://report.adidas-group.com/2025/en/group-management-report-sustainability-statement/esrs-s1-own-workforce/metrics-and-targets.html"
+      },
+      {
+        "label": "adidas · Swedish retail stores",
+        "url": "https://www.adidas.se/stores/sweden/stockholm"
+      }
+    ]
+  },
+  {
+    "name": "PUMA",
+    "scope": "PUMA SE · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, T.65",
+        "url": "https://annual-report.puma.com/2025/en/combined-management-report/sustainability-statement/social-information/s1-own-workforce/index.html"
+      },
+      {
+        "label": "PUMA · Swedish direct consumer sales",
+        "url": "https://eu.puma.com/se/en/help/faq"
+      }
+    ]
+  },
+  {
+    "name": "Zalando",
+    "scope": "Zalando SE · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 195",
+        "url": "https://corporate.zalando.com/sites/default/files/media-download/zalando-se_en_full-csrd-esrs-report_annual-report_2025.pdf#page=195"
+      },
+      {
+        "label": "Zalando · ABOUT YOU acquisition",
+        "url": "https://corporate.zalando.com/en/investor-relations/zalando-and-about-you-successfully-complete-transaction"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://corporate.zalando.com/en/investor-relations/zalando-and-about-you-successfully-complete-transaction"
+      }
+    ]
+  },
+  {
+    "name": "LVMH",
+    "scope": "LVMH SE · global group",
+    "year": "2025",
+    "status": "incomparable",
+    "sources": [
+      {
+        "label": "Universal Registration Document 2025 · Social 1.4.2 (p. 146)",
+        "url": "https://urd.lvmh.com/en/2025"
+      },
+      {
+        "label": "Sephora Sweden · LVMH ownership",
+        "url": "https://www.sephora.se/om-sephora_SC.html"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.sephora.se/om-sephora_SC.html"
+      }
+    ]
   }
 ]
