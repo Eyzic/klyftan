@@ -8,16 +8,16 @@ const vm = require('node:vm');
 const ctx=vm.createContext({});
 vm.runInContext(fs.readFileSync('data.js','utf8')+'\nthis.count=data.length;',ctx);
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'klyftan-chrome-'));
-function render(name,query='') {
+function render(name,query='',width=1280) {
   const file=path.resolve('_site',name);
   const html=fs.readFileSync(file,'utf8');
   assert(!/<script src="(?:data|site-config|correction-log)\.js"/.test(html),'Local script must be inlined');
   // Serialize the live textarea value, which is not reflected in ordinary DOM markup.
-  const probe = '<script>const detailsProbe=document.getElementById("details");if(detailsProbe)detailsProbe.setAttribute("data-test-value",detailsProbe.value);</script>';
+  const probe = '<script>const detailsProbe=document.getElementById("details");if(detailsProbe)detailsProbe.setAttribute("data-test-value",detailsProbe.value);const slogan=document.querySelector(".slogan");if(slogan){const lines=[...slogan.children];const fits=lines.every(x=>{const r=document.createRange();r.selectNodeContents(x);return r.getBoundingClientRect().width<=x.clientWidth+1});document.body.dataset.sloganFits=String(fits);document.body.dataset.sloganLines=String(lines.length);document.body.dataset.searchBeforeLegend=String(document.getElementById("search").getBoundingClientRect().top<document.getElementById("legendDetails").getBoundingClientRect().top);document.body.dataset.compact=String(matchMedia("(max-width: 850px)").matches);document.body.dataset.researchClosed=String(!document.getElementById("researchDetails").open);document.body.dataset.legendClosed=String(!document.getElementById("legendDetails").open);}</script>';
   const testFile=path.join(profile,name);
   fs.writeFileSync(testFile,html.replace('</body>',probe+'</body>'));
   const result=spawnSync(process.env.CHROME_BIN || 'google-chrome',[
-    '--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu',
+    '--headless','--window-size='+width+',900','--no-sandbox','--disable-dev-shm-usage','--disable-gpu',
     '--no-first-run','--no-default-browser-check','--user-data-dir='+profile,
     '--dump-dom',pathToFileURL(testFile).href+query
   ],{encoding:'utf8',timeout:45000,maxBuffer:16*1024*1024});
@@ -32,6 +32,12 @@ try{
     assert.equal((home.match(/<article class="company"/g)||[]).length,ctx.count,'Directory must render every company: '+lang);
     assert.equal((home.match(/<button style="--c:[^"]*" data-tier=/g)||[]).length,6,'Legend must render six bands');
     assert(home.includes('data-sort="ratio"'));
+    assert(home.includes('data-slogan-lines="3"')&&home.includes('data-slogan-fits="true"'),'Desktop slogan layout');
+    const mobile=render('index.html','?lang='+lang,360);
+    assert(mobile.includes('data-compact="true"'),'Compact viewport required');
+    assert(mobile.includes('data-slogan-lines="3"')&&mobile.includes('data-slogan-fits="true"'),'Compact slogan layout');
+    assert(mobile.includes('data-search-before-legend="true"'),'Search precedes legend');
+    assert(mobile.includes('data-research-closed="true"')&&mobile.includes('data-legend-closed="true"'),'Supporting sections collapsed on compact screens');
     const company=render('company.html','?id=synsam&lang='+lang);
     assert(company.includes('34,4×')||company.includes('34.4×'),'Reported mean must render');
     assert(company.includes('href="median.html?lang='+lang+'"'),'Mean explanation link must render');
