@@ -109,8 +109,8 @@ const brandDirectory={
       }
     ],
     "note": [
-      "Vissa butiker är handlarägda. Anslutning eller delägande innebär inte att butikens anställda omfattas av koncernkvoten.",
-      "Some stores are independently owned. Affiliation or part-ownership does not establish that store employees are covered by the group ratio."
+      "Axfoods kvot gäller koncernens anställda. Av 203 Hemköpsbutiker vid utgången av 2025 var 69 koncernägda och 134 handlarägda. Handlarägda butiker är separata arbetsgivare; deras löner ingår normalt inte i Axfoods koncernkvot. En anslutning eller ett delägande visar inte i sig att en verksamhets anställda ingår.",
+      "Axfood\u0027s ratio covers group employees. Of 203 Hemköp stores at year-end 2025, 69 were group-owned and 134 retailer-owned. Independently owned stores are separate employers; their wages are normally outside Axfood\u0027s group ratio. Affiliation or partial ownership alone does not establish employee coverage."
     ]
   },
   "H&M": {
@@ -334,8 +334,8 @@ const brandDirectory={
       }
     ],
     "note": [
-      "Koncernens rapporterade kvot är inte en separat kvot för varje varumärke eller eventuell franchisetagare.",
-      "The reported group ratio is not a separate ratio for each brand or franchisee."
+      "Kvoten 24× gäller Byggmax Groups rapporterade personal i koncernens löne- och HR-system, inte en separat beräkning för varje varumärke, butik eller land. Pension ingår.",
+      "The 24× ratio covers the employees reported through Byggmax Group payroll and HR systems, not a separate calculation for each brand, store or country. Pension costs are included."
     ]
   }
 };
@@ -1406,3 +1406,6 @@ const expansionRows=[
   }
 ];
 data.push(...expansionRows);
+
+// Additional primary source for the Hemköp ownership distinction.
+data.find(d=>d.name==='Axfood').sources.push({"label":"Hemköp · ownership and store counts 2025","url":"https://www.axfood.com/about-axfood/the-axfood-family/hemkop/"});
