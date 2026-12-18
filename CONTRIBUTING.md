@@ -76,6 +76,8 @@ Webbläsartesterna kräver Chrome. Ange `CHROME_BIN` vid behov. Bygget bäddar i
 
 ### Företagsupptäckt via SCB
 
+Det separata arbetsflödet [SCB company discovery](https://github.com/Eyzic/klyftan/actions/workflows/scb-discovery.yml) körs årligen den 15 september kl. 06.17 UTC eller manuellt via Run workflow. Veckokontrollen gör inga SCB-anrop. Efter godkänd körmiljö görs en första genomgång manuellt; därefter räcker normalt den årliga kontrollen. En separat granskningsuppgift visar högst tolv nya prioriterade kandidater. Hela det filtrerade kandidaturvalet kan hämtas från körningens artefakt `companies-queue` i upp till 90 dagar. GitHub kan inaktivera schemalagda arbetsflöden i offentliga arkiv efter 60 dagars inaktivitet; kontrollera att schemat fortfarande är aktivt inför årskontrollen.
+
 - Källa: SCB, egen bearbetning. SNI 47, juridisk form 49, verksamhetsstatus 1 samt anställdklass 6–16 eller omsättningsklass 8–12.
 - Omsättningsklassen bygger på momsredovisning, inte verifierad nettoomsättning. Den begränsade listan saknar omsättningsår; omsättningsklassen anges utifrån det filtrerade anropet. Kontrollera urval och koncerntillhörighet manuellt. Primär SNI 47 är ett första urval och kan missa koncerner.
 - API-nyckeln hämtas endast av företagsjobbet från GitHub Actions-hemligheten `SCB_API_KEY`. Ingen nyckel i kod, loggar eller ärenden.

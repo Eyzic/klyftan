@@ -8,6 +8,7 @@ import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent
 TITLE = 'Veckans granskningsunderlag'
+SCB_TITLE = 'SCB – företagskandidater'
 MARKER = re.compile(r'<!-- klyftan:([a-f0-9]{24}) -->')
 GROUPS = [('report_finding','Rapportfynd att verifiera'),('company_candidate','Företagskandidater från SCB'),('source_broken','Befintliga länkar som kan vara trasiga'),('source_moved','Befintliga länkar som har flyttats')]
 
@@ -86,13 +87,18 @@ def main():
     seen = set()
     for page in prior:
         for issue in page:
-            if issue.get('user',{}).get('login')=='github-actions[bot]' and issue.get('title','').startswith(TITLE):
+            if issue.get('user',{}).get('login')=='github-actions[bot]' and issue.get('title','').startswith((TITLE,SCB_TITLE)):
                 seen.update(MARKER.findall(issue.get('body') or ''))
     body = make_body(events,seen)
     if not body:
         print('No new review leads.')
         return
-    print(gh('issue','create','--repo',repo,'--title',TITLE,'--assignee','Eyzic','--body-file','-',input=body))
+    title=SCB_TITLE if os.getenv('KLYFTAN_REVIEW_TITLE')==SCB_TITLE else TITLE
+    run=os.getenv('KLYFTAN_SCAN_RUN','')
+    if title==SCB_TITLE and run.isdigit():
+        total=sum(e['kind']=='company_candidate' for e in events)
+        body+=f'\n\nUrvalet ovan visar högst 12 nya kandidater. Hela det filtrerade underlaget ({total} kandidater, inklusive tidigare granskade) finns som artefakten `companies-queue` i [körningen](https://github.com/{repo}/actions/runs/{run}) i upp till 90 dagar. Inga rådata eller kontaktuppgifter ingår.'
+    print(gh('issue','create','--repo',repo,'--title',title,'--assignee','Eyzic','--body-file','-',input=body))
 
 if __name__ == '__main__':
     main()
