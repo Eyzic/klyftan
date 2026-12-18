@@ -659,46 +659,6 @@
     ]
   },
   {
-    "name": "NetOnNet",
-    "scope": "NetOnNet AB · Swedish entity within Komplett Group",
-    "year": "—",
-    "status": "review",
-    "sources": [
-      {
-        "label": "Parent report 2025 · subsidiary information (PDF)",
-        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
-      }
-    ]
-  },
-  {
-    "name": "Webhallen",
-    "scope": "Webhallen Sverige AB · Swedish entity within Komplett Group",
-    "year": "—",
-    "status": "review",
-    "sources": [
-      {
-        "label": "Parent report 2025 · subsidiary information (PDF)",
-        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
-      },
-      {
-        "label": "Company information / retail operations",
-        "url": "https://career.webhallen.com/"
-      }
-    ]
-  },
-  {
-    "name": "Komplett Sverige",
-    "scope": "Komplett Services Sweden AB · Swedish entity",
-    "year": "—",
-    "status": "review",
-    "sources": [
-      {
-        "label": "Parent report 2025 · subsidiary information (PDF)",
-        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
-      }
-    ]
-  },
-  {
     "name": "POWER",
     "scope": "Power Sverige AB · Swedish entity",
     "year": "—",
@@ -731,18 +691,6 @@
       {
         "label": "Parent financial and sustainability reports 2025",
         "url": "https://tokmannigroup.com/en/investors/reports-and-presentations/financial-corporate-governance-and-sustainability-reports-2025/"
-      }
-    ]
-  },
-  {
-    "name": "KICKS",
-    "scope": "KICKS Kosmetikkedjan AB · Swedish entity",
-    "year": "—",
-    "status": "review",
-    "sources": [
-      {
-        "label": "Official report / report publication",
-        "url": "https://www.kicks.se/om-kicks/hallbarhet/hallbarhetsrapport"
       }
     ]
   },
@@ -1047,6 +995,146 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://varner.com/en/about-us/"
+      }
+    ]
+  },
+  {
+    "name": "Komplett Group",
+    "scope": "Komplett ASA · group",
+    "year": "2025",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "Report 2025 · p. 84 (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf#page=84"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf#page=84"
+      }
+    ]
+  },
+  {
+    "name": "Matas Group",
+    "scope": "Matas A/S · group",
+    "year": "2025/26",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "Report 2025/26 · p. 23 (PDF)",
+        "url": "https://docs.publicnow.com/viewDoc?filename=137532%5CEXT%5C761C8D16EF21ED8FD616E11A0EB4F913CBB565DA_BDFA7A919A1A3E1F47D7C4199FCBCB38152ED977.PDF#page=23"
+      },
+      {
+        "label": "Matas Group · corporate governance and remuneration reports",
+        "url": "https://matasgroup.com/governance/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://matasgroup.com/governance/"
+      }
+    ]
+  },
+  {
+    "name": "Gina Tricot",
+    "scope": "Gina Tricot · own workforce, group report",
+    "year": "2025",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "Report 2025 · p. 36 (PDF)",
+        "url": "https://a.storyblok.com/f/288317571359012/x/7aacd902fb/final-ginatricot_sustainabilityreport_2025_v2.pdf#page=36"
+      }
+    ]
+  },
+  {
+    "name": "Costco",
+    "scope": "Costco Wholesale Corporation · US reporting scope",
+    "year": "2026",
+    "status": "incomparable",
+    "sources": [
+      {
+        "label": "2026 Proxy Statement · PDF pp. 27–28",
+        "url": "https://s201.q4cdn.com/287523651/files/doc_financials/2026/ar/COSTCO-WHOLESALE-CORP-2026-Proxy-Statement.pdf#page=27"
+      },
+      {
+        "label": "Swedish warehouse expansion · property owner announcement",
+        "url": "https://mfn.se/a/prisma-properties-2/prisma-properties-signs-25-year-lease-agreement-with-costco-in-kungens-kurva"
+      }
+    ]
+  },
+  {
+    "name": "Homeco",
+    "scope": "Homeco AS · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Homeco · investor information",
+        "url": "https://www.homeco.no/investor"
+      },
+      {
+        "label": "Homeco · Cervera",
+        "url": "https://www.homeco.no/companies/cervera"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.homeco.no/companies/cervera"
+      }
+    ]
+  },
+  {
+    "name": "Rituals",
+    "scope": "Rituals Cosmetics · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Rituals · sustainability report 2025",
+        "url": "https://sustainability.rituals.com/2025/home"
+      }
+    ]
+  },
+  {
+    "name": "BESTSELLER",
+    "scope": "BESTSELLER A/S · group",
+    "year": "2025/26",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025/26 (PDF)",
+        "url": "https://bestseller.com/media/hdknbnta/bestseller_ar_25-26_100_ppi.pdf"
+      },
+      {
+        "label": "BESTSELLER · reports",
+        "url": "https://bestseller.com/sustainability/reporting/reports"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://bestseller.com/media/hdknbnta/bestseller_ar_25-26_100_ppi.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Lager 157",
+    "scope": "Lager 157 · retail operations",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Lager 157 · sustainability information",
+        "url": "https://www.lager157.com/sv-se/hallbarhet/"
+      }
+    ]
+  },
+  {
+    "name": "Normal",
+    "scope": "NORMAL A/S · group (Denmark)",
+    "year": "2025/26",
+    "status": "review",
+    "sources": [
+      {
+        "label": "NORMAL A/S · 2025/26 filing lead",
+        "url": "https://datapublica.dk/en/companies/34883793-normal-a-s/financials"
       }
     ]
   }

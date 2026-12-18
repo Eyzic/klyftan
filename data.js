@@ -2062,3 +2062,342 @@ data.push(...[
     ]
   }
 ]);
+
+// Maintainer-approved group consolidation and retail additions, 2026-12-18.
+for (let i=data.length-1;i>=0;i--) if (["netonnet","webhallen","komplett-sverige","kicks"].includes(data[i].id)) data.splice(i,1);
+data.push(...[
+  {
+    "name": "Komplett Group",
+    "id": "komplett-sverige",
+    "cat": "electronics",
+    "scope": "Komplett ASA · group",
+    "year": "2025",
+    "type": "reported",
+    "ratio": 16.5,
+    "note": [
+      "Högst betald / median total årsersättning för koncernen. Fast och rörlig ersättning samt naturaförmåner ingår; harmoniserade definitioner av heltidsekvivalenter. 16,5 gånger motsvarar att medianen är cirka 6 % av den högsta ersättningen. Första rapporteringsåret.",
+      "Highest paid / median annual total compensation at group level. Includes fixed pay, variable pay and benefits in kind; harmonised full-time equivalent definitions. A ratio of 16.5 means median pay is approximately 6% of the highest pay. First year of reporting."
+    ],
+    "sources": [
+      {
+        "label": "Report 2025 · p. 84 (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf#page=84"
+      }
+    ],
+    "history": [
+      {
+        "year": "2025",
+        "ratio": 16.5
+      }
+    ],
+    "comparable": false,
+    "historyNote": null,
+    "review": {
+      "date": "2026-12-18",
+      "page": "84",
+      "method": "report-text",
+      "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf#page=84"
+    },
+    "manualReview": {
+      "date": "2026-12-18",
+      "period": "2025",
+      "ratio": 16.5,
+      "source": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf#page=84"
+    },
+    "alias": "Komplett · NetOnNet · Webhallen",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Komplett",
+          "NetOnNet",
+          "Webhallen"
+        ],
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf#page=84"
+      }
+    ],
+    "legacyIds": [
+      "netonnet",
+      "webhallen"
+    ]
+  },
+  {
+    "name": "Matas Group",
+    "id": "kicks",
+    "cat": "beauty",
+    "scope": "Matas A/S · group",
+    "year": "2025/26",
+    "type": "reported",
+    "ratio": 94,
+    "note": [
+      "ESRS S1-16 97(b): högst betald / median total årsersättning på koncernnivå. Finansdirektören var högst betald 2025/26. Jämförelsetalet 115 för 2024/25 är omräknat av bolaget (tidigare 78); ingen säker trend visas i avvaktan på separat metodkontroll.",
+      "ESRS S1-16 97(b): highest paid / median annual total remuneration at group level. The CFO was the highest paid individual in 2025/26. The issuer restated the 2024/25 comparative to 115 (previously 78); no trend shown pending separate methodology review."
+    ],
+    "sources": [
+      {
+        "label": "Report 2025/26 · p. 23 (PDF)",
+        "url": "https://docs.publicnow.com/viewDoc?filename=137532%5CEXT%5C761C8D16EF21ED8FD616E11A0EB4F913CBB565DA_BDFA7A919A1A3E1F47D7C4199FCBCB38152ED977.PDF#page=23"
+      },
+      {
+        "label": "Matas Group · corporate governance and remuneration reports",
+        "url": "https://matasgroup.com/governance/"
+      }
+    ],
+    "history": [
+      {
+        "year": "2024/25",
+        "ratio": 115
+      },
+      {
+        "year": "2025/26",
+        "ratio": 94
+      }
+    ],
+    "comparable": false,
+    "historyNote": [
+      "115 är bolagets omräknade jämförelsetal, inte en uppskattning.",
+      "115 is the issuer's restated comparative, not an estimate."
+    ],
+    "review": {
+      "date": "2026-12-18",
+      "page": "23",
+      "method": "report-text",
+      "url": "https://docs.publicnow.com/viewDoc?filename=137532%5CEXT%5C761C8D16EF21ED8FD616E11A0EB4F913CBB565DA_BDFA7A919A1A3E1F47D7C4199FCBCB38152ED977.PDF#page=23"
+    },
+    "manualReview": {
+      "date": "2026-12-18",
+      "period": "2025/26",
+      "ratio": 94,
+      "source": "https://docs.publicnow.com/viewDoc?filename=137532%5CEXT%5C761C8D16EF21ED8FD616E11A0EB4F913CBB565DA_BDFA7A919A1A3E1F47D7C4199FCBCB38152ED977.PDF#page=23"
+    },
+    "alias": "KICKS · Matas",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "KICKS",
+          "Matas"
+        ],
+        "url": "https://matasgroup.com/governance/"
+      }
+    ]
+  },
+  {
+    "name": "Gina Tricot",
+    "id": "gina-tricot",
+    "cat": "fashion",
+    "scope": "Gina Tricot · own workforce, group report",
+    "year": "2025",
+    "type": "reported",
+    "ratio": 4.1,
+    "note": [
+      "Hållbarhetsrapport 2025, s. 36, anger ersättningskvoten mellan högst betald och median till 4,1 under egen arbetskraft. Tabellen anger inte uttryckligen ersättningskomponenter, helårs-/heltidsjustering eller om högst betald exkluderas från medianen. Ingen egen uppskattning.",
+      "2025 Sustainability Report, p. 36, reports a highest-paid-to-median ratio of 4.1 under own workforce. The table does not explicitly specify pay components, full-year/full-time adjustment or whether the highest-paid person is excluded from the median. No estimate by Klyftan."
+    ],
+    "sources": [
+      {
+        "label": "Report 2025 · p. 36 (PDF)",
+        "url": "https://a.storyblok.com/f/288317571359012/x/7aacd902fb/final-ginatricot_sustainabilityreport_2025_v2.pdf#page=36"
+      }
+    ],
+    "history": [
+      {
+        "year": "2025",
+        "ratio": 4.1
+      }
+    ],
+    "comparable": false,
+    "historyNote": null,
+    "review": {
+      "date": "2026-12-18",
+      "page": "36",
+      "method": "report-text",
+      "url": "https://a.storyblok.com/f/288317571359012/x/7aacd902fb/final-ginatricot_sustainabilityreport_2025_v2.pdf#page=36"
+    },
+    "manualReview": {
+      "date": "2026-12-18",
+      "period": "2025",
+      "ratio": 4.1,
+      "source": "https://a.storyblok.com/f/288317571359012/x/7aacd902fb/final-ginatricot_sustainabilityreport_2025_v2.pdf#page=36"
+    }
+  },
+  {
+    "name": "Costco",
+    "id": "costco",
+    "cat": "food",
+    "scope": "Costco Wholesale Corporation · US reporting scope",
+    "year": "2026",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Verksamhet i Sverige (Täby och Malmö). Proxy statement 2026 anger 281:1 enligt amerikanska regler, men svenska anställda exkluderas från medianurvalet. Ingen jämförbar koncernkvot verifierad eller färgklassning.",
+      "Operates in Sweden (Täby and Malmö). The 2026 proxy statement reports 281:1 under US rules but excludes Swedish employees when identifying the median. No comparable group ratio verified or colour rating."
+    ],
+    "sources": [
+      {
+        "label": "2026 Proxy Statement · PDF pp. 27–28",
+        "url": "https://s201.q4cdn.com/287523651/files/doc_financials/2026/ar/COSTCO-WHOLESALE-CORP-2026-Proxy-Statement.pdf#page=27"
+      },
+      {
+        "label": "Swedish warehouse expansion · property owner announcement",
+        "url": "https://mfn.se/a/prisma-properties-2/prisma-properties-signs-25-year-lease-agreement-with-costco-in-kungens-kurva"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "status": "incomparable"
+  },
+  {
+    "name": "Homeco",
+    "id": "homeco",
+    "cat": "home",
+    "scope": "Homeco AS · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Moderbolag till Cervera. Projektansvarig har granskat rapporten utan att hitta en mediankvot. Fortsatt under granskning.",
+      "Cervera's parent company. The maintainer reviewed the report but did not find a median ratio. Remains under review."
+    ],
+    "sources": [
+      {
+        "label": "Homeco · investor information",
+        "url": "https://www.homeco.no/investor"
+      },
+      {
+        "label": "Homeco · Cervera",
+        "url": "https://www.homeco.no/companies/cervera"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Cervera",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Cervera"
+        ],
+        "url": "https://www.homeco.no/companies/cervera"
+      }
+    ]
+  },
+  {
+    "name": "Rituals",
+    "id": "rituals",
+    "cat": "beauty",
+    "scope": "Rituals Cosmetics · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Hållbarhetsinformation finns online; ingen jämförbar mediankvot verifierad. Fortsatt under granskning.",
+      "Sustainability information is available online; no comparable median ratio verified. Remains under review."
+    ],
+    "sources": [
+      {
+        "label": "Rituals · sustainability report 2025",
+        "url": "https://sustainability.rituals.com/2025/home"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "BESTSELLER",
+    "id": "bestseller",
+    "cat": "fashion",
+    "scope": "BESTSELLER A/S · group",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Årsrapport 2025/26 anger att bolaget förbereder CSRD-rapportering. Ingen jämförbar mediankvot verifierad.",
+      "The 2025/26 annual report states the company is preparing for CSRD reporting. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025/26 (PDF)",
+        "url": "https://bestseller.com/media/hdknbnta/bestseller_ar_25-26_100_ppi.pdf"
+      },
+      {
+        "label": "BESTSELLER · reports",
+        "url": "https://bestseller.com/sustainability/reporting/reports"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "JACK & JONES · VERO MODA · ONLY",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "JACK & JONES",
+          "VERO MODA",
+          "ONLY"
+        ],
+        "url": "https://bestseller.com/media/hdknbnta/bestseller_ar_25-26_100_ppi.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Lager 157",
+    "id": "lager-157",
+    "cat": "fashion",
+    "scope": "Lager 157 · retail operations",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Hållbarhetsinformation lokaliserad. Ingen jämförbar mediankvot verifierad.",
+      "Sustainability information located. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Lager 157 · sustainability information",
+        "url": "https://www.lager157.com/sv-se/hallbarhet/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Normal",
+    "id": "normal",
+    "cat": "beauty",
+    "scope": "NORMAL A/S · group (Denmark)",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Årsredovisning för 2025/26 lokaliserad via dansk företagsdatabas. Ingen jämförbar mediankvot verifierad.",
+      "2025/26 financial statements located via a Danish company-data service. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "NORMAL A/S · 2025/26 filing lead",
+        "url": "https://datapublica.dk/en/companies/34883793-normal-a-s/financials"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
