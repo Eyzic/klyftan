@@ -4069,3 +4069,69 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Maintainer verified Reitan's Swedish-entity ratio; exact Volvo Cars source located.
+Object.assign(data.find(r=>r.id==='reitan-convenience-sweden'),{
+  "type": "reported",
+  "ratio": 4.3,
+  "ratingExcluded": true,
+  "note": [
+    "GRI 2-21: VD:s ersättning jämfört med mediananställd i Reitan Convenience Sweden AB, 4,3 (2025). Endast ett av 379 försäljningsställen drevs med bolagets egen personal vid årets slut. Kvoten avser det svenska bolaget, inte hela Reitan Retail eller franchisetagarnas anställda. Ersättningskomponenter och heltidsjustering anges inte uttryckligen. Ingen färgklassning på grund av begränsad omfattning.",
+    "GRI 2-21: CEO remuneration relative to median employee in Reitan Convenience Sweden AB, 4.3 (2025). Only one of 379 outlets was operated with the company's own staff at year-end. The ratio covers the Swedish company, not all Reitan Retail or franchisees' employees. Pay components and full-time adjustment are not expressly specified. No colour rating due to limited scope."
+  ],
+  "history": [
+    {
+      "year": "2023",
+      "ratio": 4.2
+    },
+    {
+      "year": "2024",
+      "ratio": 4.2
+    },
+    {
+      "year": "2025",
+      "ratio": 4.3
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "Äldre jämförelsetal enligt 2025 års rapport; separat metodkontroll återstår.",
+    "Historical comparatives as reported in 2025; separate methodology review pending."
+  ],
+  "review": {
+    "date": "2026-12-19",
+    "page": "48 (PDF 25)",
+    "method": "report-text",
+    "url": "https://storage.googleapis.com/pressbyran-media-bucket-prod/public/30c46794-rcs_ars-och_hallbarhetsredovisning_uppslag_150_ppi.pdf#page=25"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 4.3,
+    "source": "https://storage.googleapis.com/pressbyran-media-bucket-prod/public/30c46794-rcs_ars-och_hallbarhetsredovisning_uppslag_150_ppi.pdf#page=25"
+  }
+});
+Object.assign(data.find(r=>r.id==='volvo-cars'),{
+  "sources": [
+    {
+      "label": "Annual and sustainability report 2025 · remuneration metrics, p. 185",
+      "url": "https://docs.publicnow.com/viewDoc?filename=3822%5CEXT%5C9D6236CCE2D3D2998B7A8E2910D398DB4E412204_4596DB6AFDAE23598FCD08944A37E81714899690.PDF#page=185"
+    },
+    {
+      "label": "Annual and sustainability report 2025 · definitions, p. 188",
+      "url": "https://docs.publicnow.com/viewDoc?filename=3822%5CEXT%5C9D6236CCE2D3D2998B7A8E2910D398DB4E412204_4596DB6AFDAE23598FCD08944A37E81714899690.PDF#page=188"
+    },
+    {
+      "label": "Annual and sustainability report 2025 · pp. 185–188",
+      "url": "https://investors.volvocars.com/en/governance/general-meetings/annual-general-meeting-2026"
+    },
+    {
+      "label": "Volvo Car Retail · group ownership and operations",
+      "url": "https://www.volvocarretail.se/om-oss"
+    }
+  ],
+  "note": [
+    "Koncernen bedriver direkt konsumenthandel genom bland annat Volvo Car Retail. Årsrapporten s. 185 redovisar en koncernmediankvot; definition s. 188. Manuell kontroll återstår. Fristående återförsäljare är egna arbetsgivare.",
+    "The group conducts direct consumer retail through Volvo Car Retail, among others. Annual report p. 185 reports a group median ratio; definition on p. 188. Human verification pending. Independent dealers are separate employers."
+  ]
+});
