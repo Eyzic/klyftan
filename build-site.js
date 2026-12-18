@@ -16,5 +16,6 @@ for (const name of pages) {
   fs.writeFileSync(path.join(out, name), compiled);
 }
 for (const name of scripts) fs.copyFileSync(name, path.join(out, name));
+fs.copyFileSync('LICENSE', path.join(out, 'LICENSE'));
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 console.log('Pages assets built with self-contained HTML.');

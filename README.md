@@ -18,11 +18,10 @@ Independent noncommercial consumer information project about disclosed pay ratio
 - No permanent report copies and no private archive. The monitor reads public source bytes in memory and stores hashes and link metadata only, not report contents. Respect applicable access and copying restrictions; no circumvention. Never commit or attach full reports, screenshots, personal information, confidential material or credentials. Public Git history and forks can retain deleted content. The ignore rules are a convenience, not a security guarantee.
 - Corrections and new public source links can be submitted via public GitHub Issues or pull requests. A GitHub account is required. Review before changing data; update `correction-log.js` for material corrections. Do not submit personal information or confidential documents. GitHub is a third-party service; a separate private channel may be needed for privacy or legal requests.
 
-## Human verification and remuneration components
+## Human verification
 - Every new or changed numerical ratio needs manual verification against the public original before publication. Current median ratings must match a maintainer approval record (period, figure and reviewed source) in `data.js`; the deployment validator checks that record. Automation cannot establish that a real human performed the check, so approvals remain the maintainer's responsibility.
 - Existing historical ratios and the separate mean figure were researched from report text but are not covered by the maintainer's confirmation of the eight current median figures. They are explicitly labelled as awaiting separate manual verification.
-- Under ESRS S1 AR 101 and EFRAG Q&A 389, the same remuneration components should be considered for the highest-paid person and other employees. Mandatory employer social insurance/payroll charges are distinct from gross pay and are not explicitly listed in AR 101. Distinguish these charges from pension and employee benefits. Record inclusion/exclusion where specified, otherwise state uncertainty; never infer or recalculate an adjusted company ratio. Withhold a rating if a known material asymmetry makes it incomparable.
-- Source: [EFRAG Q&A 389](https://knowledgehub.efrag.org/eng/qa-table/590).
+- Check that the remuneration definitions used for both sides of the reported ratio are consistent. Flag unclear definitions and withhold a rating where a known material inconsistency makes it incomparable. Do not recalculate company ratios.
 
 ## Coverage policy
 - Include relevant Swedish retail ABs or operating groups with annual net sales of at least SEK 100 million OR at least 50 employees. Smaller businesses with a verified median remuneration ratio can qualify as exceptions. Prioritize companies above SEK 1 billion in annual sales.
@@ -53,3 +52,9 @@ Public submissions require only an explanation and an openly accessible source l
 
 ## Rendering regression checks
 Run `node build-site.js` and `node smoke-test.js` (requires Chrome; set `CHROME_BIN` if needed). The Pages build inlines local scripts so cached HTML cannot load a mismatched data schema. The deployment checks that the directory, legend, profile, contribution form and median demo render in both languages before publishing.
+
+## Licence
+
+Klyftan is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). See [LICENSE](LICENSE). This applies to the project's original work in this repository to the extent that the contributors hold the relevant rights. Third-party reports, trademarks and other third-party material are not relicensed, and no exclusive rights are claimed over underlying public facts. Klyftan itself is noncommercial; the licence permits commercial reuse subject to its terms.
+
+Copyright 2026 Klyftan contributors.
