@@ -34,3 +34,6 @@ Independent noncommercial consumer information project about disclosed pay ratio
 Expected site URL after successful deployment: https://eyzic.github.io/klyftan/.
 
 Public submissions require only an explanation and an openly accessible source link. The maintainer reviews each submission; no automated changes to published ratings. The fictional median demonstration is available in `median.html`.
+
+## Rendering regression checks
+Run `node build-site.js` and `node smoke-test.js` (requires Chrome; set `CHROME_BIN` if needed). The Pages build inlines local scripts so cached HTML cannot load a mismatched data schema. The deployment checks that the directory, legend, profile, contribution form and median demo render in both languages before publishing.
