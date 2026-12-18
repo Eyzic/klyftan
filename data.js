@@ -1509,3 +1509,73 @@ data.find(r=>r.name==='Thule').sources.unshift({"label":"Annual report 2025 · S
 const evidenceStatus=d=>d.type==='reported'?'reported':d.type==='mean'?'mean':d.status||'review';
 const evidenceLabels={sv:{reported:'Bolagsredovisad – median',mean:'Bolagsredovisad – genomsnitt',review:'Under granskning',notMaterial:'Ej väsentlig enligt bolaget',incomparable:'Ej jämförbar',ambiguous:'Oklar redovisning',notDisclosed:'Ej offentligt redovisad'},en:{reported:'Company-reported – median',mean:'Company-reported – mean',review:'Under review',notMaterial:'Deemed non-material by company',incomparable:'Not comparable',ambiguous:'Ambiguous disclosure',notDisclosed:'Not publicly disclosed'}};
 const evidenceLabel=(d,lang)=>evidenceLabels[lang][evidenceStatus(d)];
+
+// 2026-12-18: review of the eight published median ratios against issuer-report text.
+// This verifies transcription and disclosed definitions, not payroll data or visual PDF pages.
+const sourceReview={
+  "Clas Ohlson": {
+    "ratio": 55,
+    "page": "81",
+    "url": "https://mb.cision.com/Main/1116/4370483/4179926.pdf#page=81",
+    "note": [
+      "VD / medianersättning. Alla som varit anställda och fått ersättning under räkenskapsåret 1 maj 2025–30 april 2026, exklusive VD. Medianpopulationens ersättning omräknas till heltid; fast och relevant rörlig ersättning, förmåner och incitament ingår.",
+      "CEO / median remuneration. Employees employed and remunerated during 1 May 2025–30 April 2026, excluding CEO. Employee remuneration adjusted to full-time; fixed and relevant variable remuneration, benefits and incentives included."
+    ]
+  },
+  "Axfood": {
+    "ratio": 28,
+    "page": "83",
+    "url": "https://mb.cision.com/Main/1306/4310375/3943712.pdf#page=83",
+    "note": [
+      "Högst betald / medianersättning för övriga anställda som fått lön under året, omräknad till helårsekvivalenter. Pension, avgångsvederlag och kostnadsersättningar exkluderas. Metodändring 2025.",
+      "Highest paid / median remuneration of other employees paid during the year, converted to full-year equivalents. Excludes pensions, severance and expense reimbursements. Method changed in 2025."
+    ]
+  },
+  "H&M": {
+    "ratio": 90.4,
+    "page": "102, 104–105",
+    "url": "https://hmgroup.com/wp-content/uploads/2026/03/HM-Group-Annual-and-Sustainability-Report-2025.pdf#page=53",
+    "note": [
+      "Högst betald / medianersättning för övriga anställda globalt. Kontant ersättning och långsiktiga incitament ingår; naturaförmåner exkluderas. Heltidsjustering av just ersättningskvoten framgår inte uttryckligen av metodtexten.",
+      "Highest paid / median remuneration of other employees globally. Includes cash remuneration and long-term incentives; excludes benefits in kind. The methodology does not explicitly specify full-time adjustment of this ratio."
+    ]
+  },
+  "Lindex": {
+    "ratio": 17.81,
+    "page": "112",
+    "url": "https://oam.fi/cns-web/oam/viewAttachment.action?messageAttachmentId=339312#page=112",
+    "note": [
+      "Koncernmedian. Beräkningsunderlaget utgår från aktiva anställda med giltiga avtal vid årets slut; längre sammanhängande frånvaro exkluderas enligt löneunderlagets definition. Heltids- och helårsjusterad grundlön samt rörlig ersättning. Metodändring 2025.",
+      "Group median. Underlying pay data covers active employees with valid contracts at year-end and excludes long-term continuous absence as defined in the report. Full-time, full-year base pay plus variable pay. Method changed in 2025."
+    ]
+  },
+  "Boozt": {
+    "ratio": 29,
+    "page": "65–66",
+    "url": "https://storage.mfn.se/dfadd7c7-d227-4293-b084-99295099a7a2/uk-boozt-annual-report-2025.pdf#page=65",
+    "note": [
+      "Koncernmedian för samtliga dotterbolag. Utbetald beskattad lön, förmåner och pension; bonus hänförs till rätt år. Heltidsjustering av ersättningskvoten anges inte uttryckligen.",
+      "Group median covering all subsidiaries. Paid and taxed salary, benefits and pensions; bonuses allocated to the relevant year. Full-time adjustment of the remuneration ratio is not explicitly stated."
+    ]
+  },
+  "Byggmax": {
+    "ratio": 24,
+    "page": "57",
+    "url": "https://om.byggmax.se/sites/byggmax/files/pr/202603302514-1.pdf?ts=1774968856#page=57"
+  },
+  "Ellos Group": {
+    "ratio": 11.8,
+    "page": "64",
+    "url": "https://www.ellosgroup.com/sites/ellos-group/files/pr/202604159253-2.pdf?ts=1776322165#page=64",
+    "note": [
+      "VD / medianersättning för övriga anställda; fast och rörlig ersättning samt skattepliktiga förmåner, exklusive pension. Bolaget redovisar 15,5 för 2024 och förklarar nedgången med VD:s rörliga ersättning.",
+      "CEO / median remuneration of other employees; fixed and variable pay and taxable benefits, excluding pensions. The company reports 15.5 for 2024 and attributes the decrease to variable CEO remuneration."
+    ]
+  },
+  "Thule": {
+    "ratio": 34,
+    "page": "121",
+    "url": "https://www.thulegroup.com/sites/thulegroup/files/pr/20260414-20843e5a-a811-4133-8363-2953374c1f64-1.pdf#page=121"
+  }
+};
+for(const r of data){const a=sourceReview[r.name];if(!a)continue;r.review={date:'2026-12-18',page:a.page,method:'report-text',url:a.url};if(a.note)r.note=a.note;if(!r.sources.some(s=>s.url===a.url))r.sources.unshift({label:'Annual report · p. '+a.page+' (reviewed source)',url:a.url});}

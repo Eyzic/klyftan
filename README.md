@@ -1,8 +1,18 @@
 # Klyftan
 Independent noncommercial consumer information project about disclosed pay ratios in Swedish retail. Swedish and English; static website. Run `python -m http.server 8000` and visit `http://localhost:8000`.
 
+## Editorial principles
+
+- Public benefit comes before personal recognition, revenue or growth. Klyftan is free, noncommercial and independent.
+- Apply the same evidentiary standard to every company, including companies whose results support our values.
+- Keep facts, company-reported definitions, and editorial judgments distinct. Never infer misconduct from a high ratio, missing disclosure or a methodology change.
+- Prefer publicly accessible original reports. Verify the number, reporting period, employee scope, remuneration components and unit before classification. No project-calculated company ratios.
+- Respect independent retailers, privacy and third-party rights. Do not retain or redistribute report copies.
+- Welcome corrections, document material changes and withdraw unsupported figures. Community submissions are reviewed by the maintainer before publication.
+- Treat the project as an evolving consumer resource, not a comprehensive ethical assessment or payroll audit.
+
 ## Data and evidence policy
-- `data.js` contains 55 listings, 8 company-reported median ratios, 1 company-reported mean ratio and 46 other unclassified companies. No project-calculated remuneration estimates are published. Report text or extracts were reviewed previously; not every PDF was retrievable. Review all records and reporting scopes before publication.
+- `data.js` contains 55 listings, 8 company-reported median ratios, 1 company-reported mean ratio and 46 other unclassified companies. No project-calculated remuneration estimates are published. On 2026-12-18 all eight published median ratios matched the issuer-report text. PDF page images could not be independently retrieved; this verifies transcription and disclosed definitions, not underlying payroll. See [source review](SOURCE-REVIEW.md). Other records and ownership links remain subject to review.
 - The official scale uses reported median remuneration ratios only. ≤5 equitable, >5 to ≤10 acceptable, >10 to <20 borderline, 20 to <50 high, ≥50 extreme. Company-reported mean ratios remain grey and are labelled separately. Averages of subsidiary ratios and ambiguous units are not accepted as group ratios. Explicit non-materiality decisions are attributed to the company; incomplete research is labelled under review. A method break is not an improvement arrow.
 - Store facts, original source URLs, period, report location, methodology and historical figures. Record verification dates and document fingerprints when actually available; never invent them. A missing link is not evidence that the underlying figure is wrong. Seek replacement public sources, mark broken sources, and withdraw a current rating if it cannot be adequately substantiated. Keep corrections transparent.
 - No permanent report copies and no private archive. The monitor reads public source bytes in memory and stores hashes and link metadata only, not report contents. Respect applicable access and copying restrictions; no circumvention. Never commit or attach full reports, screenshots, personal information, confidential material or credentials. Public Git history and forks can retain deleted content. The ignore rules are a convenience, not a security guarantee.
