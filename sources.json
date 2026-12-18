@@ -464,8 +464,12 @@
   {
     "name": "Dustin",
     "scope": "Dustin Group AB (publ) · group",
-    "year": "—",
+    "year": "2025/26",
     "sources": [
+      {
+        "label": "Annual report · p. 60, 62 (reviewed source)",
+        "url": "https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=60"
+      },
       {
         "label": "Annual report 2024/25 · p. 63 (PDF)",
         "url": "https://www.dustingroup.com/sites/dustin/files/pr/202511182295-1.pdf#page=63"
@@ -473,6 +477,14 @@
       {
         "label": "Official report / report publication",
         "url": "https://www.dustingroup.com/en/press/annual-and-sustainability-report-dustin-group-2499016"
+      },
+      {
+        "label": "Annual report 2025/26 · S1 reporting principles, p. 62",
+        "url": "https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=62"
+      },
+      {
+        "label": "Dustin · official report archive",
+        "url": "https://www.dustingroup.com/en/reports"
       }
     ]
   },

@@ -15,7 +15,7 @@ Rapportera en rättelse eller ny uppgift via [klyftan.nu](https://klyftan.nu/cor
 
 AI får hjälpa till att hitta och tolka källor. Projektets ansvariga måste manuellt kontrollera originaluppgiften och godkänna varje ny eller ändrad kvot. En AI-kontroll är inte en manuell kontroll. En godkännandepost i koden är dokumentation, inte ett automatiskt bevis på att kontrollen har utförts.
 
-De åtta aktuella mediankvoterna kontrollerades manuellt den 18 december 2026. Äldre jämförelsetal och den separat redovisade genomsnittskvoten väntar på egen manuell kontroll. Se [källgranskningen](SOURCE-REVIEW.md).
+De ursprungliga åtta mediankvoterna och Dustins aktuella kvot kontrollerades manuellt den 18 december 2026. Äldre jämförelsetal och den separat redovisade genomsnittskvoten väntar på egen manuell kontroll. Se [källgranskningen](SOURCE-REVIEW.md).
 
 ## Klassning och urval
 

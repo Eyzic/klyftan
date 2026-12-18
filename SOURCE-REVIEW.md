@@ -29,3 +29,7 @@ No numerical changes were required. Axfood and Lindex historical ratios remain f
 ## Historical source leads
 
 Clas Ohlson states that 2025/26 was its first CSRD report. Earlier reports have been linked on the company profile; no comparable ratio has been verified for those periods. Absence of a figure has not been independently established by a full search of both PDFs.
+
+## Subsequent approval — Dustin 2025/26
+
+The maintainer located the S1-16 table and supplied the accompanying reporting principles on 2026-12-18, explicitly approving the addition. [Table p. 60](https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=60); [method p. 62](https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=62). The reported value is 13.2; the heading says percent, while the formula explicitly specifies highest annual total remuneration divided by the median of all other employees. The maintainer accepts the multiple interpretation with this caveat; the issuer has not confirmed a heading correction. Pension treatment is not explicit. The comparative values 12.8 and 12.9 appear in the same table, but the changed FTE, working-hours and employment-duration methodology prevents a trend inference. No independent payroll audit or separate historical approval is claimed.

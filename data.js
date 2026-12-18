@@ -1485,8 +1485,29 @@ const disclosurePatches={
     ]
   },
   "Dustin": {
-    "status": "incomparable"
-  },
+  "type": "reported",
+  "ratio": 13.2,
+  "year": "2025/26",
+  "history": [
+    {
+      "year": "2023/24",
+      "ratio": 12.8
+    },
+    {
+      "year": "2024/25",
+      "ratio": 12.9
+    },
+    {
+      "year": "2025/26",
+      "ratio": 13.2
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "Rapporten redovisar 12,8 (2023/24), 12,9 (2024/25) och 13,2 (2025/26). Ändrad beräkning av FTE, årsarbetstid och anställningstid innebär att jämförbar trend inte kan fastställas.",
+    "The report presents 12.8 (2023/24), 12.9 (2024/25) and 13.2 (2025/26). Changes to FTE, annual working hours and employment-duration calculations prevent a reliable trend comparison."
+  ]
+},
   "Thule": {
     "type": "reported",
     "ratio": 34,
@@ -1513,6 +1534,15 @@ const evidenceLabel=(d,lang)=>evidenceLabels[lang][evidenceStatus(d)];
 // 2026-12-18: review of the eight published median ratios against issuer-report text.
 // This verifies transcription and disclosed definitions, not payroll data or visual PDF pages.
 const sourceReview={
+  "Dustin": {
+  "ratio": 13.2,
+  "page": "60, 62",
+  "url": "https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=60",
+  "note": [
+    "Högst betald / median total årsersättning för övriga anställda enligt ESRS S1-16. Tabellen anger %, men bolagets uttryckliga divisionsformel och måttets definition talar för 13,2 gånger. Enheten är inte uttryckligen rättad av bolaget. Fast och rörlig ersättning samt förmåner ingår; pension nämns inte uttryckligen. Lön och arbetstid justeras för anställningstid och FTE. Metodändring 2025/26.",
+    "Highest paid / median annual total remuneration of other employees under ESRS S1-16. The table says %, but the explicit division formula and metric definition support interpreting 13.2 as a multiple. The company has not expressly corrected the unit. Includes fixed and variable pay and benefits; pensions are not explicitly mentioned. Pay and hours are adjusted for employment duration and FTE. Method changed in 2025/26."
+  ]
+},
   "Clas Ohlson": {
     "ratio": 55,
     "page": "81",
@@ -1580,9 +1610,15 @@ const sourceReview={
 };
 for(const r of data){const a=sourceReview[r.name];if(!a)continue;r.review={date:'2026-12-18',page:a.page,method:'report-text',url:a.url};if(a.note)r.note=a.note;if(!r.sources.some(s=>s.url===a.url))r.sources.unshift({label:'Annual report · p. '+a.page+' (reviewed source)',url:a.url});}
 
-// Human maintainer confirmed the eight current median figures on 2026-12-18.
+// Human maintainer confirmed the original eight median figures and subsequently Dustin 2025/26 on 2026-12-18.
 // This records figure verification, not an audit of payroll or all historical values.
 const manualApprovals={
+  "Dustin": {
+  "date": "2026-12-18",
+  "period": "2025/26",
+  "ratio": 13.2,
+  "source": "https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=60"
+},
   "Clas Ohlson": {
     "date": "2026-12-18",
     "period": "2025/26",
@@ -1634,3 +1670,5 @@ const manualApprovals={
 };
 for(const r of data){const a=manualApprovals[r.name];if(a&&a.period===r.year&&a.ratio===r.ratio&&a.source===r.review?.url)r.manualReview=a;}
 data.find(r=>r.name==='Clas Ohlson').sources.push(...[{"label":"Annual report 2024/25 · historical research, no ratio verified","url":"https://about.clasohlson.com/files/documents/2025-en-clas-ohlson-annual-and-sustainability-report-2024-2025.pdf"},{"label":"Annual report 2023/24 · historical research, no ratio verified","url":"https://about.clasohlson.com/files/documents/2024-en-clas-ohlson-annual--sustainability-report-2023_24.pdf"},{"label":"Issuer announcement · first CSRD report, 2025/26","url":"https://news.cision.com/clas-ohlson/r/clas-ohlson-publishes-annual-report-for-2025-26%2Cc4370483"}]);
+
+data.find(r=>r.name==='Dustin').sources.push(...[{"label":"Annual report 2025/26 · S1 reporting principles, p. 62","url":"https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=62"},{"label":"Dustin · official report archive","url":"https://www.dustingroup.com/en/reports"}]);
