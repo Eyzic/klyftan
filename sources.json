@@ -145,6 +145,10 @@
     "year": "—",
     "sources": [
       {
+        "label": "Official report / report publication",
+        "url": "https://www.icagruppen.se/arkiv/pressmeddelandearkiv/2026/ica-gruppen-publicerar-arsredovisning-for-2025/"
+      },
+      {
         "label": "Brand relationship · Group businesses",
         "url": "https://www.icagruppen.se/en/about-ica-gruppen/our-business/"
       },
@@ -164,13 +168,34 @@
     "name": "Systembolaget",
     "scope": "Systembolaget",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.omsystembolaget.se/foretagsfakta/systembolaget-i-siffror/ansvarsredovisning/"
+      },
+      {
+        "label": "Responsibility report 2025 (PDF)",
+        "url": "https://www.omsystembolaget.se/globalassets/pdf/ansvarsredovisning/ansvarsredovisning-2025.pdf"
+      }
+    ]
   },
   {
     "name": "Kappahl",
     "scope": "Kappahl",
     "year": "—",
     "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kappahl.com/en-us/about-kappahl-group/media--news/news/2026/kappahl-group-doubles-revenue-from-circular-business-and-continues-to-reduce-climate-emissions"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kappahl.com/sv-se/about-kappahl-group/sustainability/hallbarhetsrapporter"
+      },
+      {
+        "label": "2025 report · registry copy, p. 71 (PDF)",
+        "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/947659138/2025#page=71"
+      },
       {
         "label": "Brand relationship · Group brands",
         "url": "https://www.kappahl.com/en-us/om-kappahl-group/this-is-kappahl-group"
@@ -243,13 +268,30 @@
     "name": "Rusta",
     "scope": "Rusta",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://investors.rusta.com/en/rusta-publishes-annual-and-sustainability-report-for-the-financial-year-2025-26/"
+      },
+      {
+        "label": "Annual report 2025/26 (PDF)",
+        "url": "https://storage.mfn.se/ee98d318-828d-410d-8de5-bc10a5702357/rusta-ar2526-eng.pdf"
+      }
+    ]
   },
   {
     "name": "Kjell & Company",
     "scope": "Kjell & Company",
     "year": "—",
     "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://kjellgroup.com/en/mfn_news/kjell-group-publishes-annual-and-sustainability-report-2025/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.mfn.se/11512923-d7bb-413a-b5f6-2e876ad66b32/kjell-group-annual-report-2025.pdf"
+      },
       {
         "label": "Brand relationship · Group and sister retailer",
         "url": "https://kjellgroup.com/en/about-us/"
@@ -260,7 +302,16 @@
     "name": "Apotea",
     "scope": "Apotea",
     "year": "—",
-    "sources": []
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://ir.apotea.se/gov/%C3%A5rsst%C3%A4mmor/%C3%A5rsst%C3%A4mma2026"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.mfn.se/fa07042c-8531-4172-9a3f-2d5ce6bd9cc5/arsredovisning-2025.pdf"
+      }
+    ]
   },
   {
     "name": "Byggmax",
@@ -282,6 +333,483 @@
       {
         "label": "Brand relationship · Group operations",
         "url": "https://www.byggmax.se/"
+      }
+    ]
+  },
+  {
+    "name": "Ellos Group",
+    "scope": "Ellos Holding AB (publ) · group",
+    "year": "2025",
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, p. 64 (PDF)",
+        "url": "https://www.ellosgroup.se/sites/ellos-group/files/pr/202604159254-2.pdf?ts=1776322159#page=64"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.ellosgroup.se/sv/node/782"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ellosgroup.se/sv/node/782"
+      }
+    ]
+  },
+  {
+    "name": "Bokusgruppen",
+    "scope": "Bokusgruppen AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · p. 51 (PDF)",
+        "url": "https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf#page=51"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.bokusgruppen.com/investerare/rapporter/2026/bokusgruppen-publicerar-ars-och-hallbarhetsredovisning-for-2025/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "New Wave Group",
+    "scope": "New Wave Group AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · printed p. 82 (PDF)",
+        "url": "https://www.nwg.se/globalassets/reports/arsredovisningar/en/2025/nwg_sustainability_en_2025_lq.pdf#page=50"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.nwg.se/en/about-new-wave-group/operating-segments/gifts-and-home-furnishings/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.nwg.se/en/our-brands/"
+      }
+    ]
+  },
+  {
+    "name": "BHG Group",
+    "scope": "BHG Group AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 67 (PDF)",
+        "url": "https://storage.mfn.se/c5848800-b33b-4433-883d-602be5ba08d4/bhg-group-ab-annual-report-2025.pdf#page=67"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.wearebhg.com/investors/financial-reports/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.wearebhg.com/brands/"
+      }
+    ]
+  },
+  {
+    "name": "Synsam",
+    "scope": "Synsam AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 84 (PDF)",
+        "url": "https://www.synsamgroup.com/sv/wp-content/uploads/sites/4/2021/10/wkr0006-56.pdf#page=84"
+      }
+    ]
+  },
+  {
+    "name": "Dustin",
+    "scope": "Dustin Group AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Annual report 2024/25 · p. 63 (PDF)",
+        "url": "https://www.dustingroup.com/sites/dustin/files/pr/202511182295-1.pdf#page=63"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.dustingroup.com/en/press/annual-and-sustainability-report-dustin-group-2499016"
+      }
+    ]
+  },
+  {
+    "name": "Apoteket",
+    "scope": "Apoteket AB · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.apoteket.se/om-apoteket/finansiella-rapporter/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://www.apoteket.se/imagevault/publishedmedia/9qmyf4w3lam5ljzczugl/apoteket-arsredovisning-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Åhléns",
+    "scope": "Åhléns Group AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.ahlensgroup.se/en/ahlens-group-ab-publ-publishes-annual-report-for-the-2025-2026-financial-year/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ahlensgroup.se/en/"
+      }
+    ]
+  },
+  {
+    "name": "Jula",
+    "scope": "Jula Holding AB · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.googleapis.com/julaholding-com/media/documents/Annual_Report_Jula_Holding_2025.pdf"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://julaholding.com/en/sustainable-business/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://julaholding.com/en/our-companies/"
+      }
+    ]
+  },
+  {
+    "name": "Stadium",
+    "scope": "Stadium AB · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.stadium.se/sustainability/reports-and-governance-documents"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.stadium.se/about-stadium"
+      }
+    ]
+  },
+  {
+    "name": "Biltema",
+    "scope": "Biltema Sweden AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Sustainability report 2024 (PDF)",
+        "url": "https://www.biltema.se/globalassets/environment/sustainability-report-2024-may-7-v2.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "name": "Gekås Ullared",
+    "scope": "Gekås Ullared AB",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.gekas.se/om-oss/"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.gekas.se/om-oss/gekas-ullared-i-siffror/"
+      }
+    ]
+  },
+  {
+    "name": "Bergendahls",
+    "scope": "Bergendahl Invest AB · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://bergendahls.se/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://bergendahls.se/eko-2/"
+      }
+    ]
+  },
+  {
+    "name": "Granit",
+    "scope": "Granit Funktion & Förvaring AB · Swedish retail entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.granit.com/se/miljopolicy/"
+      }
+    ]
+  },
+  {
+    "name": "Elgiganten",
+    "scope": "Elgiganten AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "2024/25 company report (PDF)",
+        "url": "https://www.elgiganten.se/resource/blob/6448508/bea79d3c25b7885ac741800c13c92a13/elgiganten-arsredovisning-2425-data.pdf"
+      }
+    ]
+  },
+  {
+    "name": "NetOnNet",
+    "scope": "NetOnNet AB · Swedish entity within Komplett Group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Parent report 2025 · subsidiary information (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Webhallen",
+    "scope": "Webhallen Sverige AB · Swedish entity within Komplett Group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Parent report 2025 · subsidiary information (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://career.webhallen.com/"
+      }
+    ]
+  },
+  {
+    "name": "Komplett Sverige",
+    "scope": "Komplett Services Sweden AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Parent report 2025 · subsidiary information (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "POWER",
+    "scope": "Power Sverige AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.power.se/kundservice/om-power/"
+      }
+    ]
+  },
+  {
+    "name": "Dollarstore",
+    "scope": "Dollarstore AB · Swedish entity within Tokmanni Group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.dollarstore.se/om-dollarstore"
+      },
+      {
+        "label": "Parent financial and sustainability reports 2025",
+        "url": "https://tokmannigroup.com/en/investors/reports-and-presentations/financial-corporate-governance-and-sustainability-reports-2025/"
+      }
+    ]
+  },
+  {
+    "name": "KICKS",
+    "scope": "KICKS Kosmetikkedjan AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kicks.se/om-kicks/hallbarhet/hallbarhetsrapport"
+      }
+    ]
+  },
+  {
+    "name": "Kronans Apotek",
+    "scope": "Kronans Apotek AB",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kronansapotek.se/om-oss/hallbarhet/"
+      }
+    ]
+  },
+  {
+    "name": "DOZ Apotek",
+    "scope": "Admenta Sweden AB",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://dozapotek.se/om-doz-apotek"
+      }
+    ]
+  },
+  {
+    "name": "MEDS",
+    "scope": "MEDS Apotek AB (publ)",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://corporate.meds.se/media/pressmeddelanden/2026/meds-publicerar-arsredovisning-for-2025/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://corporate.meds.se/files/Bolagsstammor/2026/meds_arsredovisning_2025_final_ir-site-version.pdf"
+      }
+    ]
+  },
+  {
+    "name": "INTERSPORT",
+    "scope": "Intersport AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.intersport.se/vart-ansvar"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.intersport.se/kundservice/vid-kop-shop-on-line/allmanna-kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "XXL",
+    "scope": "XXL Sport & Vildmark AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.xxl.se/kundservice/koepvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Outnorth",
+    "scope": "Outnorth AB",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.outnorth.com/se/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Naturkompaniet",
+    "scope": "Naturkompaniet AB · Swedish entity",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.naturkompaniet.se/service/om-naturkompaniet/"
+      }
+    ]
+  },
+  {
+    "name": "RevolutionRace",
+    "scope": "RVRC Holding AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://corporate.revolutionrace.com/en/press-releases/publication-of-rvrc-holdings-annual-report-including-the-sustainability-report-2025-26"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://corporate.revolutionrace.com/en/press-releases/notice-of-annual-general-meeting-in-rvrc-holding-ab-publ-4/"
+      }
+    ]
+  },
+  {
+    "name": "CDON Group",
+    "scope": "CDON AB (publ) · marketplace group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://investors.cdon.com/en/press-releases/press-releases/press-release/?slug=d37dca80-c27c-47bc-ba1e-dcd5564f2e70"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.mfn.se/a1627483-9382-454f-ba32-0fd4cbbbf37f/cdon-group-annual-report-2025.pdf"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://storage.mfn.se/a1627483-9382-454f-ba32-0fd4cbbbf37f/cdon-group-annual-report-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Nelly",
+    "scope": "Nelly Group AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://www.nellygroup.com/files/documents/nelly-group-ab-annual-report-2025-eng-final.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Björn Borg",
+    "scope": "Björn Borg AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://corporate.bjornborg.com/pressreleases/bjorn-borg-annual-report-2025"
+      }
+    ]
+  },
+  {
+    "name": "MEKO",
+    "scope": "MEKO AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://meko.com/news/pr/2026-04-15-meko-publishes-annual-and-sustainability-report-for-2025/"
+      }
+    ]
+  },
+  {
+    "name": "Bilia",
+    "scope": "Bilia AB (publ) · group",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Annual report 2025 · issuer announcement via Nasdaq",
+        "url": "https://view.news.eu.nasdaq.com/view?id=b3f4e4605ac141e22756c025c8b7023f7&lang=en&src=listed"
+      }
+    ]
+  },
+  {
+    "name": "Thule",
+    "scope": "Thule Group AB (publ) · group, direct-to-consumer sales",
+    "year": "—",
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.thulegroup.com/en/press/thule-publishes-its-annual-report-and-sustainability-report-2025-2442813"
       }
     ]
   }

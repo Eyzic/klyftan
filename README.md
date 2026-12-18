@@ -2,11 +2,16 @@
 Independent noncommercial consumer information project about disclosed pay ratios in Swedish retail. Swedish and English; static website. Run `python -m http.server 8000` and visit `http://localhost:8000`.
 
 ## Data and evidence policy
-- `data.js` contains 23 listings, 6 company-reported median ratios and 17 unclassified companies, including one mean-based proxy. Report text or extracts were reviewed previously; not every PDF was retrievable. Review all records and reporting scopes before publication.
+- `data.js` contains 58 listings, 7 company-reported median ratios and 51 unclassified companies, including one mean-based proxy. Report text or extracts were reviewed previously; not every PDF was retrievable. Review all records and reporting scopes before publication.
 - The official scale uses reported median remuneration ratios only. ≤5 preferred, >5 to ≤10 acceptable, >10 to <20 avoid, 20 to <50 high, ≥50 extreme. Unknown and mean-based estimates remain grey. A method break is not an improvement arrow.
 - Store facts, original source URLs, period, report location, methodology and historical figures. Record verification dates and document fingerprints when actually available; never invent them. A missing link is not evidence that the underlying figure is wrong. Seek replacement public sources, mark broken sources, and withdraw a current rating if it cannot be adequately substantiated. Keep corrections transparent.
 - No permanent report copies and no private archive. The monitor reads public source bytes in memory and stores hashes and link metadata only, not report contents. Respect applicable access and copying restrictions; no circumvention. Never commit or attach full reports, screenshots, personal information, confidential material or credentials. Public Git history and forks can retain deleted content. The ignore rules are a convenience, not a security guarantee.
 - Corrections and new public source links can be submitted via public GitHub Issues or pull requests. A GitHub account is required. Review before changing data; update `correction-log.js` for material corrections. Do not submit personal information or confidential documents. GitHub is a third-party service; a separate private channel may be needed for privacy or legal requests.
+
+## Coverage expansion (2026-12-18)
+- Swedish AB retail entities, groups and direct-to-consumer businesses are included, including privately owned businesses and Swedish subsidiaries of foreign groups. A group ratio never becomes a local subsidiary ratio by implication.
+- New source links include report archives, issuer announcements, PDFs and official company information. These are research leads unless a comparable ratio is verified. Legal-entity details and source availability remain subject to ongoing review.
+- Ambiguous units, averages of subsidiary ratios and non-median measures are explicitly described and remain unclassified. No green rating is assigned solely from such figures.
 
 ## Sources and brand relationships
 - Prefer issuer websites, official regulatory filings, and issuer-authorized report distribution services. Public source links do not imply permission to redistribute documents. Do not rely on commercial filing aggregators for routine monitoring.

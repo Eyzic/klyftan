@@ -343,3 +343,1066 @@ for(const row of data){const entry=brandDirectory[row.name];if(entry){row.brandG
 const tiers=[{id:'preferred',range:'1× – 5×',color:'#16805a'},{id:'acceptable',range:'5× – 10×',color:'#69a86d'},{id:'avoid',range:'10× – 20×',color:'#d5a142'},{id:'high',range:'20× – 50×',color:'#dd7944'},{id:'extreme',range:'50× +',color:'#d34c4c'},{id:'unrated',range:'—',color:'#999999'}];
 const band=r=>r===null?tiers[5]:r<=5?tiers[0]:r<=10?tiers[1]:r<20?tiers[2]:r<50?tiers[3]:tiers[4];const finalBand=d=>d.type==='reported'?band(d.ratio):tiers[5];
 function trend(d){if(d.history.length<2)return 'missing';if(!d.comparable)return 'break';const a=d.history.at(-2).ratio,b=d.history.at(-1).ratio;return b<a?'down':b>a?'up':'flat';}
+
+// Swedish retail expansion, researched 2026-12-18. Unverified report leads remain unrated.
+const expansionPatches={
+  "ICA Gruppen": {
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.icagruppen.se/arkiv/pressmeddelandearkiv/2026/ica-gruppen-publicerar-arsredovisning-for-2025/"
+      }
+    ],
+    "note": [
+      "2025 års rapport anger 40 % för högst betald jämfört med medianersättning för svenska anställda. Enheten och omfattningen gör att en jämförbar koncernkvot inte verifierats.",
+      "The 2025 report labels 40% for highest-paid versus median remuneration of Swedish employees. Unit and scope prevent verification of a comparable group-wide ratio."
+    ]
+  },
+  "Systembolaget": {
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.omsystembolaget.se/foretagsfakta/systembolaget-i-siffror/ansvarsredovisning/"
+      },
+      {
+        "label": "Responsibility report 2025 (PDF)",
+        "url": "https://www.omsystembolaget.se/globalassets/pdf/ansvarsredovisning/ansvarsredovisning-2025.pdf"
+      }
+    ]
+  },
+  "Kappahl": {
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kappahl.com/en-us/about-kappahl-group/media--news/news/2026/kappahl-group-doubles-revenue-from-circular-business-and-continues-to-reduce-climate-emissions"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kappahl.com/sv-se/about-kappahl-group/sustainability/hallbarhetsrapporter"
+      },
+      {
+        "label": "2025 report · registry copy, p. 71 (PDF)",
+        "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/947659138/2025#page=71"
+      }
+    ],
+    "note": [
+      "2025: 13,7 anges med procentenhet för heltidsjusterad svensk personal. Koncernomfattning och enhet behöver bekräftas.",
+      "2025: 13.7 is labelled as a percentage for FTE-adjusted Swedish staff. Group scope and unit require confirmation."
+    ]
+  },
+  "Rusta": {
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://investors.rusta.com/en/rusta-publishes-annual-and-sustainability-report-for-the-financial-year-2025-26/"
+      },
+      {
+        "label": "Annual report 2025/26 (PDF)",
+        "url": "https://storage.mfn.se/ee98d318-828d-410d-8de5-bc10a5702357/rusta-ar2526-eng.pdf"
+      }
+    ]
+  },
+  "Kjell & Company": {
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://kjellgroup.com/en/mfn_news/kjell-group-publishes-annual-and-sustainability-report-2025/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.mfn.se/11512923-d7bb-413a-b5f6-2e876ad66b32/kjell-group-annual-report-2025.pdf"
+      }
+    ]
+  },
+  "Apotea": {
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://ir.apotea.se/gov/%C3%A5rsst%C3%A4mmor/%C3%A5rsst%C3%A4mma2026"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.mfn.se/fa07042c-8531-4172-9a3f-2d5ce6bd9cc5/arsredovisning-2025.pdf"
+      }
+    ]
+  }
+};
+for(const r of data){const p=expansionPatches[r.name];if(p){r.sources=[...p.sources,...r.sources];if(p.note)r.note=p.note;}}
+const expansionRows=[
+  {
+    "name": "Ellos Group",
+    "cat": "fashion",
+    "scope": "Ellos Holding AB (publ) · group",
+    "year": "2025",
+    "type": "reported",
+    "ratio": 11.8,
+    "note": [
+      "VD / medianersättning för övriga anställda; fast och rörlig ersättning samt skattepliktiga förmåner, exklusive pension.",
+      "CEO / median remuneration of other employees; fixed and variable pay and taxable benefits, excluding pensions."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · S1-16, p. 64 (PDF)",
+        "url": "https://www.ellosgroup.se/sites/ellos-group/files/pr/202604159254-2.pdf?ts=1776322159#page=64"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.ellosgroup.se/sv/node/782"
+      }
+    ],
+    "history": [
+      {
+        "year": "2024",
+        "ratio": 15.5
+      },
+      {
+        "year": "2025",
+        "ratio": 11.8
+      }
+    ],
+    "comparable": true,
+    "historyNote": [
+      "2025 års rapport anger lägre rörlig ersättning till VD som förklaring till nedgången.",
+      "The 2025 report attributes the decrease to lower variable CEO remuneration."
+    ],
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Ellos",
+          "Jotex",
+          "Homeroom",
+          "Elpy"
+        ],
+        "url": "https://www.ellosgroup.se/sv/node/782"
+      }
+    ],
+    "id": "ellos-group",
+    "alias": "Ellos · Jotex · Homeroom · Elpy"
+  },
+  {
+    "name": "Bokusgruppen",
+    "cat": "books",
+    "scope": "Bokusgruppen AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Tabellen om högsta ersättning jämfört med medianlön visar 9,48 (2025), 7,74 (2024), 9,58 (2023), men anger procent som enhet. Möjlig kvot under 10; enhet och omfattning behöver bekräftas. BTJ ingår först 2025.",
+      "The highest-pay/median-pay table shows 9.48 (2025), 7.74 (2024), 9.58 (2023), but labels the unit as percent. Potential ratio below 10; unit and scope require confirmation. BTJ is included from 2025."
+    ],
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · p. 51 (PDF)",
+        "url": "https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf#page=51"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.bokusgruppen.com/investerare/rapporter/2026/bokusgruppen-publicerar-ars-och-hallbarhetsredovisning-for-2025/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bokus",
+          "Akademibokhandeln",
+          "Bokus Play",
+          "BTJ"
+        ],
+        "url": "https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf"
+      }
+    ],
+    "id": "bokusgruppen",
+    "alias": "Bokus · Akademibokhandeln · Bokus Play · BTJ"
+  },
+  {
+    "name": "New Wave Group",
+    "cat": "fashion",
+    "scope": "New Wave Group AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "2025: 3,9 är ett genomsnitt av dotterbolagens VD/median-kvoter, inte koncernens högsta ersättning dividerad med koncernmedianen. Ingen grön klassning.",
+      "2025: 3.9 averages subsidiary CEO/median ratios rather than dividing the group's highest compensation by the group median. Not eligible for a green rating."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · printed p. 82 (PDF)",
+        "url": "https://www.nwg.se/globalassets/reports/arsredovisningar/en/2025/nwg_sustainability_en_2025_lq.pdf#page=50"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.nwg.se/en/about-new-wave-group/operating-segments/gifts-and-home-furnishings/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Craft",
+          "Kosta Boda",
+          "Orrefors",
+          "Sagaform",
+          "Tenson"
+        ],
+        "url": "https://www.nwg.se/en/our-brands/"
+      }
+    ],
+    "id": "new-wave-group",
+    "alias": "Craft · Kosta Boda · Orrefors · Sagaform · Tenson"
+  },
+  {
+    "name": "BHG Group",
+    "cat": "home",
+    "scope": "BHG Group AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "2025: rapporterad 3,0 är ett genomsnitt av kvoter i koncernens bolag. Inte en verifierad koncernövergripande medianersättningskvot.",
+      "2025: reported 3.0 averages ratios across group companies. It is not a verified group-wide median remuneration ratio."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 67 (PDF)",
+        "url": "https://storage.mfn.se/c5848800-b33b-4433-883d-602be5ba08d4/bhg-group-ab-annual-report-2025.pdf#page=67"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.wearebhg.com/investors/financial-reports/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bygghemma",
+          "Nordic Nest",
+          "Trademax",
+          "Chilli",
+          "Furniturebox",
+          "Svenssons"
+        ],
+        "url": "https://www.wearebhg.com/brands/"
+      }
+    ],
+    "id": "bhg-group",
+    "alias": "Bygghemma · Nordic Nest · Trademax · Chilli · Furniturebox · Svenssons"
+  },
+  {
+    "name": "Synsam",
+    "cat": "health",
+    "scope": "Synsam AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "2025: 34,4 baseras på genomsnittlig ersättning, inte median. Pension ingår, sociala avgifter exkluderas.",
+      "2025: 34.4 uses mean remuneration rather than median; includes pension and excludes social security contributions."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 84 (PDF)",
+        "url": "https://www.synsamgroup.com/sv/wp-content/uploads/sites/4/2021/10/wkr0006-56.pdf#page=84"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "synsam"
+  },
+  {
+    "name": "Dustin",
+    "cat": "electronics",
+    "scope": "Dustin Group AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "2024/25: rapporten visar 12,9 för fast lön med metodbegränsningar. Nyare årsrapport 2025/26 lokaliserad men jämförbar totalersättningskvot ej verifierad.",
+      "2024/25: the report shows 12.9 for fixed salary with methodological limitations. A newer 2025/26 report was located, but comparable total remuneration ratio is not verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2024/25 · p. 63 (PDF)",
+        "url": "https://www.dustingroup.com/sites/dustin/files/pr/202511182295-1.pdf#page=63"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.dustingroup.com/en/press/annual-and-sustainability-report-dustin-group-2499016"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "dustin"
+  },
+  {
+    "name": "Apoteket",
+    "cat": "health",
+    "scope": "Apoteket AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.apoteket.se/om-apoteket/finansiella-rapporter/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://www.apoteket.se/imagevault/publishedmedia/9qmyf4w3lam5ljzczugl/apoteket-arsredovisning-2025.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "apoteket"
+  },
+  {
+    "name": "Åhléns",
+    "cat": "home",
+    "scope": "Åhléns Group AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.ahlensgroup.se/en/ahlens-group-ab-publ-publishes-annual-report-for-the-2025-2026-financial-year/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Åhléns",
+          "Designtorget",
+          "Åhléns Outlet"
+        ],
+        "url": "https://www.ahlensgroup.se/en/"
+      }
+    ],
+    "id": "ahlens",
+    "alias": "Åhléns · Designtorget · Åhléns Outlet"
+  },
+  {
+    "name": "Jula",
+    "cat": "home",
+    "scope": "Jula Holding AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.googleapis.com/julaholding-com/media/documents/Annual_Report_Jula_Holding_2025.pdf"
+      },
+      {
+        "label": "Official report / report publication",
+        "url": "https://julaholding.com/en/sustainable-business/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Jula",
+          "Hööks"
+        ],
+        "url": "https://julaholding.com/en/our-companies/"
+      }
+    ],
+    "id": "jula",
+    "alias": "Jula · Hööks"
+  },
+  {
+    "name": "Stadium",
+    "cat": "sport",
+    "scope": "Stadium AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.stadium.se/sustainability/reports-and-governance-documents"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.stadium.se/about-stadium"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "stadium"
+  },
+  {
+    "name": "Biltema",
+    "cat": "home",
+    "scope": "Biltema Sweden AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2024 (PDF)",
+        "url": "https://www.biltema.se/globalassets/environment/sustainability-report-2024-may-7-v2.pdf#page=5"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "biltema"
+  },
+  {
+    "name": "Gekås Ullared",
+    "cat": "home",
+    "scope": "Gekås Ullared AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.gekas.se/om-oss/"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.gekas.se/om-oss/gekas-ullared-i-siffror/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "gekas-ullared"
+  },
+  {
+    "name": "Bergendahls",
+    "cat": "home",
+    "scope": "Bergendahl Invest AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://bergendahls.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "EKO"
+        ],
+        "url": "https://bergendahls.se/eko-2/"
+      }
+    ],
+    "id": "bergendahls",
+    "alias": "EKO"
+  },
+  {
+    "name": "Granit",
+    "cat": "home",
+    "scope": "Granit Funktion & Förvaring AB · Swedish retail entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.granit.com/se/miljopolicy/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "granit"
+  },
+  {
+    "name": "Elgiganten",
+    "cat": "electronics",
+    "scope": "Elgiganten AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "2024/25 company report (PDF)",
+        "url": "https://www.elgiganten.se/resource/blob/6448508/bea79d3c25b7885ac741800c13c92a13/elgiganten-arsredovisning-2425-data.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "elgiganten"
+  },
+  {
+    "name": "NetOnNet",
+    "cat": "electronics",
+    "scope": "NetOnNet AB · Swedish entity within Komplett Group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Parent report 2025 · subsidiary information (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "netonnet"
+  },
+  {
+    "name": "Webhallen",
+    "cat": "electronics",
+    "scope": "Webhallen Sverige AB · Swedish entity within Komplett Group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Parent report 2025 · subsidiary information (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://career.webhallen.com/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "webhallen"
+  },
+  {
+    "name": "Komplett Sverige",
+    "cat": "electronics",
+    "scope": "Komplett Services Sweden AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Parent report 2025 · subsidiary information (PDF)",
+        "url": "https://www.komplettgroup.com/media/5hijglgq/appendix-to-items-4-7-and-16-annual-and-sustainability-report-2025.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "komplett-sverige"
+  },
+  {
+    "name": "POWER",
+    "cat": "electronics",
+    "scope": "Power Sverige AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.power.se/kundservice/om-power/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "power"
+  },
+  {
+    "name": "Dollarstore",
+    "cat": "home",
+    "scope": "Dollarstore AB · Swedish entity within Tokmanni Group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.dollarstore.se/om-dollarstore"
+      },
+      {
+        "label": "Parent financial and sustainability reports 2025",
+        "url": "https://tokmannigroup.com/en/investors/reports-and-presentations/financial-corporate-governance-and-sustainability-reports-2025/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "dollarstore"
+  },
+  {
+    "name": "KICKS",
+    "cat": "beauty",
+    "scope": "KICKS Kosmetikkedjan AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kicks.se/om-kicks/hallbarhet/hallbarhetsrapport"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "kicks"
+  },
+  {
+    "name": "Kronans Apotek",
+    "cat": "health",
+    "scope": "Kronans Apotek AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.kronansapotek.se/om-oss/hallbarhet/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "kronans-apotek"
+  },
+  {
+    "name": "DOZ Apotek",
+    "cat": "health",
+    "scope": "Admenta Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://dozapotek.se/om-doz-apotek"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "doz-apotek"
+  },
+  {
+    "name": "MEDS",
+    "cat": "health",
+    "scope": "MEDS Apotek AB (publ)",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://corporate.meds.se/media/pressmeddelanden/2026/meds-publicerar-arsredovisning-for-2025/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://corporate.meds.se/files/Bolagsstammor/2026/meds_arsredovisning_2025_final_ir-site-version.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "meds"
+  },
+  {
+    "name": "INTERSPORT",
+    "cat": "sport",
+    "scope": "Intersport AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.intersport.se/vart-ansvar"
+      },
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.intersport.se/kundservice/vid-kop-shop-on-line/allmanna-kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "intersport"
+  },
+  {
+    "name": "XXL",
+    "cat": "sport",
+    "scope": "XXL Sport & Vildmark AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.xxl.se/kundservice/koepvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "xxl"
+  },
+  {
+    "name": "Outnorth",
+    "cat": "sport",
+    "scope": "Outnorth AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.outnorth.com/se/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "outnorth"
+  },
+  {
+    "name": "Naturkompaniet",
+    "cat": "sport",
+    "scope": "Naturkompaniet AB · Swedish entity",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Company information / retail operations",
+        "url": "https://www.naturkompaniet.se/service/om-naturkompaniet/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "naturkompaniet"
+  },
+  {
+    "name": "RevolutionRace",
+    "cat": "sport",
+    "scope": "RVRC Holding AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://corporate.revolutionrace.com/en/press-releases/publication-of-rvrc-holdings-annual-report-including-the-sustainability-report-2025-26"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "RevolutionRace",
+          "ICANIWILL"
+        ],
+        "url": "https://corporate.revolutionrace.com/en/press-releases/notice-of-annual-general-meeting-in-rvrc-holding-ab-publ-4/"
+      }
+    ],
+    "id": "revolutionrace",
+    "alias": "RevolutionRace · ICANIWILL"
+  },
+  {
+    "name": "CDON Group",
+    "cat": "electronics",
+    "scope": "CDON AB (publ) · marketplace group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://investors.cdon.com/en/press-releases/press-releases/press-release/?slug=d37dca80-c27c-47bc-ba1e-dcd5564f2e70"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://storage.mfn.se/a1627483-9382-454f-ba32-0fd4cbbbf37f/cdon-group-annual-report-2025.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "CDON",
+          "Fyndiq"
+        ],
+        "url": "https://storage.mfn.se/a1627483-9382-454f-ba32-0fd4cbbbf37f/cdon-group-annual-report-2025.pdf"
+      }
+    ],
+    "id": "cdon-group",
+    "alias": "CDON · Fyndiq"
+  },
+  {
+    "name": "Nelly",
+    "cat": "fashion",
+    "scope": "Nelly Group AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://www.nellygroup.com/files/documents/nelly-group-ab-annual-report-2025-eng-final.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "nelly"
+  },
+  {
+    "name": "Björn Borg",
+    "cat": "fashion",
+    "scope": "Björn Borg AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://corporate.bjornborg.com/pressreleases/bjorn-borg-annual-report-2025"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "bjorn-borg"
+  },
+  {
+    "name": "MEKO",
+    "cat": "auto",
+    "scope": "MEKO AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://meko.com/news/pr/2026-04-15-meko-publishes-annual-and-sustainability-report-for-2025/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "meko"
+  },
+  {
+    "name": "Bilia",
+    "cat": "auto",
+    "scope": "Bilia AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · issuer announcement via Nasdaq",
+        "url": "https://view.news.eu.nasdaq.com/view?id=b3f4e4605ac141e22756c025c8b7023f7&lang=en&src=listed"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "bilia"
+  },
+  {
+    "name": "Thule",
+    "cat": "sport",
+    "scope": "Thule Group AB (publ) · group, direct-to-consumer sales",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "note": [
+      "Ingen jämförbar medianbaserad ersättningskvot verifierad. Länkarna är underlag för vidare granskning, inte belägg för en viss kvot.",
+      "No comparable median remuneration ratio verified. Links are leads for further review, not evidence of a particular ratio."
+    ],
+    "sources": [
+      {
+        "label": "Official report / report publication",
+        "url": "https://www.thulegroup.com/en/press/thule-publishes-its-annual-report-and-sustainability-report-2025-2442813"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "id": "thule"
+  }
+];
+data.push(...expansionRows);
