@@ -422,7 +422,7 @@
     "name": "Bokusgruppen",
     "scope": "Bokusgruppen AB (publ) · group",
     "year": "2025",
-    "status": "ambiguous",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual and sustainability report 2025 · p. 51 (PDF)",
@@ -431,6 +431,10 @@
       {
         "label": "Official report / report publication",
         "url": "https://www.bokusgruppen.com/investerare/rapporter/2026/bokusgruppen-publicerar-ars-och-hallbarhetsredovisning-for-2025/"
+      },
+      {
+        "label": "Annual and sustainability report 2025 · p. 92 (CEO remuneration cross-check)",
+        "url": "https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf#page=92"
       },
       {
         "label": "Brand relationship · Group businesses (selection)",

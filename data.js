@@ -1457,8 +1457,28 @@ const disclosurePatches={
     ]
   },
   "Bokusgruppen": {
-    "status": "ambiguous",
-    "year": "2025"
+    "type": "reported",
+    "ratio": 9.48,
+    "year": "2025",
+    "history": [
+      {
+        "year": "2023",
+        "ratio": 9.58
+      },
+      {
+        "year": "2024",
+        "ratio": 7.74
+      },
+      {
+        "year": "2025",
+        "ratio": 9.48
+      }
+    ],
+    "comparable": false,
+    "historyNote": [
+      "Jämförelsetalen kommer från 2025 års rapport och har inte godkänts separat. BTJ ingår först 2025; ingen jämförbar trend visas.",
+      "Comparative figures come from the 2025 report and have not been separately approved. BTJ is included only from 2025; no comparable trend is shown."
+    ]
   },
   "ICA Gruppen": {
     "status": "ambiguous",
@@ -1534,6 +1554,15 @@ const evidenceLabel=(d,lang)=>evidenceLabels[lang][evidenceStatus(d)];
 // 2026-12-18: review of the eight published median ratios against issuer-report text.
 // This verifies transcription and disclosed definitions, not payroll data or visual PDF pages.
 const sourceReview={
+  "Bokusgruppen": {
+    "ratio": 9.48,
+    "page": "51",
+    "url": "https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf#page=51",
+    "note": [
+      "Bolaget redovisar högsta ersättning jämfört med medianlön. Klyftan tolkar 9,48 som en multipel, trots att tabellen anger procent och differens. VD:s redovisade ersättning på 4,5 Mkr (s. 92) stöder rimligheten i tolkningen, men medianbelopp, ersättningskomponenter, heltidsjustering och uttrycklig divisionsformel är inte verifierade. Bolaget har inte bekräftat enhetsrättelsen. BTJ ingår först 2025.",
+      "The company reports highest remuneration relative to median pay. Klyftan interprets 9.48 as a multiple although the table labels it as a percentage and a difference. The disclosed CEO remuneration of SEK 4.5 million (p. 92) supports the plausibility of this interpretation, but the median amount, pay components, full-time adjustment and explicit division formula have not been verified. The issuer has not confirmed a unit correction. BTJ is included from 2025."
+    ]
+  },
   "Dustin": {
   "ratio": 13.2,
   "page": "60, 62",
@@ -1610,9 +1639,15 @@ const sourceReview={
 };
 for(const r of data){const a=sourceReview[r.name];if(!a)continue;r.review={date:'2026-12-18',page:a.page,method:'report-text',url:a.url};if(a.note)r.note=a.note;if(!r.sources.some(s=>s.url===a.url))r.sources.unshift({label:'Annual report · p. '+a.page+' (reviewed source)',url:a.url});}
 
-// Human maintainer confirmed the original eight median figures and subsequently Dustin 2025/26 on 2026-12-18.
+// Human maintainer approved the original eight median figures, Dustin 2025/26 and the Bokusgruppen 2025 interpretation on 2026-12-18; see SOURCE-REVIEW.md for limitations.
 // This records figure verification, not an audit of payroll or all historical values.
 const manualApprovals={
+  "Bokusgruppen": {
+    "date": "2026-12-18",
+    "period": "2025",
+    "ratio": 9.48,
+    "source": "https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf#page=51"
+  },
   "Dustin": {
   "date": "2026-12-18",
   "period": "2025/26",
@@ -1676,3 +1711,5 @@ data.find(r=>r.name==='Dustin').sources.push(...[{"label":"Annual report 2025/26
 // Systembolaget: verified disclosure status, not a numerical ratio.
 Object.assign(data.find(r=>r.name==='Systembolaget'),{"year":"2025","status":"notMaterial","note":["Ansvarsredovisning 2025, s. 114, anger uppgiften ESRS S1-16 97(b) om VD:s ersättning i relation till medianen som ej väsentlig (fotnot 3). Ingen kvot anges där.","The 2025 responsibility report, p. 114, identifies ESRS S1-16 97(b), CEO remuneration relative to employee median, as not material (footnote 3). No ratio is stated there."]});
 data.find(r=>r.name==='Systembolaget').sources.unshift({"label":"Responsibility report 2025 · S1-16 97(b), p. 114","url":"https://www.omsystembolaget.se/globalassets/pdf/ansvarsredovisning/ansvarsredovisning_utskriftsversion_2025.pdf#page=114"});
+
+data.find(r=>r.name==='Bokusgruppen').sources.push({"label":"Annual and sustainability report 2025 · p. 92 (CEO remuneration cross-check)","url":"https://www.bokusgruppen.com/files/mfn/reports/2026-03-26/bokusgruppen-ab-publ-ars-och-hallbarhetsredovisning-2025.pdf#page=92"});
