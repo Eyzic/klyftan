@@ -1362,7 +1362,7 @@
     "name": "Apple",
     "scope": "Apple Inc. · global group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "2026 proxy statement · CEO Pay Ratio 2025, printed p. 62",
@@ -1471,6 +1471,150 @@
       {
         "label": "HelloFresh · Sweden",
         "url": "https://www.hellofresh.se/"
+      }
+    ]
+  },
+  {
+    "name": "Golden Heights",
+    "scope": "Golden Heights AB (publ) · group",
+    "year": "2025",
+    "status": "notMaterial",
+    "sources": [
+      {
+        "label": "Annual report 2025 · ESRS index, p. 40",
+        "url": "https://www.iduna.se/files/financial/Annual%20Report%202025.pdf#page=40"
+      },
+      {
+        "label": "Annual report 2025 · retail brands, p. 2",
+        "url": "https://www.iduna.se/files/financial/Annual%20Report%202025.pdf#page=2"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.iduna.se/files/financial/Annual%20Report%202025.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "name": "Dormy",
+    "scope": "Dormy Corporation AB (publ) · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "FI · approved prospectus, September 2026",
+        "url": "https://www.fi.se/sv/vara-register/fis-marknadsregister/prospekt/register/GetFile?id=26-19494"
+      },
+      {
+        "label": "Nasdaq · listing notice",
+        "url": "https://view.news.eu.nasdaq.com/view?id=bf2c64b97b72bb3a384fcc0d78f79a9e6&lang=en"
+      }
+    ]
+  },
+  {
+    "name": "MQ MarQet",
+    "scope": "MQ MarQet AB · Swedish retail operations",
+    "year": "2024/25",
+    "status": "review",
+    "sources": [
+      {
+        "label": "MQ · sustainability report 2024/25 and reporting",
+        "url": "https://www.mq.se/vart-ansvar/"
+      },
+      {
+        "label": "MQ · company history and ownership",
+        "url": "https://www.mq.se/om-marqet/historia/"
+      }
+    ]
+  },
+  {
+    "name": "NilsonGroup",
+    "scope": "NilsonGroup AB · Sweden and Norway",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Sustainability report 2025 (PDF)",
+        "url": "https://www.skopunkten.se/pub_docs/files/pdf/Hallbarhetsrapport_2025.pdf"
+      },
+      {
+        "label": "NilsonGroup · retail brands",
+        "url": "https://www.skopunkten.se/om-oss/nilsongroup"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.skopunkten.se/om-oss/nilsongroup"
+      }
+    ]
+  },
+  {
+    "name": "Plantasjen Group",
+    "scope": "Plantasjen Group AS · Nordic retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Plantagen · company information and annual report lead",
+        "url": "https://plantagen.se/om-oss"
+      },
+      {
+        "label": "Ratos · 2025 annual report publication",
+        "url": "https://www.ratosgroup.nu/en/news/ratos-publishes-annual-and-sustainability-report-2025/"
+      },
+      {
+        "label": "Ratos · divestment announcement 24 Nov 2026",
+        "url": "https://www.ratos.com/en/press-releases/ratos-divests-plantasjen-as-part-of-its-2030-strategy"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://plantagen.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Nordic Garden Group",
+    "scope": "Nordic Garden Group AB · Stena Adactum",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Blomsterlandet · sustainability presentation 2025",
+        "url": "https://www.blomsterlandet.se/globalassets/allmanna-pdf-dokument-media/hallbarhetsrapport-pdf/blomsterlandet_hallbarhetspresentation_2025.pdf"
+      },
+      {
+        "label": "Blomsterlandet · corporate governance and ownership",
+        "url": "https://www.blomsterlandet.se/om-blomsterlandet/bolagsstyrning"
+      },
+      {
+        "label": "Stena AB · annual report archive",
+        "url": "https://stena.com/news-and-reports/reports/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.blomsterlandet.se/om-blomsterlandet/bolagsstyrning"
+      }
+    ]
+  },
+  {
+    "name": "Levi Strauss & Co.",
+    "scope": "Levi Strauss & Co. · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "2026 proxy statement · pay-ratio information, p. 58",
+        "url": "https://www.sec.gov/Archives/edgar/data/94845/000130817926000050/levi_courtesy-pdf.pdf#page=58"
+      },
+      {
+        "label": "SEC filing · 2026 proxy statement",
+        "url": "https://www.sec.gov/Archives/edgar/data/94845/000130817926000050/levi014917_def14a.htm"
+      },
+      {
+        "label": "Levi's · Swedish store locator",
+        "url": "https://locations.levi.com/sv-se/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://locations.levi.com/sv-se/"
       }
     ]
   }

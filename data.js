@@ -3203,3 +3203,308 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Maintainer verified Apple; seven further consumer-retail reporting entities.
+Object.assign(data.find(r=>r.id==='apple'),{
+  "type": "reported",
+  "ratio": 533,
+  "ratingExcluded": true,
+  "status": "incomparable",
+  "note": [
+    "Bolagsredovisad global VD/mediankvot enligt amerikanska SEC-regler: 533:1. VD 74 294 811 USD; medianperson 139 483 USD. Ny medianperson identifierades 2025 med grundlön, bonus, provision och aktietilldelningar. Grundlön för tillsvidareanställda som inte arbetat hela året omräknades till helår, men ingen generell heltidsomräkning anges. Ingen färgklassning på grund av metodskillnader.",
+    "Company-reported global CEO-to-median ratio under US SEC rules: 533:1. CEO USD 74,294,811; median employee USD 139,483. A new median employee was identified in 2025 using base salary, bonuses, commissions and equity awards. Base salaries of permanent employees who worked less than the full year were annualized, but general full-time adjustment is not stated. No colour rating because of methodology differences."
+  ],
+  "history": [
+    {
+      "year": "2025",
+      "ratio": 533
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "62 (PDF 64)",
+    "method": "report-text",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl_courtesy-pdf.pdf#page=64"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 533,
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl_courtesy-pdf.pdf#page=64"
+  }
+});
+data.push(...[
+  {
+    "name": "Golden Heights",
+    "id": "golden-heights",
+    "cat": "fashion",
+    "scope": "Golden Heights AB (publ) · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notMaterial",
+    "note": [
+      "Koncernens första ESRS-rapport anger S1-16 punkt 97 b som ej väsentlig (s. 40). Ingen aktuell mediankvot redovisad där.",
+      "The group's first ESRS report designates S1-16 paragraph 97(b) not material (p. 40). No current median ratio disclosed there."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · ESRS index, p. 40",
+        "url": "https://www.iduna.se/files/financial/Annual%20Report%202025.pdf#page=40"
+      },
+      {
+        "label": "Annual report 2025 · retail brands, p. 2",
+        "url": "https://www.iduna.se/files/financial/Annual%20Report%202025.pdf#page=2"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Guldfynd · Hallbergs Guld · Albrekts Guld · Lyxxa · Iduna",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Guldfynd",
+          "Hallbergs Guld",
+          "Albrekts Guld",
+          "Lyxxa",
+          "Iduna"
+        ],
+        "url": "https://www.iduna.se/files/financial/Annual%20Report%202025.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "name": "Dormy",
+    "id": "dormy",
+    "cat": "sport",
+    "scope": "Dormy Corporation AB (publ) · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernens prospekt från september 2026 innehåller reviderade historiska finansiella rapporter för 2023–2025. Ingen mediankvot hittad i tillgänglig prospekttext. Noterat på First North Premier sedan 24 september 2026; följ kommande årsrapport.",
+      "September 2026 prospectus contains audited historical consolidated financial statements for 2023–2025. No median ratio found in available prospectus text. Listed on First North Premier since 24 September 2026; review forthcoming annual report."
+    ],
+    "sources": [
+      {
+        "label": "FI · approved prospectus, September 2026",
+        "url": "https://www.fi.se/sv/vara-register/fis-marknadsregister/prospekt/register/GetFile?id=26-19494"
+      },
+      {
+        "label": "Nasdaq · listing notice",
+        "url": "https://view.news.eu.nasdaq.com/view?id=bf2c64b97b72bb3a384fcc0d78f79a9e6&lang=en"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "MQ MarQet",
+    "id": "mq-marqet",
+    "cat": "fashion",
+    "scope": "MQ MarQet AB · Swedish retail operations",
+    "year": "2024/25",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapport 2024/25 anges på bolagets webbplats. Ingen jämförbar mediankvot verifierad; fullständig rapportkontroll återstår.",
+      "The company's website lists the 2024/25 sustainability report. No comparable median ratio verified; full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "MQ · sustainability report 2024/25 and reporting",
+        "url": "https://www.mq.se/vart-ansvar/"
+      },
+      {
+        "label": "MQ · company history and ownership",
+        "url": "https://www.mq.se/om-marqet/historia/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "NilsonGroup",
+    "id": "nilsongroup",
+    "cat": "fashion",
+    "scope": "NilsonGroup AB · Sweden and Norway",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Lagstadgad hållbarhetsrapport 2025 enligt årsredovisningslagen. Ingen medianbaserad ersättningskvot hittad i tillgänglig rapporttext. Ägs av PAMN Red Holding AB.",
+      "Statutory 2025 sustainability report under the Swedish Annual Accounts Act. No median-based remuneration ratio found in available report text. Owned by PAMN Red Holding AB."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2025 (PDF)",
+        "url": "https://www.skopunkten.se/pub_docs/files/pdf/Hallbarhetsrapport_2025.pdf"
+      },
+      {
+        "label": "NilsonGroup · retail brands",
+        "url": "https://www.skopunkten.se/om-oss/nilsongroup"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "DinSko · Skopunkten",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "DinSko",
+          "Skopunkten"
+        ],
+        "url": "https://www.skopunkten.se/om-oss/nilsongroup"
+      }
+    ]
+  },
+  {
+    "name": "Plantasjen Group",
+    "id": "plantagen",
+    "cat": "home",
+    "scope": "Plantasjen Group AS · Nordic retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ingen jämförbar mediankvot för Plantasjen verifierad. Ratos meddelade 24 november 2026 avtal om försäljning till Accent Equity, med förväntat slutförande första kvartalet 2027. Ägarbytet är inte bekräftat som slutfört. Ingen Ratos-kvot tillskrivs Plantagen.",
+      "No comparable Plantasjen median ratio verified. On 24 November 2026 Ratos announced an agreement to sell the group to Accent Equity, expected to close in Q1 2027. Completion has not been confirmed. No Ratos ratio attributed to Plantagen."
+    ],
+    "sources": [
+      {
+        "label": "Plantagen · company information and annual report lead",
+        "url": "https://plantagen.se/om-oss"
+      },
+      {
+        "label": "Ratos · 2025 annual report publication",
+        "url": "https://www.ratosgroup.nu/en/news/ratos-publishes-annual-and-sustainability-report-2025/"
+      },
+      {
+        "label": "Ratos · divestment announcement 24 Nov 2026",
+        "url": "https://www.ratos.com/en/press-releases/ratos-divests-plantasjen-as-part-of-its-2030-strategy"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Plantagen",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Plantagen"
+        ],
+        "url": "https://plantagen.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Nordic Garden Group",
+    "id": "nordic-garden-group",
+    "cat": "home",
+    "scope": "Nordic Garden Group AB · Stena Adactum",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Blomsterlandet ingår sedan 2025 i Nordic Garden Group. Ingen mediankvot hittad i Blomsterlandets hållbarhetspresentation 2025. Ingen koncernkvot för Stena tillskrivs butikskedjan.",
+      "Blomsterlandet has been part of Nordic Garden Group since 2025. No median ratio found in Blomsterlandet's 2025 sustainability presentation. No Stena group ratio attributed to the retail chain."
+    ],
+    "sources": [
+      {
+        "label": "Blomsterlandet · sustainability presentation 2025",
+        "url": "https://www.blomsterlandet.se/globalassets/allmanna-pdf-dokument-media/hallbarhetsrapport-pdf/blomsterlandet_hallbarhetspresentation_2025.pdf"
+      },
+      {
+        "label": "Blomsterlandet · corporate governance and ownership",
+        "url": "https://www.blomsterlandet.se/om-blomsterlandet/bolagsstyrning"
+      },
+      {
+        "label": "Stena AB · annual report archive",
+        "url": "https://stena.com/news-and-reports/reports/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Blomsterlandet",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Blomsterlandet"
+        ],
+        "url": "https://www.blomsterlandet.se/om-blomsterlandet/bolagsstyrning"
+      }
+    ]
+  },
+  {
+    "name": "Levi Strauss & Co.",
+    "id": "levi-strauss",
+    "cat": "fashion",
+    "scope": "Levi Strauss & Co. · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Global VD/mediankvot enligt amerikanska SEC-regler finns i proxyrapporten; manuell kontroll återstår. Medianpersonen arbetade deltid i USA. Ingen färgklassning.",
+      "Global CEO-to-median ratio under US SEC rules appears in the proxy statement; maintainer verification pending. The median employee worked part-time in the US. No colour rating."
+    ],
+    "sources": [
+      {
+        "label": "2026 proxy statement · pay-ratio information, p. 58",
+        "url": "https://www.sec.gov/Archives/edgar/data/94845/000130817926000050/levi_courtesy-pdf.pdf#page=58"
+      },
+      {
+        "label": "SEC filing · 2026 proxy statement",
+        "url": "https://www.sec.gov/Archives/edgar/data/94845/000130817926000050/levi014917_def14a.htm"
+      },
+      {
+        "label": "Levi's · Swedish store locator",
+        "url": "https://locations.levi.com/sv-se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Levi's",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Levi's"
+        ],
+        "url": "https://locations.levi.com/sv-se/"
+      }
+    ]
+  }
+]);
