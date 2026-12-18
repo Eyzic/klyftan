@@ -12,14 +12,19 @@ function render(name,query='') {
   const file=path.resolve('_site',name);
   const html=fs.readFileSync(file,'utf8');
   assert(!/<script src="(?:data|site-config|correction-log)\.js"/.test(html),'Local script must be inlined');
+  // Serialize the live textarea value, which is not reflected in ordinary DOM markup.
+  const probe = '<script>const detailsProbe=document.getElementById("details");if(detailsProbe)detailsProbe.setAttribute("data-test-value",detailsProbe.value);</script>';
+  const testFile=path.join(profile,name);
+  fs.writeFileSync(testFile,html.replace('</body>',probe+'</body>'));
   const result=spawnSync(process.env.CHROME_BIN || 'google-chrome',[
     '--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu',
     '--no-first-run','--no-default-browser-check','--user-data-dir='+profile,
-    '--dump-dom',pathToFileURL(file).href+query
+    '--dump-dom',pathToFileURL(testFile).href+query
   ],{encoding:'utf8',timeout:45000,maxBuffer:16*1024*1024});
   if(result.error)throw result.error;
   assert.equal(result.status,0,result.stderr);
-  return result.stdout;
+  // Ignore script templates; only count elements in the rendered document.
+  return result.stdout.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'');
 }
 try{
   for(const lang of ['sv','en']){
@@ -31,7 +36,7 @@ try{
     assert(company.includes('34,4×')||company.includes('34.4×'),'Reported mean must render');
     assert(company.includes('href="median.html?lang='+lang+'"'),'Mean explanation link must render');
     const corrections=render('corrections.html','?id=axfood&lang='+lang);
-    assert(corrections.includes('Axfood — '),'Company must be prefilled');
+    assert(corrections.includes('data-test-value="Axfood — "'),'Company must be prefilled');
     const median=render('median.html','?lang='+lang);
     assert(/id="medianRatio">10×</.test(median),'Median example must render');
   }
