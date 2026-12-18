@@ -647,11 +647,19 @@
     ]
   },
   {
-    "name": "Elgiganten",
-    "scope": "Elgiganten AB · Swedish entity",
-    "year": "—",
-    "status": "review",
+    "name": "Currys",
+    "scope": "Currys plc · UK and Nordic group",
+    "year": "2025/26",
+    "status": "incomparable",
     "sources": [
+      {
+        "label": "Annual report 2025/26 · UK CEO pay ratio, p. 104 (PDF p. 106)",
+        "url": "https://www.currysplc.com/media/0mcgiwur/currys-annual-report-2025-26-web.pdf#page=106"
+      },
+      {
+        "label": "Currys · Nordic retail brands",
+        "url": "https://www.currysplc.com/news-media/press-releases/currys-interim-results-202627/"
+      },
       {
         "label": "2024/25 company report (PDF)",
         "url": "https://www.elgiganten.se/resource/blob/6448508/bea79d3c25b7885ac741800c13c92a13/elgiganten-arsredovisning-2425-data.pdf"
@@ -775,14 +783,26 @@
     ]
   },
   {
-    "name": "Naturkompaniet",
-    "scope": "Naturkompaniet AB · Swedish entity",
-    "year": "—",
-    "status": "review",
+    "name": "Fenix Outdoor",
+    "scope": "Fenix Outdoor International AG · group",
+    "year": "2025",
+    "status": "notDisclosed",
     "sources": [
+      {
+        "label": "CSR report 2025 · p. 53, W-8",
+        "url": "https://www.fenixoutdoor.com/wp-content/uploads/2026/03/CSR_2025_FINAL.pdf#page=53"
+      },
+      {
+        "label": "Annual report 2025 · group and retail operations",
+        "url": "https://www.fenixoutdoor.com/wp-content/uploads/2026/03/ANNUAL-REPORT-2025_FINAL.pdf"
+      },
       {
         "label": "Company information / retail operations",
         "url": "https://www.naturkompaniet.se/service/om-naturkompaniet/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://career.fenixoutdoor.se/pages/about-us"
       }
     ]
   },
@@ -1135,6 +1155,50 @@
       {
         "label": "NORMAL A/S · 2025/26 filing lead",
         "url": "https://datapublica.dk/en/companies/34883793-normal-a-s/financials"
+      }
+    ]
+  },
+  {
+    "name": "Pandora",
+    "scope": "Pandora A/S · global group",
+    "year": "2025",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 77",
+        "url": "https://www.pandoragroup.com/staticcontent?format=pdf&title=Annual+Report+2025&url=https%3A%2F%2Fpandoragroup.gcs-web.com%2Fstatic-files%2F7632c60c-1ab3-4ec6-add0-d8307488af48#page=77"
+      },
+      {
+        "label": "Remuneration report 2025 · p. 29",
+        "url": "https://pandoragroup.com/staticcontent?format=pdf&title=Remuneration+Report+2025&url=https%3A%2F%2Fpandoragroup.gcs-web.com%2Fstatic-files%2F49c3460a-41ac-4714-9716-1c8f6174b217#page=29"
+      },
+      {
+        "label": "Pandora · Swedish retail operations",
+        "url": "https://se.pandora.net/sv/om-denna-hemsida/imprint.html"
+      }
+    ]
+  },
+  {
+    "name": "Avolta",
+    "scope": "Avolta AG · global travel retail and food service group",
+    "year": "2025",
+    "status": "notDisclosed",
+    "sources": [
+      {
+        "label": "Annual report 2025 · GRI 2-21, PDF p. 389",
+        "url": "https://www.avoltaworld.com/system/files/2026-03/Annual_Report_2025.pdf#page=389"
+      },
+      {
+        "label": "Swedavia · Stockholm Duty Free",
+        "url": "https://www.swedavia.se/arlanda/shopping/duty-free/"
+      },
+      {
+        "label": "Swedavia · Göteborg Duty Free",
+        "url": "https://www.swedavia.se/landvetter/shopping/duty-free/"
+      },
+      {
+        "label": "Brand relationship · Swedish duty-free stores (selection)",
+        "url": "https://jobb.dufry.se/"
       }
     ]
   }

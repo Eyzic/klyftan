@@ -2401,3 +2401,169 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Pandora manually approved; travel retail and existing group reporting updates.
+data.push(...[
+  {
+    "name": "Pandora",
+    "id": "pandora",
+    "cat": "fashion",
+    "scope": "Pandora A/S · global group",
+    "year": "2025",
+    "type": "reported",
+    "ratio": 122.4,
+    "note": [
+      "Högst betald (VD) / median total årsersättning för övriga anställda enligt ESRS S1-16. VD:s avgångsavtal exkluderas. Årsrapporten anger procent i tabellen men definitionen och ersättningsrapporten stöder tolkningen som kvot. 2024 års jämförelsetal är omräknat av bolaget.",
+      "Highest paid (CEO) / median annual total compensation of other employees under ESRS S1-16. The CEO exit agreement is excluded. The annual report's percent heading is interpreted as a multiple based on the definition and remuneration report. The issuer restated the 2024 comparative."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · p. 77",
+        "url": "https://www.pandoragroup.com/staticcontent?format=pdf&title=Annual+Report+2025&url=https%3A%2F%2Fpandoragroup.gcs-web.com%2Fstatic-files%2F7632c60c-1ab3-4ec6-add0-d8307488af48#page=77"
+      },
+      {
+        "label": "Remuneration report 2025 · p. 29",
+        "url": "https://pandoragroup.com/staticcontent?format=pdf&title=Remuneration+Report+2025&url=https%3A%2F%2Fpandoragroup.gcs-web.com%2Fstatic-files%2F49c3460a-41ac-4714-9716-1c8f6174b217#page=29"
+      },
+      {
+        "label": "Pandora · Swedish retail operations",
+        "url": "https://se.pandora.net/sv/om-denna-hemsida/imprint.html"
+      }
+    ],
+    "history": [
+      {
+        "year": "2024",
+        "ratio": 237.4
+      },
+      {
+        "year": "2025",
+        "ratio": 122.4
+      }
+    ],
+    "comparable": false,
+    "historyNote": [
+      "2024 omräknat av bolaget; separat historisk metodkontroll återstår.",
+      "2024 restated by issuer; separate historical methodology review pending."
+    ],
+    "review": {
+      "date": "2026-12-19",
+      "page": "77; remuneration report 29",
+      "method": "report-text",
+      "url": "https://www.pandoragroup.com/staticcontent?format=pdf&title=Annual+Report+2025&url=https%3A%2F%2Fpandoragroup.gcs-web.com%2Fstatic-files%2F7632c60c-1ab3-4ec6-add0-d8307488af48#page=77"
+    },
+    "manualReview": {
+      "date": "2026-12-19",
+      "period": "2025",
+      "ratio": 122.4,
+      "source": "https://www.pandoragroup.com/staticcontent?format=pdf&title=Annual+Report+2025&url=https%3A%2F%2Fpandoragroup.gcs-web.com%2Fstatic-files%2F7632c60c-1ab3-4ec6-add0-d8307488af48#page=77"
+    }
+  },
+  {
+    "name": "Avolta",
+    "id": "avolta",
+    "cat": "beauty",
+    "scope": "Avolta AG · global travel retail and food service group",
+    "alias": "Stockholm Duty Free · Göteborg Duty Free",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notDisclosed",
+    "note": [
+      "Driver bland annat taxfreebutiker på Arlanda och Landvetter. GRI 2-21 utelämnas i årsrapporten 2025 med hänvisning till sekretess och skilda internationella arbetsmarknader. Ingen kvot eller färgklassning. Varumärkesbutiker som drivs på uppdrag omfattar inte respektive varumärkes övriga butiker.",
+      "Operates duty-free shops at Arlanda and Landvetter, among others. The 2025 report omits GRI 2-21, citing confidentiality and differing international labour markets. No ratio or colour rating. Licensed airport stores do not represent other stores of the respective brands."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · GRI 2-21, PDF p. 389",
+        "url": "https://www.avoltaworld.com/system/files/2026-03/Annual_Report_2025.pdf#page=389"
+      },
+      {
+        "label": "Swedavia · Stockholm Duty Free",
+        "url": "https://www.swedavia.se/arlanda/shopping/duty-free/"
+      },
+      {
+        "label": "Swedavia · Göteborg Duty Free",
+        "url": "https://www.swedavia.se/landvetter/shopping/duty-free/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "brandGroups": [
+      {
+        "label": [
+          "Svenska taxfreebutiker (urval)",
+          "Swedish duty-free stores (selection)"
+        ],
+        "names": [
+          "Stockholm Duty Free",
+          "Göteborg Duty Free"
+        ],
+        "url": "https://jobb.dufry.se/"
+      }
+    ]
+  }
+]);
+Object.assign(data.find(r=>r.id==="naturkompaniet"),{
+  "name": "Fenix Outdoor",
+  "scope": "Fenix Outdoor International AG · group",
+  "alias": "Naturkompaniet · Fjällräven",
+  "year": "2025",
+  "status": "notDisclosed",
+  "note": [
+    "Koncernens CSR-rapport 2025 redovisar nationella ersättningskvoter för 2024, bland annat Sverige 8,7. Fotnot anger att kvoterna inte beräknades för 2025. Ingen jämförbar aktuell koncernkvot.",
+    "The 2025 CSR report lists country-level 2024 ratios, including Sweden at 8.7. Its footnote states the ratios were not calculated in 2025. No comparable current group ratio."
+  ],
+  "sources": [
+    {
+      "label": "CSR report 2025 · p. 53, W-8",
+      "url": "https://www.fenixoutdoor.com/wp-content/uploads/2026/03/CSR_2025_FINAL.pdf#page=53"
+    },
+    {
+      "label": "Annual report 2025 · group and retail operations",
+      "url": "https://www.fenixoutdoor.com/wp-content/uploads/2026/03/ANNUAL-REPORT-2025_FINAL.pdf"
+    },
+    {
+      "label": "Company information / retail operations",
+      "url": "https://www.naturkompaniet.se/service/om-naturkompaniet/"
+    }
+  ],
+  "brandGroups": [
+    {
+      "label": [
+        "Koncernens verksamheter (urval)",
+        "Group businesses (selection)"
+      ],
+      "names": [
+        "Naturkompaniet",
+        "Fjällräven"
+      ],
+      "url": "https://career.fenixoutdoor.se/pages/about-us"
+    }
+  ]
+});
+Object.assign(data.find(r=>r.id==="elgiganten"),{
+  "name": "Currys",
+  "scope": "Currys plc · UK and Nordic group",
+  "alias": "Elgiganten · Elkjøp",
+  "year": "2025/26",
+  "status": "incomparable",
+  "note": [
+    "Koncernens årsrapport 2025/26 redovisar VD-kvot mot medianen bland brittiska anställda, inte hela koncernen. Elgigantens svenska personal omfattas inte av medianen. Ingen jämförbar koncernkvot.",
+    "The 2025/26 group report gives a CEO ratio against UK employees' median rather than the whole group. Elgiganten's Swedish workforce is not included in the median. No comparable group ratio."
+  ],
+  "sources": [
+    {
+      "label": "Annual report 2025/26 · UK CEO pay ratio, p. 104 (PDF p. 106)",
+      "url": "https://www.currysplc.com/media/0mcgiwur/currys-annual-report-2025-26-web.pdf#page=106"
+    },
+    {
+      "label": "Currys · Nordic retail brands",
+      "url": "https://www.currysplc.com/news-media/press-releases/currys-interim-results-202627/"
+    },
+    {
+      "label": "2024/25 company report (PDF)",
+      "url": "https://www.elgiganten.se/resource/blob/6448508/bea79d3c25b7885ac741800c13c92a13/elgiganten-arsredovisning-2425-data.pdf"
+    }
+  ]
+});
