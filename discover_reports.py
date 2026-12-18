@@ -56,7 +56,7 @@ def allowed(url, base):
     home = urllib.parse.urlsplit(base).hostname or ''
     return host == home or any(host == h or host.endswith('.'+h) for h in DISTRIBUTORS)
 
-def discover(records, getter=get, pause=.7, year=None):
+def discover(records, getter=get, pause=.7, year=None, include_existing=False):
     year = year or datetime.date.today().year
     events, seen, pages, failures = [], set(), 0, 0
     for row in records:
@@ -65,8 +65,22 @@ def discover(records, getter=get, pause=.7, year=None):
         y = re.search(r'(20\d{2})/(\d{2})$',row.get('year',''))
         if y:
             existing.append(int(y[1][:2]+y[2]))
-        threshold = max([year-1, *(x+1 for x in existing)])
+        status=row.get('status','reported' if existing else 'review')
+        newer_only=status in ('reported','notMaterial','notDisclosed')
+        threshold = max([year-1, *(x+1 for x in existing)]) if newer_only else max([year-1, *existing])
         company_years = set()
+        if include_existing and not newer_only:
+            for s in row['sources']:
+                url=clean(s['url'])
+                if not url or not urllib.parse.urlsplit(url).path.lower().endswith('.pdf') or not REPORT.search(s['label']):
+                    continue
+                years=[int(x) for x in YEAR.findall(s['label'])] or [int(x) for x in YEAR.findall(urllib.parse.urlsplit(url).path.rsplit('/',1)[-1])]
+                hint=max(years) if years else (max(existing) if existing else None)
+                if hint is not None and hint<threshold: continue
+                key=(row['name'],url)
+                if key not in seen:
+                    seen.add(key)
+                    events.append({'kind':'report_candidate','company':row['name'],'url':url,'source':url,'period_hint':hint,'status':status})
         seeds = [s['url'] for s in row['sources'] if SEED.search(s['label']) and '.pdf' not in s['url'].lower() and '(PDF)' not in s['label']]
         for source in dict.fromkeys(seeds):
             try:
@@ -86,13 +100,13 @@ def discover(records, getter=get, pause=.7, year=None):
                     period=re.search(r'(20\d{2})\s*[-_/]\s*(\d{2}|20\d{2})(?!\d)',description)
                     if period and len(period[2])==2 and int(period[2])==int(period[1][-2:])+1:
                         years.append(int(period[1][:2]+period[2]))
-                    if not REPORT.search(description) or not years or not threshold <= max(years) <= year+1:
+                    if re.search(r'(?i)interim report|quarterly report|delårsrapport|bokslutskommunik|helårsrapport|year.end report|sustainability.summary|hållbarhetssammanfattning',description) or not REPORT.search(description) or not years or not threshold <= max(years) <= year+1:
                         continue
                     key = (row['name'], url)
-                    if key not in seen and max(years) not in company_years:
+                    if key not in seen and (include_existing or max(years) not in company_years):
                         seen.add(key)
                         company_years.add(max(years))
-                        events.append({'kind':'report_candidate','company':row['name'],'url':url,'source':source,'period_hint':max(years)})
+                        events.append({'kind':'report_candidate','company':row['name'],'url':url,'source':source,'period_hint':max(years),'status':status})
             except Exception:
                 failures += 1
             if pause:
@@ -100,6 +114,8 @@ def discover(records, getter=get, pause=.7, year=None):
     return {'events':events,'checked_pages':pages,'failed_pages':failures,'note':'Candidate links only; not verified new reports or ratios.'}
 
 if __name__ == '__main__':
-    result = discover(json.loads((ROOT/'sources.json').read_text()))
+    from report_reader import review_candidates
+    result = discover(json.loads((ROOT/'sources.json').read_text()),include_existing=True)
+    result=review_candidates(result)
     (ROOT/'reports-queue.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(f"Checked {result['checked_pages']} pages; {len(result['events'])} candidates; {result['failed_pages']} failures.")

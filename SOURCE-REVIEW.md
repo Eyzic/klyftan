@@ -33,3 +33,7 @@ Clas Ohlson states that 2025/26 was its first CSRD report. Earlier reports have 
 ## Subsequent approval — Dustin 2025/26
 
 The maintainer located the S1-16 table and supplied the accompanying reporting principles on 2026-12-18, explicitly approving the addition. [Table p. 60](https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=60); [method p. 62](https://mb.cision.com/Main/11857/4427406/4383013.pdf#page=62). The reported value is 13.2; the heading says percent, while the formula explicitly specifies highest annual total remuneration divided by the median of all other employees. The maintainer accepts the multiple interpretation with this caveat; the issuer has not confirmed a heading correction. Pension treatment is not explicit. The comparative values 12.8 and 12.9 appear in the same table, but the changed FTE, working-hours and employment-duration methodology prevents a trend inference. No independent payroll audit or separate historical approval is claimed.
+
+## Systembolaget 2025 — disclosure status
+
+[Responsibility report, p. 114](https://www.omsystembolaget.se/globalassets/pdf/ansvarsredovisning/ansvarsredovisning_utskriftsversion_2025.pdf#page=114): ESRS S1-16 paragraph 97(b) is marked with footnote 3 (not material). No numerical ratio is reported in that row. Recorded as company-deemed non-material, not a numerical rating. Text and footnote checked; rendered page unavailable.

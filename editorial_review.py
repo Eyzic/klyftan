@@ -9,7 +9,7 @@ import subprocess
 ROOT = pathlib.Path(__file__).resolve().parent
 TITLE = 'Veckans granskningsunderlag'
 MARKER = re.compile(r'<!-- klyftan:([a-f0-9]{24}) -->')
-GROUPS = [('report_candidate','Rapportlänkar att granska'),('company_candidate','Företagskandidater från SCB'),('changed','Ändrade rapportfiler'),('fetch_failed','Källor som inte kunde nås')]
+GROUPS = [('report_finding','Rapportfynd att verifiera'),('company_candidate','Företagskandidater från SCB'),('source_broken','Befintliga länkar som kan vara trasiga'),('source_moved','Befintliga länkar som har flyttats')]
 
 def gh(*args, input=None):
     return subprocess.check_output(['gh',*args],input=input,text=True)
@@ -17,9 +17,9 @@ def gh(*args, input=None):
 def identifier(event):
     if event['kind']=='company_candidate':
         return hashlib.sha256(('company_candidate:'+event['orgnr']).encode()).hexdigest()[:24]
-    if event['kind']=='report_candidate' and event.get('period_hint'):
-        return hashlib.sha256(json.dumps(['report_candidate',event['company'],event['period_hint']],ensure_ascii=False).encode()).hexdigest()[:24]
-    fields = [event['kind'],event.get('company') or event.get('companies'),event['url'],event.get('sha256') if event['kind']=='changed' else None]
+    if event['kind']=='report_finding' and event.get('period_hint'):
+        return hashlib.sha256(json.dumps(['report_finding',event['company'],event['period_hint']],ensure_ascii=False).encode()).hexdigest()[:24]
+    fields = [event['kind'],event.get('company') or event.get('companies'),event['url'],event.get('resolved') if event['kind']=='source_moved' else None]
     return hashlib.sha256(json.dumps(fields,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:24]
 
 def safe(value):
@@ -31,7 +31,7 @@ def link(url):
     return f' <{url}>'
 
 def eligible(event):
-    return event['kind'] in ('report_candidate','company_candidate') or (event['kind']=='fetch_failed' and event.get('consecutive_failures',0)>=2 and '.pdf' in event['url'].lower()) or (event['kind']=='changed' and '.pdf' in event['url'].lower())
+    return event['kind'] in ('report_finding','company_candidate') or (event['kind'] in ('source_broken','source_moved') and event.get('consecutive_failures',0)>=2)
 
 def make_body(events, seen):
     unique = {}
@@ -47,7 +47,7 @@ def make_body(events, seen):
         if not batch:
             continue
         body += ['## '+title,'']
-        instructions={'report_candidate':'Öppna rapporten. Sök efter S1-16, ersättningskvot eller remuneration ratio. Kontrollera period, enhet, median och koncern. Föreslå ändring endast om underlaget räcker.', 'company_candidate':'Kontrollera storlek, verksamhet och koncerntillhörighet. Hitta en offentlig årsredovisning innan ett nytt bolag läggs till.', 'changed':'Kontrollera om den befintliga källans ersättningsuppgift har ändrats. Oförändrad kvot kräver ingen ändring.', 'fetch_failed':'Kontrollera länken i vanlig webbläsare. Fungerar den behöver inget ändras. Leta annars efter en offentlig ersättningskälla.'}
+        instructions={'report_finding':'Öppna angivna PDF-sidor. Sökorden och talen är automatiska textträffar, inte verifierade kvoter. Kontrollera rätt rapportperiod, enhet, median, koncern och eventuell förklaring till utebliven uppgift.', 'company_candidate':'Kontrollera storlek, verksamhet och koncerntillhörighet. Hitta en offentlig årsredovisning innan ett nytt bolag läggs till.', 'source_broken':'Länken har svarat 404 eller 410 vid upprepade kontroller. Kontrollera i webbläsare; ersätt endast om den verkligen är trasig.', 'source_moved':'Länken har permanent omdirigerats vid upprepade kontroller. Kontrollera att den nya adressen innehåller samma underlag innan källan ändras.'}
         body += [instructions[kind],'']
         if kind=='company_candidate':
             body += ['Källa: SCB, egen bearbetning. Storleksklasser är inte exakta årsredovisningsvärden. Kontrollera koncern och eventuell befintlig post. Reklamspärrar: post, telefon, e-post (SCB:s koder).','']
@@ -56,9 +56,20 @@ def make_body(events, seen):
             if kind=='company_candidate':
                 flags=e['advertising_restrictions']
                 name+=f" · org.nr {safe(e['orgnr'])} · SNI {safe(', '.join(e['sni']))} · anställdklass {e['employee_class']} · omsättningsklass {safe(e['turnover_class'] if e['turnover_class'] is not None else 'ej kontrollerad')} ({safe(e['turnover_year'] or 'år saknas')}) · reklamspärr {flags['reklamsparrtyp']}/{flags['telefonsparrtyp']}/{flags['epostsparrtyp']}"
-            if kind=='report_candidate' and e.get('period_hint'):
+            if kind=='report_finding' and e.get('period_hint'):
                 name+=f" · möjlig rapportperiod {e['period_hint']}"
             body.append(f"- [ ] {name}{link(e['url'])} <!-- klyftan:{k} -->")
+            if kind=='report_finding':
+                for p in e['pages']:
+                    page=p['page']
+                    terms=safe(', '.join(p['terms']))
+                    numbers=safe(', '.join(p['nearby_numbers'])) or 'inga säkra talträffar'
+                    hint=' · möjlig utebliven uppgift' if p['possible_omission'] else ''
+                    body.append(f"  - PDF-sida {page}: {terms}{hint}. Närliggande tal (ej tolkade): {numbers}."+link(e['url'].split('#')[0]+f'#page={page}'))
+            if kind=='source_moved':
+                body.append('  - Ny adress:'+link(e['resolved']))
+            if kind=='source_broken':
+                body.append(f"  - HTTP {e.get('http_status')}; {e['consecutive_failures']} kontroller.")
             count += 1
         body.append('')
     if not count:

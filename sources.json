@@ -3,6 +3,7 @@
     "name": "Clas Ohlson",
     "scope": "Clas Ohlson Group",
     "year": "2025/26",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report · p. 81 (reviewed source)",
@@ -38,6 +39,7 @@
     "name": "Axfood",
     "scope": "Axfood Group",
     "year": "2025",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · p. 83 (PDF)",
@@ -101,6 +103,7 @@
     "name": "H&M",
     "scope": "H&M Group · global",
     "year": "2025",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report · p. 102, 104–105 (reviewed source)",
@@ -124,6 +127,7 @@
     "name": "Lindex",
     "scope": "Lindex Group (Finland)",
     "year": "2025",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report · p. 112 (reviewed source)",
@@ -147,6 +151,7 @@
     "name": "Boozt",
     "scope": "Boozt Group",
     "year": "2025",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · pp. 65–66 (PDF)",
@@ -166,6 +171,7 @@
     "name": "Lyko",
     "scope": "Lyko Group",
     "year": "2025",
+    "status": "review",
     "sources": [
       {
         "label": "Annual report 2025 · remuneration, note 9, FTE count (PDF)",
@@ -185,12 +191,14 @@
     "name": "Alewalds",
     "scope": "Alewalds Sport AB",
     "year": "—",
+    "status": "review",
     "sources": []
   },
   {
     "name": "ICA Gruppen",
     "scope": "ICA Gruppen",
     "year": "2025",
+    "status": "ambiguous",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -210,13 +218,19 @@
     "name": "Mio",
     "scope": "Mio",
     "year": "—",
+    "status": "review",
     "sources": []
   },
   {
     "name": "Systembolaget",
     "scope": "Systembolaget",
-    "year": "—",
+    "year": "2025",
+    "status": "notMaterial",
     "sources": [
+      {
+        "label": "Responsibility report 2025 · S1-16 97(b), p. 114",
+        "url": "https://www.omsystembolaget.se/globalassets/pdf/ansvarsredovisning/ansvarsredovisning_utskriftsversion_2025.pdf#page=114"
+      },
       {
         "label": "Official report / report publication",
         "url": "https://www.omsystembolaget.se/foretagsfakta/systembolaget-i-siffror/ansvarsredovisning/"
@@ -231,6 +245,7 @@
     "name": "Kappahl",
     "scope": "Kappahl",
     "year": "2025",
+    "status": "ambiguous",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -254,12 +269,14 @@
     "name": "Coop Sverige",
     "scope": "Coop Sverige AB",
     "year": "—",
+    "status": "review",
     "sources": []
   },
   {
     "name": "Apotek Hjärtat",
     "scope": "Swedish entity · ICA Gruppen",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Brand relationship · Parent group",
@@ -271,12 +288,14 @@
     "name": "Cellbes",
     "scope": "Cellbes",
     "year": "—",
+    "status": "review",
     "sources": []
   },
   {
     "name": "Bygghemma",
     "scope": "Swedish division · BHG Group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Brand relationship · Parent group and fellow group retailers (selection)",
@@ -292,12 +311,14 @@
     "name": "IKEA Sverige",
     "scope": "IKEA Svenska Försäljnings AB",
     "year": "—",
+    "status": "review",
     "sources": []
   },
   {
     "name": "Rusta",
     "scope": "Rusta",
     "year": "2025/26",
+    "status": "notMaterial",
     "sources": [
       {
         "label": "Annual report 2025/26 · ESRS S1-16 97(b), p. 90 (PDF)",
@@ -317,6 +338,7 @@
     "name": "Kjell & Company",
     "scope": "Kjell & Company",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -336,6 +358,7 @@
     "name": "Apotea",
     "scope": "Apotea",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -351,6 +374,7 @@
     "name": "Byggmax",
     "scope": "Byggmax Group",
     "year": "2025",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · S1-16, p. 57 (PDF)",
@@ -374,6 +398,7 @@
     "name": "Ellos Group",
     "scope": "Ellos Holding AB (publ) · group",
     "year": "2025",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report · p. 64 (reviewed source)",
@@ -397,6 +422,7 @@
     "name": "Bokusgruppen",
     "scope": "Bokusgruppen AB (publ) · group",
     "year": "2025",
+    "status": "ambiguous",
     "sources": [
       {
         "label": "Annual and sustainability report 2025 · p. 51 (PDF)",
@@ -416,6 +442,7 @@
     "name": "New Wave Group",
     "scope": "New Wave Group AB (publ) · group",
     "year": "2025",
+    "status": "incomparable",
     "sources": [
       {
         "label": "Sustainability report 2025 · printed p. 82 (PDF)",
@@ -435,6 +462,7 @@
     "name": "BHG Group",
     "scope": "BHG Group AB (publ) · group",
     "year": "2025",
+    "status": "incomparable",
     "sources": [
       {
         "label": "Annual report 2025 · p. 67 (PDF)",
@@ -454,6 +482,7 @@
     "name": "Synsam",
     "scope": "Synsam AB (publ) · group",
     "year": "2025",
+    "status": "mean",
     "sources": [
       {
         "label": "Annual report 2025 · p. 84 (PDF)",
@@ -465,6 +494,7 @@
     "name": "Dustin",
     "scope": "Dustin Group AB (publ) · group",
     "year": "2025/26",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report · p. 60, 62 (reviewed source)",
@@ -492,6 +522,7 @@
     "name": "Apoteket",
     "scope": "Apoteket AB · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -507,6 +538,7 @@
     "name": "Åhléns",
     "scope": "Åhléns Group AB (publ) · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -522,6 +554,7 @@
     "name": "Jula",
     "scope": "Jula Holding AB · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Annual report 2025 (PDF)",
@@ -541,6 +574,7 @@
     "name": "Stadium",
     "scope": "Stadium AB · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -556,6 +590,7 @@
     "name": "Biltema",
     "scope": "Biltema Sweden AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Sustainability report 2024 (PDF)",
@@ -567,6 +602,7 @@
     "name": "Gekås Ullared",
     "scope": "Gekås Ullared AB",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -582,6 +618,7 @@
     "name": "Bergendahls",
     "scope": "Bergendahl Invest AB · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -597,6 +634,7 @@
     "name": "Granit",
     "scope": "Granit Funktion & Förvaring AB · Swedish retail entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -608,6 +646,7 @@
     "name": "Elgiganten",
     "scope": "Elgiganten AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "2024/25 company report (PDF)",
@@ -619,6 +658,7 @@
     "name": "NetOnNet",
     "scope": "NetOnNet AB · Swedish entity within Komplett Group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Parent report 2025 · subsidiary information (PDF)",
@@ -630,6 +670,7 @@
     "name": "Webhallen",
     "scope": "Webhallen Sverige AB · Swedish entity within Komplett Group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Parent report 2025 · subsidiary information (PDF)",
@@ -645,6 +686,7 @@
     "name": "Komplett Sverige",
     "scope": "Komplett Services Sweden AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Parent report 2025 · subsidiary information (PDF)",
@@ -656,6 +698,7 @@
     "name": "POWER",
     "scope": "Power Sverige AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -667,6 +710,7 @@
     "name": "Dollarstore",
     "scope": "Dollarstore AB · Swedish entity within Tokmanni Group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -682,6 +726,7 @@
     "name": "KICKS",
     "scope": "KICKS Kosmetikkedjan AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -693,6 +738,7 @@
     "name": "Kronans Apotek",
     "scope": "Kronans Apotek AB",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -704,6 +750,7 @@
     "name": "DOZ Apotek",
     "scope": "Admenta Sweden AB",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -715,6 +762,7 @@
     "name": "MEDS",
     "scope": "MEDS Apotek AB (publ)",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -730,6 +778,7 @@
     "name": "INTERSPORT",
     "scope": "Intersport AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -745,6 +794,7 @@
     "name": "XXL",
     "scope": "XXL Sport & Vildmark AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -756,6 +806,7 @@
     "name": "Outnorth",
     "scope": "Outnorth AB",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -767,6 +818,7 @@
     "name": "Naturkompaniet",
     "scope": "Naturkompaniet AB · Swedish entity",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Company information / retail operations",
@@ -778,6 +830,7 @@
     "name": "RevolutionRace",
     "scope": "RVRC Holding AB (publ) · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -793,6 +846,7 @@
     "name": "CDON Group",
     "scope": "CDON AB (publ) · marketplace group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -812,6 +866,7 @@
     "name": "Nelly",
     "scope": "Nelly Group AB (publ) · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Annual report 2025 (PDF)",
@@ -823,6 +878,7 @@
     "name": "Björn Borg",
     "scope": "Björn Borg AB (publ) · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -834,6 +890,7 @@
     "name": "MEKO",
     "scope": "MEKO AB (publ) · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Official report / report publication",
@@ -845,6 +902,7 @@
     "name": "Bilia",
     "scope": "Bilia AB (publ) · group",
     "year": "—",
+    "status": "review",
     "sources": [
       {
         "label": "Annual report 2025 · issuer announcement via Nasdaq",
@@ -856,6 +914,7 @@
     "name": "Thule",
     "scope": "Thule Group AB (publ) · group, direct-to-consumer sales",
     "year": "2025",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · S1-16, p. 121 (PDF)",

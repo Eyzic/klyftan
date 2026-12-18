@@ -1,6 +1,7 @@
 import unittest
 from discover_reports import discover
 from editorial_review import make_body, identifier
+from report_reader import analyze_pages, review_candidates
 
 class EditorialTests(unittest.TestCase):
     def test_report_links(self):
@@ -18,11 +19,11 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(len(result['events']),1)
         self.assertEqual(result['events'][0]['period_hint'],2026)
     def test_transient_failure_not_actionable(self):
-        e={'kind':'fetch_failed','companies':['Example'],'url':'https://example.com/report.pdf','consecutive_failures':1}
+        e={'kind':'source_broken','companies':['Example'],'url':'https://example.com/report.pdf','consecutive_failures':1}
         self.assertEqual(make_body([e],set()),'')
         self.assertTrue(make_body([dict(e,consecutive_failures=2)],set()))
     def test_issue_dedup(self):
-        e={'kind':'report_candidate','company':'Example','url':'https://example.com/annual-report-2026.pdf'}
+        e={'kind':'report_finding','company':'Example','url':'https://example.com/annual-report-2026.pdf','pages':[]}
         self.assertIn('Example',make_body([e,e],set()))
         self.assertEqual(make_body([e,e],set()).count('- [ ]'),1)
         self.assertEqual(make_body([e],{identifier(e)}),'')
@@ -31,8 +32,24 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(make_body([a,dict(a,kind='baseline')],set()),'')
     def test_changed_pdf_is_new_if_digest_differs(self):
         a={'kind':'changed','companies':['Example'],'url':'https://example.com/report.pdf','sha256':'x'}
-        self.assertTrue(make_body([dict(a,sha256='y')],{identifier(a)}))
+        self.assertEqual(make_body([dict(a,sha256='y')],{identifier(a)}),'')
 
+    def test_reader(self):
+        pages=['ESRS S1-16 contents 97(b)','S1-16 Total remuneration ratio 13.2 12.9\nHighest paid individual to median annual total remuneration','CEO pay ratio not material']
+        hits=analyze_pages(pages)
+        self.assertEqual(hits[0]['page'],2)
+        self.assertIn('13.2',hits[0]['nearby_numbers'])
+        self.assertTrue(any(x['possible_omission'] for x in hits))
+        self.assertFalse(any(x['page']==1 for x in hits))
+        lead={'kind':'report_candidate','company':'Example','url':'https://example.com/report.pdf','period_hint':2026}
+        result=review_candidates({'events':[lead]},lambda u:hits,0)
+        self.assertEqual(result['events'][0]['kind'],'report_finding')
+        self.assertIn('#page=2',make_body(result['events'],set()))
+        self.assertEqual(review_candidates({'events':[lead]},lambda u:[],0)['events'],[])
+    def test_status_aware(self):
+        url='https://example.com/annual-report-2025.pdf'
+        rows=[{'name':'A','year':'2025','status':'reported','sources':[{'label':'Annual report 2025','url':url}]},{'name':'B','year':'2025','status':'ambiguous','sources':[{'label':'Annual report 2025','url':url}]}]
+        self.assertEqual([x['company'] for x in discover(rows,pause=0,year=2026,include_existing=True)['events']],['B'])
     def test_company_attribution(self):
         a={'kind':'company_candidate','company':'Example AB','orgnr':'5560000001','url':'https://www.scb.se/foretagsregistret','sni':['47111'],'employee_class':6,'turnover_class':8,'turnover_year':2025,'advertising_restrictions':{'reklamsparrtyp':1,'telefonsparrtyp':2,'epostsparrtyp':1}}
         self.assertIn('Källa: SCB, egen bearbetning',make_body([a],set()))

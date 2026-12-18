@@ -8,6 +8,10 @@ on:
     paths:
       - '.github/workflows/monitor.yml'
       - 'discover_companies.py'
+      - 'discover_reports.py'
+      - 'report_reader.py'
+      - 'monitor.py'
+      - 'editorial_review.py'
 permissions:
   contents: read
 concurrency:
@@ -40,12 +44,14 @@ jobs:
           retention-days: 7
   reports:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install PDF text extractor
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
       - run: python -m unittest test_editorial.py
       - run: python discover_reports.py
       - uses: actions/upload-artifact@v4

@@ -1,40 +1,59 @@
 #!/usr/bin/env python3
-"""Public-source change detector; never changes ratings. Python standard library only."""
-import argparse, datetime, hashlib, json, pathlib, time, urllib.request, urllib.parse
+"""Check existing public source URLs only; never compare document contents."""
+import argparse, datetime, json, pathlib, time, urllib.request, urllib.parse, urllib.error
 ROOT = pathlib.Path(__file__).resolve().parent
-MAX_BYTES = 30 * 1024 * 1024
+
+class Redirects(urllib.request.HTTPRedirectHandler):
+    def __init__(self):
+        self.permanent=False
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if code in (301,308):
+            self.permanent=True
+        if urllib.parse.urlsplit(newurl).scheme!='https':
+            raise ValueError('Non-HTTPS redirect')
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
 
 def fetch(url):
-    url = urllib.parse.urldefrag(url).url
-    if urllib.parse.urlsplit(url).scheme != 'https':
+    if urllib.parse.urlsplit(url).scheme!='https':
         raise ValueError('Only HTTPS public sources are supported')
-    req = urllib.request.Request(url, headers={'User-Agent':'Klyftan-Public-Source-Monitor/0.1 (weekly; editorial review)'})
-    with urllib.request.urlopen(req, timeout=30) as response:
-        body = response.read(MAX_BYTES + 1)
-        if len(body) > MAX_BYTES:
-            raise ValueError('Document exceeds size limit; review manually')
-        return hashlib.sha256(body).hexdigest(), response.geturl()
+    redirect=Redirects()
+    opener=urllib.request.build_opener(redirect)
+    req=urllib.request.Request(url,headers={'User-Agent':'Klyftan-Source-Check/2.0','Range':'bytes=0-1023'})
+    try:
+        with opener.open(req,timeout=18) as res:
+            return res.status,res.geturl(),redirect.permanent
+    except urllib.error.HTTPError as e:
+        return e.code,e.geturl(),False
 
-def check(records, state, getter=fetch, pause=1):
-    urls = {}
-    for r in records:
-        for s in r['sources']:
-            u = urllib.parse.urldefrag(s['url']).url
-            urls.setdefault(u, set()).add(r['name'])
+def check(records,state,getter=fetch,pause=.5):
+    urls={}
+    for row in records:
+        for s in row['sources']:
+            urls.setdefault(urllib.parse.urldefrag(s['url']).url,set()).add(row['name'])
+    previous=state.get('link_checks',{})
+    current={}
     events=[]
-    failures=state.setdefault('__consecutive_failures__',{})
-    for url, companies in sorted(urls.items()):
+    for url,companies in sorted(urls.items()):
         try:
-            digest, resolved = getter(url)
-            failures.pop(url,None)
-            before = state.get(url)
-            if before != digest:
-                events.append({'kind':'baseline' if before is None else 'changed', 'url':url,'resolved':resolved,'companies':sorted(companies),'previous_sha256':before,'sha256':digest})
-                state[url]=digest
-        except Exception as e:
-            failures[url]=failures.get(url,0)+1
-            events.append({'kind':'fetch_failed','url':url,'companies':sorted(companies),'error':str(e),'consecutive_failures':failures[url]})
-        if pause: time.sleep(pause)
+            status,resolved,permanent=getter(url)
+            resolved=urllib.parse.urldefrag(resolved).url
+            if status in (404,410):
+                kind='source_broken'
+            elif 200<=status<300 and permanent and url!=resolved:
+                kind='source_moved'
+            else:
+                kind='ok' if 200<=status<300 else 'inconclusive'
+        except Exception:
+            status,resolved,kind=None,url,'inconclusive'
+        old=previous.get(url,{})
+        n=old.get('count',0)+1 if old.get('kind')==kind and old.get('resolved')==resolved else 1
+        current[url]={'kind':kind,'resolved':resolved,'count':n}
+        if kind!='ok':
+            events.append({'kind':kind,'url':url,'resolved':resolved,'companies':sorted(companies),'http_status':status,'consecutive_failures':n})
+        if pause:
+            time.sleep(pause)
+    state.clear()
+    state['link_checks']=current
     return events
 
 def main():
@@ -42,13 +61,10 @@ def main():
     ap.add_argument('--state',type=pathlib.Path,default=ROOT/'monitor-state.json')
     ap.add_argument('--output',type=pathlib.Path,default=ROOT/'review-queue.json')
     args=ap.parse_args()
-    records=json.loads((ROOT/'sources.json').read_text())
     state=json.loads(args.state.read_text()) if args.state.exists() else {}
-    events=check(records,state)
-    result={'checked_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'events':events,'note':'Changes and fetch failures are review leads only; no rating has changed. A baseline is not verification. Content changes can be unrelated to pay.'}
+    events=check(json.loads((ROOT/'sources.json').read_text()),state)
+    result={'checked_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'events':events,'note':'Only existing URLs. 404/410 and permanent redirects need repeated confirmation; other failures are inconclusive.'}
     for path,obj in [(args.state,state),(args.output,result)]:
-        path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
-    print(json.dumps(result,ensure_ascii=False,indent=2))
-
+    print(f"Checked {len(state['link_checks'])} existing links; {len(events)} non-OK observations.")
 if __name__=='__main__': main()
