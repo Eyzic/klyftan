@@ -1770,7 +1770,7 @@
     "name": "Hunkemöller",
     "scope": "Hunkemöller · retail group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "Sustainability report 2025 · S1-15, p. 87",
@@ -1795,6 +1795,102 @@
       {
         "label": "Procuritas · Polarn O. Pyret",
         "url": "https://www.procuritas.com/companies/polarn-o-pyret"
+      }
+    ]
+  },
+  {
+    "name": "Reitan Convenience Sweden",
+    "scope": "Reitan Convenience Sweden AB · Swedish franchise operator, not whole group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · GRI 2-21, printed p. 48",
+        "url": "https://storage.googleapis.com/pressbyran-media-bucket-prod/public/30c46794-rcs_ars-och_hallbarhetsredovisning_uppslag_150_ppi.pdf#page=25"
+      },
+      {
+        "label": "2025 report · franchise scope, printed p. 65",
+        "url": "https://storage.googleapis.com/pressbyran-media-bucket-prod/public/30c46794-rcs_ars-och_hallbarhetsredovisning_uppslag_150_ppi.pdf#page=33"
+      },
+      {
+        "label": "Reitan Retail · group reports",
+        "url": "https://www.reitanretail.no/en/about/reports"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.reitanconvenience.se/press/3442720"
+      }
+    ]
+  },
+  {
+    "name": "Volvo Cars",
+    "scope": "Volvo Car AB · global manufacturing and retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · pp. 185–188",
+        "url": "https://investors.volvocars.com/en/governance/general-meetings/annual-general-meeting-2026"
+      },
+      {
+        "label": "Volvo Car Retail · group ownership and operations",
+        "url": "https://www.volvocarretail.se/om-oss"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.volvocarretail.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Alimentation Couche-Tard",
+    "scope": "Alimentation Couche-Tard Inc. · global convenience and fuel group",
+    "year": "2025/26",
+    "status": "review",
+    "sources": [
+      {
+        "label": "2026 sustainability and GRI reports",
+        "url": "https://corporate.couche-tard.com/reports-and-indexes"
+      },
+      {
+        "label": "2026 annual information form · operations",
+        "url": "https://filecache.investorroom.com/mr5ircnw_alimentationcouchetard/1494/2026%20AIF%20-%20April%2026%202026%20-%20EN.pdf#page=6"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://filecache.investorroom.com/mr5ircnw_alimentationcouchetard/1494/2026%20AIF%20-%20April%2026%202026%20-%20EN.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "name": "OKQ8",
+    "scope": "OK-Q8 AB · Scandinavian group",
+    "year": "2025/26",
+    "status": "review",
+    "sources": [
+      {
+        "label": "OKQ8 · sustainability reporting",
+        "url": "https://www.okq8.se/om-okq8/mobilitet-med-lagre-klimatpaverkan/hallbarhetsredovisning/"
+      },
+      {
+        "label": "OK · OKQ8 Scandinavia operations",
+        "url": "https://www.ok.se/om-ok/vara-verksamheter/okq8-scandinavia"
+      }
+    ]
+  },
+  {
+    "name": "Hedin Mobility Group",
+    "scope": "Hedin Mobility Group AB · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report and sustainability report 2025 · publication",
+        "url": "https://hedinmobilitygroup.com/news-and-media/news/hedin-mobility-group-publishes-annual-report-and-sustainability-report-for-2025-3680A94745C996A0"
+      },
+      {
+        "label": "Financial reports",
+        "url": "https://hedinmobilitygroup.com/financial"
       }
     ]
   }

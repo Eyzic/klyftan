@@ -3856,3 +3856,216 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Maintainer verified Hunkemöller; further retail research.
+Object.assign(data.find(r=>r.id==='hunkemoller'),{
+  "type": "reported",
+  "ratio": 2.4,
+  "note": [
+    "Högst betald / median total årsersättning för övriga anställda enligt S1-15. Bolaget anger 2,4 i hållbarhetsrapport 2025, s. 87–88. Tabellen/metodtexten anger inte uttryckligen alla ersättningskomponenter eller heltidsjustering. Rapporten diskuterar också könslönegapet på 6,2 %; kommentarerna om löneskillnader avser flera ersättningsmått.",
+    "Highest paid / median annual total remuneration of all other employees under S1-15. The 2025 sustainability report, pp. 87–88, reports 2.4. The disclosure does not expressly specify all remuneration components or full-time adjustment. The report also discusses a 6.2% gender pay gap; its comments on inequality address multiple remuneration metrics."
+  ],
+  "history": [
+    {
+      "year": "2025",
+      "ratio": 2.4
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "87–88",
+    "method": "report-text",
+    "url": "https://eu-assets.contentstack.com/v3/assets/bltfd5061d1d103c767/blt9990699294481ad9/HKM-Sustainability-Report-2025.pdf#page=87"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 2.4,
+    "source": "https://eu-assets.contentstack.com/v3/assets/bltfd5061d1d103c767/blt9990699294481ad9/HKM-Sustainability-Report-2025.pdf#page=87"
+  }
+});
+data.push(...[
+  {
+    "name": "Reitan Convenience Sweden",
+    "id": "reitan-convenience-sweden",
+    "cat": "food",
+    "scope": "Reitan Convenience Sweden AB · Swedish franchise operator, not whole group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "GRI 2-21 redovisar en VD/mediankvot för det svenska bolaget. 378 av 379 försäljningsställen drevs inte med bolagets egen personal vid årets slut. Kvoten kan därför inte tillskrivas franchisetagarnas anställda. Manuell kontroll återstår.",
+      "GRI 2-21 reports a CEO/median ratio for the Swedish company. At year-end 378 of 379 outlets were not operated with the company's own employees. The ratio therefore cannot be attributed to franchisees' employees. Human verification pending."
+    ],
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · GRI 2-21, printed p. 48",
+        "url": "https://storage.googleapis.com/pressbyran-media-bucket-prod/public/30c46794-rcs_ars-och_hallbarhetsredovisning_uppslag_150_ppi.pdf#page=25"
+      },
+      {
+        "label": "2025 report · franchise scope, printed p. 65",
+        "url": "https://storage.googleapis.com/pressbyran-media-bucket-prod/public/30c46794-rcs_ars-och_hallbarhetsredovisning_uppslag_150_ppi.pdf#page=33"
+      },
+      {
+        "label": "Reitan Retail · group reports",
+        "url": "https://www.reitanretail.no/en/about/reports"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Pressbyrån · 7-Eleven · PBX",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Pressbyrån",
+          "7-Eleven",
+          "PBX"
+        ],
+        "url": "https://www.reitanconvenience.se/press/3442720"
+      }
+    ]
+  },
+  {
+    "name": "Volvo Cars",
+    "id": "volvo-cars",
+    "cat": "auto",
+    "scope": "Volvo Car AB · global manufacturing and retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen bedriver direkt konsumenthandel genom bland annat Volvo Car Retail. Årsrapporten innehåller en koncernmediankvot; manuell kontroll återstår. Fristående återförsäljare är egna arbetsgivare.",
+      "The group conducts direct consumer retail through Volvo Car Retail, among others. The annual report contains a group median ratio; human verification pending. Independent dealers are separate employers."
+    ],
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · pp. 185–188",
+        "url": "https://investors.volvocars.com/en/governance/general-meetings/annual-general-meeting-2026"
+      },
+      {
+        "label": "Volvo Car Retail · group ownership and operations",
+        "url": "https://www.volvocarretail.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Volvo Car Retail",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Volvo Car Retail"
+        ],
+        "url": "https://www.volvocarretail.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Alimentation Couche-Tard",
+    "id": "couche-tard",
+    "cat": "auto",
+    "scope": "Alimentation Couche-Tard Inc. · global convenience and fuel group",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Circle K och INGO ingår i koncernen. Ingen jämförbar aktuell mediankvot verifierad. Egna och fristående försäljningsställen kan ha olika arbetsgivare.",
+      "Circle K and INGO are part of the group. No comparable current median ratio verified. Company-operated and independent sites may have different employers."
+    ],
+    "sources": [
+      {
+        "label": "2026 sustainability and GRI reports",
+        "url": "https://corporate.couche-tard.com/reports-and-indexes"
+      },
+      {
+        "label": "2026 annual information form · operations",
+        "url": "https://filecache.investorroom.com/mr5ircnw_alimentationcouchetard/1494/2026%20AIF%20-%20April%2026%202026%20-%20EN.pdf#page=6"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Circle K · INGO",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Circle K",
+          "INGO"
+        ],
+        "url": "https://filecache.investorroom.com/mr5ircnw_alimentationcouchetard/1494/2026%20AIF%20-%20April%2026%202026%20-%20EN.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "name": "OKQ8",
+    "id": "okq8",
+    "cat": "auto",
+    "scope": "OK-Q8 AB · Scandinavian group",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernens hållbarhetsrapport 2025/26 listas på webbplatsen. Rapporten kunde inte öppnas i denna granskning; ingen jämförbar mediankvot verifierad.",
+      "2025/26 group sustainability report listed on the company website. Could not open report in this review; no comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "OKQ8 · sustainability reporting",
+        "url": "https://www.okq8.se/om-okq8/mobilitet-med-lagre-klimatpaverkan/hallbarhetsredovisning/"
+      },
+      {
+        "label": "OK · OKQ8 Scandinavia operations",
+        "url": "https://www.ok.se/om-ok/vara-verksamheter/okq8-scandinavia"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hedin Mobility Group",
+    "id": "hedin-mobility-group",
+    "cat": "auto",
+    "scope": "Hedin Mobility Group AB · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Årsrapport 2025 är koncernens första ESRS-rapport. PDF kunde inte öppnas i denna granskning. Ingen jämförbar mediankvot verifierad.",
+      "2025 annual report is the group's first ESRS report. PDF could not be opened in this review. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report and sustainability report 2025 · publication",
+        "url": "https://hedinmobilitygroup.com/news-and-media/news/hedin-mobility-group-publishes-annual-report-and-sustainability-report-for-2025-3680A94745C996A0"
+      },
+      {
+        "label": "Financial reports",
+        "url": "https://hedinmobilitygroup.com/financial"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
