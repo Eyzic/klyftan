@@ -3533,5 +3533,421 @@
         "url": "https://www.allabolag.se/foretag/stormarknaden-i-j%C3%A4mtland-ab/%C3%B6stersund/livsmedel/2K2TPAYI5YFWD"
       }
     ]
+  },
+  {
+    "name": "Björkmans Bil",
+    "scope": "Carl Björkman AB · Bertil Björkman Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bertil-bj%C3%B6rkman-bil-ab/v%C3%A4ster%C3%A5s/bilar/2K08NO6I5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.bjorkmansbil.se/om-oss/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.bjorkmansbil.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Nybergs Bil",
+    "scope": "Mats Nyberg Projekt AB · Nybergs Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/nybergs-bil-ab/j%C3%B6nk%C3%B6ping/bilar/2JYM2WQI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://nybergsbil.se/om-oss"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://nybergsbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Askling Bil",
+    "scope": "Askling Holding AB · Askling Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/askling%2Bbil%2Bab/5564982311"
+      }
+    ]
+  },
+  {
+    "name": "Aftén Group",
+    "scope": "Aftén Group AB · Aftén Mobility AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/aft%C3%A9n-bilcenter-ab/%C3%A5kersberga/bilar/2KH4NBKI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ratsit.se/5591902357-Aften_Mobility_AB"
+      },
+      {
+        "label": "Aftén Bil size and common ownership",
+        "url": "https://www.allabolag.se/foretag/aft%C3%A9n-bil-ab/%C3%A5kersberga/bilar/2K2QH2OI5YCZW"
+      },
+      {
+        "label": "Aftén Bilcentrum ownership",
+        "url": "https://www.ratsit.se/5560301268-Aften_Bilcentrum_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5591902357-Aften_Mobility_AB"
+      }
+    ]
+  },
+  {
+    "name": "Bendt Bil",
+    "scope": "BEJ i Halmstad AB · Bendt Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bendt-bil-ab/halmstad/bilar/2JZ1N9FI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Liljedahl Group",
+    "scope": "Liljedahl Group AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://finnvedensbil.se/om-oss/"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://liljedahlgroup.se/innehav/tage-rejmes-bil-o-finnvedens-bil"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://liljedahlgroup.se/innehav/tage-rejmes-bil-o-finnvedens-bil"
+      }
+    ]
+  },
+  {
+    "name": "Engströms Bil",
+    "scope": "Bil AB Josef Engström · Engströms Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/engstr%C3%B6ms-bil-ab/v%C3%A4stervik/bilar/2JYQEISI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Norrlands Bil",
+    "scope": "HAX Förvaltning AB · Skellefteå Bil Holding AB · Norrlands Bil Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/norrlands-bil-sverige-ab/skellefte%C3%A5/detaljhandel/2JYXXC7I63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/norrlands%2Bbil%20sverige%20ab/5561111815"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/norrlands%2Bbil%20sverige%20ab/5561111815"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Flygstaden",
+    "scope": "HaSö Butiks AB · Söndrum Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/s%C3%B6ndrum-stormarknad-ab/halmstad/livsmedel/2K29TXEI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.largestcompanies.se/foretag/Sondrum-Stormarknad-AB-224000"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.largestcompanies.se/foretag/Sondrum-Stormarknad-AB-224000"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Flygfyren",
+    "scope": "Sycava AB · Varuhuset Flygfyren AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/varuhuset-flygfyren-aktiebolag/norrt%C3%A4lje/detaljhandel/2K1GLRVI63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://srmh.taby.se/OL2Webbforms/Shops/Show/98"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://srmh.taby.se/OL2Webbforms/Shops/Show/98"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum BEA",
+    "scope": "Arne, Lennart & Inger Andersson Invest AB · Bea Livsmedel AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bea-livsmedel-aktiebolag/enskede/butikshandel/2JYLOACI63ILL"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00353/bea-livsmedel-aktiebolag"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00353/bea-livsmedel-aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Biltrean",
+    "scope": "Bil Trean i Uppsala AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bil-trean-i-uppsala-aktiebolag/uppsala/bilar/2JZBHJ8I5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.biltrean.se/bolagsinformation"
+      },
+      {
+        "label": "Group structure",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/bil%2Btrean%20i%20uppsala%20aktiebolag/5561744516"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.biltrean.se/bolagsinformation"
+      }
+    ]
+  },
+  {
+    "name": "Bildeve",
+    "scope": "Sundsporten AB · Bildeve AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bildeve-aktiebolag/helsingborg/bilar/2JYS297I5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.bildeve.se/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.bildeve.se/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Visby",
+    "scope": "Brukets Livs AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/brukets-livs-aktiebolag/visby/livsmedel/2K1DVP2I5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://maxivisbycatering.se/pages/kopvillkor"
+      },
+      {
+        "label": "Independent ownership",
+        "url": "https://www.ratsit.se/5565215414-Brukets_Livs_Aktiebolag"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://maxivisbycatering.se/pages/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Bilkompaniet Dalarna",
+    "scope": "Finnbäcken Invest AB · Bilkompaniet Dalarna AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bilkompaniet-dalarna-ab/mora/bilar/2JYIQWYI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://bilkompaniet.se/bilforsaljning/bilkompaniet-dalarna-ab/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://bilkompaniet.se/bilforsaljning/bilkompaniet-dalarna-ab/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Motala",
+    "scope": "UPB Invest AB · Borgs Specerier AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/borgs-specerier-ab/motala/butikshandel/2KHT106I63ILL"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ica.se/butiker/maxi/motala/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ica.se/butiker/maxi/motala/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Borlänge",
+    "scope": "Dalarnas Stormarknads Invest AB · Dalarnas Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/dalarnas-stormarknad-ab/borl%C3%A4nge/livsmedel/2K2FIVQI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://se.linkedin.com/jobs/view/butiksmedarbetare-ica-maxi-borl%C3%A4nge-at-dalarnas-stormarknad-ab-4478640566"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://se.linkedin.com/jobs/view/butiksmedarbetare-ica-maxi-borl%C3%A4nge-at-dalarnas-stormarknad-ab-4478640566"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Kungsbacka",
+    "scope": "Mullsjö Järn AB · Forsheda Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/forsheda-livs-aktiebolag/kungsbacka/livsmedel/2K0YU6BI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/forsheda%2Blivs%2Bab/5564513603"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/forsheda%2Blivs%2Bab/5564513603"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Hjertberg",
+    "scope": "FDA Retail AB · Framnäs Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/framn%C3%A4s-livs-ab/lidk%C3%B6ping/livsmedel/2JYR8SDI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/framn%C3%A4s%2Blivs%2Bab/5560800061"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/framn%C3%A4s%2Blivs%2Bab/5560800061"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Gränby",
+    "scope": "CERGAB AB · Gränby Storbutik Gunnar Carlson AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/gr%C3%A4nby-storbutik-gunnar-carlson-aktiebolag/uppsala/livsmedel/2JZYM7DI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/verksamhet/ica-kvantum-granby-cgvdjacmn"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/verksamhet/ica-kvantum-granby-cgvdjacmn"
+      }
+    ]
+  },
+  {
+    "name": "Matsmart",
+    "scope": "Matsmart in Scandinavia AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/verksamhet/matsmart-in-scandinavia-ab-klsdapxj"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://people.matsmart.se/"
+      },
+      {
+        "label": "Group structure",
+        "url": "https://www.ratsit.se/5569016354-Matsmart_in_Scandinavia_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://people.matsmart.se/"
+      }
+    ]
   }
 ]
