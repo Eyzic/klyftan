@@ -2849,12 +2849,16 @@
     "status": "review",
     "sources": [
       {
-        "label": "Wismo Group · Swedish dealer network",
-        "url": "https://wismogroup.com/en/about-wismo/"
+        "label": "Wismo Group · ownership and Swedish retail network",
+        "url": "https://wismogroup.com/en/home/"
       },
       {
-        "label": "Global Auto Holdings · acquisition and ownership",
-        "url": "https://www.globalautoholdings.com/news/news-kw-bruun/"
+        "label": "J BIL · group ownership",
+        "url": "https://www.jbil.se/gdpr/"
+      },
+      {
+        "label": "Wismo Group annual statement 2024",
+        "url": "https://wismogroup.com/wp-content/uploads/2025/07/Annual-statement-Wismo-group-2024-eng.pdf"
       },
       {
         "label": "Brand relationship · Group businesses (selection)",
@@ -2864,16 +2868,20 @@
   },
   {
     "name": "Skobes Group",
-    "scope": "Skobes Bil Support AB · group",
+    "scope": "Skobes Support AB · group",
     "year": "—",
     "status": "review",
     "sources": [
       {
-        "label": "Company · retail and group information",
-        "url": "https://www.skobes.se/om-skobes/organisation/"
+        "label": "Skobes · current parent name and retail operations",
+        "url": "https://www.skobes.se/om-skobes/"
       },
       {
-        "label": "Public company information · size and group",
+        "label": "Skobes · merger and parent name change",
+        "url": "https://www.skobes.se/om-skobes/historia/"
+      },
+      {
+        "label": "Public accounts · size and parent, 2025",
         "url": "https://www.allabolag.se/foretag/skobes-bil-ab/tran%C3%A5s/detaljhandel/2K1H0ZCI63ILU"
       },
       {
@@ -2884,17 +2892,21 @@
   },
   {
     "name": "Veho Group",
-    "scope": "Veho Oy Ab · group",
+    "scope": "Veho Group Oy Ab · group",
     "year": "—",
     "status": "review",
     "sources": [
       {
-        "label": "Company · retail and group information",
+        "label": "Veho Bil · retail operations",
         "url": "https://www.vehobil.se/om-veho-bil/"
       },
       {
-        "label": "Public company information · size and group",
-        "url": "https://hedinmobilitygroup.com/news-and-media/news/hedin-mobility-group-and-veho-bil-have-agreed-on-the-sale-and-purchase-of-a-mercedes-benz-dealership-in-uppsala-DCDAF29786B3115A"
+        "label": "Public accounts · 2025 size",
+        "url": "https://www.allabolag.se/foretag/veho-bil-sverige-ab/segeltorp/bilar/2K2KQV6I5YCZW"
+      },
+      {
+        "label": "Public company records · group ownership",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/veho%2Bbil%20sverige%20ab/5567215362"
       },
       {
         "label": "Brand relationship · Group businesses (selection)",
@@ -2944,7 +2956,7 @@
   },
   {
     "name": "Förenade Bil Gruppen",
-    "scope": "Förenade Bil Gruppen",
+    "scope": "Förenade Bil · Swedish automotive operations; group boundary under review",
     "year": "—",
     "status": "review",
     "sources": [
@@ -2983,6 +2995,82 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://lecab.se/om-oss/historia/"
+      }
+    ]
+  },
+  {
+    "name": "Kamux",
+    "scope": "Kamux Corporation · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 publication and group size",
+        "url": "https://www.kamux.com/en/releases-and-publications/releases/kamux-corporations-annual-report-2025-has-been-published-20260324-070000/"
+      },
+      {
+        "label": "Annual report 2025 · S1-16, p. 55 (review pending)",
+        "url": "https://www.kamux.com/media/yf2puejs/kamux-annual-report-2025.pdf#page=55"
+      }
+    ]
+  },
+  {
+    "name": "Eduviva Group",
+    "scope": "Eduviva Group AB · operational group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Nalka · group size and name change",
+        "url": "https://www.nalka.com/sv/news/lekolar-group-becomes-eduviva-group/"
+      },
+      {
+        "label": "Eduviva · group companies",
+        "url": "https://www.eduvivagroup.com/our-companies"
+      },
+      {
+        "label": "Panduro sustainability report 2025 · Danish edition, p. 4",
+        "url": "https://panduro.com/-/media/files/pdf/sustainability/2025/da_hallbarhetsredovisning_2025.ashx?hash=42E65348298D01BB04849ED7DDD738BB&rev=-1#page=4"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.eduvivagroup.com/our-companies"
+      }
+    ]
+  },
+  {
+    "name": "Engelsons",
+    "scope": "Engelsons Holding AB · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company accounts · 2025 size and ownership",
+        "url": "https://www.allabolag.se/foretag/engelsons-ab/falkenberg/detaljhandel/2K09O3NI63ILU"
+      },
+      {
+        "label": "Retail operations and financial results",
+        "url": "https://www.ehandel.se/svenska-jattens-pengaregn-mycket-framgangsrikt"
+      }
+    ]
+  },
+  {
+    "name": "Scorett Group",
+    "scope": "Scorett Group AB · retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company accounts · 2025 size and parent",
+        "url": "https://www.allabolag.se/foretag/scorett-footwear-ab/varberg/kl%C3%A4der-skor/2K0DA1VI63II2"
+      },
+      {
+        "label": "Scorett sustainability report 2024",
+        "url": "https://www.scorett.se/pub_docs/files/H%C3%A5llbarhet/Scorett_Hallbarhetsrapport_2024-low-quality.pdf"
+      },
+      {
+        "label": "Footbridge · ownership change August 2025",
+        "url": "https://www.footbridgegroup.com/footbridge-justerar-sitt-agande-i-scorett-brunngard-och-scorett-forlanger-sitt-samarbete-genom-nya-langtidsavtal/"
       }
     ]
   }

@@ -6604,3 +6604,195 @@ data.push(...[
     ]
   }
 ]);
+
+// Coverage review 2026-12-19: eligible new groups, no unapproved numeric ratios.
+data.push(...[
+  {
+    "name": "Kamux",
+    "id": "kamux",
+    "cat": "auto",
+    "scope": "Kamux Corporation · group",
+    "year": "2025",
+    "note": [
+      "Bilhandelskoncern med försäljning i Sverige. Omsättning 875,9 miljoner euro och 820 heltids­ekvivalenter 2025. Ersättningsuppgiften i årsrapporten väntar på manuell kontroll.",
+      "Automotive retail group operating in Sweden. Revenue EUR 875.9 million and 820 FTEs in 2025. Remuneration disclosure awaits manual review."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 publication and group size",
+        "url": "https://www.kamux.com/en/releases-and-publications/releases/kamux-corporations-annual-report-2025-has-been-published-20260324-070000/"
+      },
+      {
+        "label": "Annual report 2025 · S1-16, p. 55 (review pending)",
+        "url": "https://www.kamux.com/media/yf2puejs/kamux-annual-report-2025.pdf#page=55"
+      }
+    ],
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Eduviva Group",
+    "id": "eduviva-group",
+    "cat": "other",
+    "scope": "Eduviva Group AB · operational group",
+    "year": "2025",
+    "alias": "Panduro",
+    "note": [
+      "Panduro ingår i Eduviva Group och bedriver konsumenthandel. Ägaren uppgav cirka 5 miljarder kronor i koncernomsättning och 1 500 medarbetare vid namnbytet 2024. Panduros hållbarhetsrapport 2025 avser inte nödvändigtvis hela koncernen. Ersättningsgranskning återstår.",
+      "Panduro is a consumer retailer within Eduviva Group. The owner reported approximately SEK 5 billion group revenue and 1,500 employees at the 2024 name change. Panduro's 2025 sustainability report does not necessarily cover the entire group. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Nalka · group size and name change",
+        "url": "https://www.nalka.com/sv/news/lekolar-group-becomes-eduviva-group/"
+      },
+      {
+        "label": "Eduviva · group companies",
+        "url": "https://www.eduvivagroup.com/our-companies"
+      },
+      {
+        "label": "Panduro sustainability report 2025 · Danish edition, p. 4",
+        "url": "https://panduro.com/-/media/files/pdf/sustainability/2025/da_hallbarhetsredovisning_2025.ashx?hash=42E65348298D01BB04849ED7DDD738BB&rev=-1#page=4"
+      }
+    ],
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Panduro"
+        ],
+        "url": "https://www.eduvivagroup.com/our-companies"
+      }
+    ],
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Engelsons",
+    "id": "engelsons",
+    "cat": "sport",
+    "scope": "Engelsons Holding AB · group",
+    "year": "2025",
+    "alias": "Engelsons",
+    "note": [
+      "Engelsons AB bedriver detaljhandel och ingår i Engelsons Holding AB. Rörelsebolaget omsatte 550,1 miljoner kronor 2025 enligt offentliga bolagsuppgifter. Ingen jämförbar ersättningskvot verifierad.",
+      "Engelsons AB operates in retail and is part of Engelsons Holding AB. The operating company reported SEK 550.1 million turnover in 2025 according to public company records. No comparable remuneration ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Public company accounts · 2025 size and ownership",
+        "url": "https://www.allabolag.se/foretag/engelsons-ab/falkenberg/detaljhandel/2K09O3NI63ILU"
+      },
+      {
+        "label": "Retail operations and financial results",
+        "url": "https://www.ehandel.se/svenska-jattens-pengaregn-mycket-framgangsrikt"
+      }
+    ],
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Scorett Group",
+    "id": "scorett-group",
+    "cat": "fashion",
+    "scope": "Scorett Group AB · retail group",
+    "year": "2025",
+    "alias": "Scorett",
+    "note": [
+      "Scorett Footwear AB ingår i Scorett Group AB. Rörelsebolaget omsatte 733,9 miljoner kronor 2025. Gruppens hållbarhetsrapport 2024 beskriver butiker och e-handel. Ersättningsgranskning återstår.",
+      "Scorett Footwear AB belongs to Scorett Group AB. The operating company reported SEK 733.9 million turnover in 2025. The group's 2024 sustainability report describes store and online retail. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company accounts · 2025 size and parent",
+        "url": "https://www.allabolag.se/foretag/scorett-footwear-ab/varberg/kl%C3%A4der-skor/2K0DA1VI63II2"
+      },
+      {
+        "label": "Scorett sustainability report 2024",
+        "url": "https://www.scorett.se/pub_docs/files/H%C3%A5llbarhet/Scorett_Hallbarhetsrapport_2024-low-quality.pdf"
+      },
+      {
+        "label": "Footbridge · ownership change August 2025",
+        "url": "https://www.footbridgegroup.com/footbridge-justerar-sitt-agande-i-scorett-brunngard-och-scorett-forlanger-sitt-samarbete-genom-nya-langtidsavtal/"
+      }
+    ],
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+Object.assign(data.find(r=>r.id==="skobes-group"),{
+  "scope": "Skobes Support AB · group",
+  "sources": [
+    {
+      "label": "Skobes · current parent name and retail operations",
+      "url": "https://www.skobes.se/om-skobes/"
+    },
+    {
+      "label": "Skobes · merger and parent name change",
+      "url": "https://www.skobes.se/om-skobes/historia/"
+    },
+    {
+      "label": "Public accounts · size and parent, 2025",
+      "url": "https://www.allabolag.se/foretag/skobes-bil-ab/tran%C3%A5s/detaljhandel/2K1H0ZCI63ILU"
+    }
+  ]
+});
+Object.assign(data.find(r=>r.id==="veho-group"),{
+  "scope": "Veho Group Oy Ab · group",
+  "sources": [
+    {
+      "label": "Veho Bil · retail operations",
+      "url": "https://www.vehobil.se/om-veho-bil/"
+    },
+    {
+      "label": "Public accounts · 2025 size",
+      "url": "https://www.allabolag.se/foretag/veho-bil-sverige-ab/segeltorp/bilar/2K2KQV6I5YCZW"
+    },
+    {
+      "label": "Public company records · group ownership",
+      "url": "https://www.hitta.se/f%C3%B6retagsinformation/veho%2Bbil%20sverige%20ab/5567215362"
+    }
+  ]
+});
+Object.assign(data.find(r=>r.id==="global-auto-holdings"),{
+  "sources": [
+    {
+      "label": "Wismo Group · ownership and Swedish retail network",
+      "url": "https://wismogroup.com/en/home/"
+    },
+    {
+      "label": "J BIL · group ownership",
+      "url": "https://www.jbil.se/gdpr/"
+    },
+    {
+      "label": "Wismo Group annual statement 2024",
+      "url": "https://wismogroup.com/wp-content/uploads/2025/07/Annual-statement-Wismo-group-2024-eng.pdf"
+    }
+  ]
+});
+Object.assign(data.find(r=>r.id==="forenade-bil-gruppen"),{
+  "scope": "Förenade Bil · Swedish automotive operations; group boundary under review",
+  "note": [
+    "Förenade Bil Aktiebolaget i Malmö omsatte 1 737,2 miljoner kronor och hade 160 anställda 2025. Moderbolaget är GIPEJO Förvaltnings AB enligt offentliga bolagsuppgifter. Fullständig koncernavgränsning och ersättningsgranskning återstår.",
+    "Förenade Bil Aktiebolaget i Malmö reported SEK 1,737.2 million turnover and 160 employees in 2025. Public company records name GIPEJO Förvaltnings AB as its parent. Full group boundary and remuneration review remain pending."
+  ]
+});
