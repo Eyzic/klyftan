@@ -2678,8 +2678,12 @@
     "name": "Villeroy & Boch",
     "scope": "Villeroy & Boch AG · global group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
+      {
+        "label": "German sustainability report 2025 · S1-16, p. 95",
+        "url": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy_Boch_Nachhaltigkeitsbericht_2025_final__sec_.pdf#page=95"
+      },
       {
         "label": "Sustainability report 2025 · S1-16, p. 99",
         "url": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy___Boch_Sustainability_Report_2025__sec_.pdf#page=99"
@@ -2698,7 +2702,7 @@
     "name": "Nobia",
     "scope": "Nobia AB (publ) · Nordic kitchen group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual and sustainability report 2025 · p. 75",

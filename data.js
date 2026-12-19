@@ -6226,3 +6226,90 @@ data.push(...[
     ]
   }
 ]);
+
+// Maintainer verified Villeroy & Boch and Nobia FY2025.
+Object.assign(data.find(r=>r.id==='villeroy-boch'),{
+  "type": "reported",
+  "ratio": 64,
+  "status": "reported",
+  "ratingExcluded": false,
+  "note": [
+    "Koncernkvot enligt ESRS S1-16 och AR 101c: 64,0 (2025), jämfört med 66,4 (2024). Beräkningen baseras på avtalsenliga ersättningskomponenter. Arbetstimmar och totalersättning samlades in för sex månader och fördelades enligt rapportens kriterier. Koncernens kvot ska inte förväxlas med moderbolagets separata kvot.",
+    "Group ratio under ESRS S1-16 and AR 101c: 64.0 (2025), compared with 66.4 (2024). Calculation uses contractually agreed remuneration components. Hours worked and total remuneration were collected for six months and allocated according to the report's criteria. The group ratio is distinct from the separate parent-company ratio."
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 66.4
+    },
+    {
+      "year": "2025",
+      "ratio": 64
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "2024 års jämförelsetal bekräftat i 2025 års rapport; separat historisk metodkontroll återstår.",
+    "2024 comparative confirmed in the 2025 report; separate historical methodology review pending."
+  ],
+  "review": {
+    "date": "2026-12-19",
+    "page": "95 (German sustainability report)",
+    "method": "report-text",
+    "url": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy_Boch_Nachhaltigkeitsbericht_2025_final__sec_.pdf#page=95"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 64,
+    "source": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy_Boch_Nachhaltigkeitsbericht_2025_final__sec_.pdf#page=95"
+  },
+  "sources": [
+    {
+      "label": "German sustainability report 2025 · S1-16, p. 95",
+      "url": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy_Boch_Nachhaltigkeitsbericht_2025_final__sec_.pdf#page=95"
+    },
+    {
+      "label": "Sustainability report 2025 · S1-16, p. 99",
+      "url": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy___Boch_Sustainability_Report_2025__sec_.pdf#page=99"
+    },
+    {
+      "label": "Official sustainability report archive",
+      "url": "https://www.villeroyboch-group.com/en/investor-relations/publications/sustainability-reports.html"
+    },
+    {
+      "label": "Swedish consumer sales terms",
+      "url": "https://www.villeroy-boch.se/koepvillkor/"
+    }
+  ]
+});
+Object.assign(data.find(r=>r.id==='nobia'),{
+  "type": "reported",
+  "ratio": 15.46,
+  "status": "incomparable",
+  "ratingExcluded": true,
+  "note": [
+    "Bolagsredovisad kvot 15,46 (2025), baserad på heltidsanställdas grundlöner och utan övrig ersättning. Ingen färgklassning eftersom måttet avser grundlön, inte totalersättning. Franchisetagare kan vara separata arbetsgivare. Brittiska verksamheten avyttrades efter räkenskapsåret.",
+    "Company-reported ratio of 15.46 (2025), based on full-time employees' base salaries, excluding other remuneration. No colour classification because the measure is base salary rather than total remuneration. Franchisees may be separate employers. UK operations were divested after the financial year."
+  ],
+  "history": [
+    {
+      "year": "2025",
+      "ratio": 15.46
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "75",
+    "method": "report-text",
+    "url": "https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=75"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 15.46,
+    "source": "https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=75"
+  }
+});
