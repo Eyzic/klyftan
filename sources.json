@@ -2841,5 +2841,25 @@
         "url": "https://career.gant.com/en"
       }
     ]
+  },
+  {
+    "name": "Global Auto Holdings",
+    "scope": "Global Auto Holdings Ltd. · Wismo Group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Wismo Group · Swedish dealer network",
+        "url": "https://wismogroup.com/en/about-wismo/"
+      },
+      {
+        "label": "Global Auto Holdings · acquisition and ownership",
+        "url": "https://www.globalautoholdings.com/news/news-kw-bruun/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://wismogroup.com/en/home/"
+      }
+    ]
   }
 ]
