@@ -1958,7 +1958,7 @@
     "name": "Somnigroup",
     "scope": "Somnigroup International Inc. · global group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "2026 proxy statement · CEO Pay Ratio, pp. 62–63",
@@ -1984,6 +1984,10 @@
     "year": "2024",
     "status": "review",
     "sources": [
+      {
+        "label": "SEC · definitive proxy statement, 8 April 2025, CEO Pay Ratio",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065837/000095017025052070/skx-20250408.htm"
+      },
       {
         "label": "2025 proxy statement · CEO Pay Ratio, p. 39 (PDF 41)",
         "url": "https://investors.skechers.com/financial-data/all-sec-filings/content/0000950170-25-052070/0000950170-25-052070.pdf#page=41"

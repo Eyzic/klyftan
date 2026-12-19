@@ -4632,3 +4632,55 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Maintainer verified Somnigroup; direct SEC source for Skechers.
+Object.assign(data.find(r=>r.id==='somnigroup'),{
+  "type": "reported",
+  "ratio": 726,
+  "status": "incomparable",
+  "ratingExcluded": true,
+  "note": [
+    "Bolagsredovisad VD/mediankvot enligt amerikanska SEC-regler: 726:1 för 2025. Medianpersonen identifierades den 1 oktober 2025. Kvoten inkluderar en särskild engångstilldelning av optioner. Bolaget anger även 332:1 exklusive denna tilldelning; det är inte den officiella kvoten. Ingen färgklassning på grund av metodskillnader.",
+    "Company-reported CEO-to-median ratio under US SEC rules: 726:1 for 2025. The median employee was identified as of October 1, 2025. The ratio includes a special one-time option award. The company also gives 332:1 excluding that award; this is not the official ratio. No colour classification due to methodology differences."
+  ],
+  "history": [
+    {
+      "year": "2025",
+      "ratio": 726
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "CEO Pay Ratio, pp. 62–63",
+    "method": "report-text",
+    "url": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000035/sgi-20260330.htm"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 726,
+    "source": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000035/sgi-20260330.htm"
+  }
+});
+Object.assign(data.find(r=>r.id==='skechers'),{
+  "sources": [
+    {
+      "label": "SEC · definitive proxy statement, 8 April 2025, CEO Pay Ratio",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065837/000095017025052070/skx-20250408.htm"
+    },
+    {
+      "label": "2025 proxy statement · CEO Pay Ratio, p. 39 (PDF 41)",
+      "url": "https://investors.skechers.com/financial-data/all-sec-filings/content/0000950170-25-052070/0000950170-25-052070.pdf#page=41"
+    },
+    {
+      "label": "Sports Connection · Nordic retail subsidiary",
+      "url": "https://www.sportsconnection.dk/en/about/"
+    },
+    {
+      "label": "Acquisition completed 12 September 2025",
+      "url": "https://about.skechers.com/press-release/3g-capital-completes-acquisition-of-skechers"
+    }
+  ]
+});
