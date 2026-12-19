@@ -149,3 +149,8 @@ The maintainer explicitly verified [Villeroy & Boch's German sustainability repo
 ## SCB coverage-first review — 2026-12-19
 
 Wismo Automotive identified as a candidate; [Wismo Group](https://wismogroup.com/en/about-wismo/) confirms its own Swedish dealerships, and [Global Auto Holdings](https://www.globalautoholdings.com/news/news-kw-bruun/) confirms ownership. Registered at group level without a ratio. Apotea, Mio, Kappahl and Kjell & Company already have generated entries; EKO is part of Bergendahls and Sellhelp/Sellpy part of H&M. Coop Syd was incorporated into Coop Östra after FY2025, already documented in the registry. This is a partial queue review; no raw SCB records published. No remuneration figure approved.
+
+
+## SCB coverage-first batch — 2026-12-19
+
+Inspected first 160 candidate rows for leads; not a completed row-by-row reconciliation. Registered [Skobes Group](https://www.skobes.se/om-skobes/organisation/), [Veho Group](https://www.vehobil.se/om-veho-bil/), [Borås Bil gruppen](https://www.borasbil.com/om-oss), [Europeiska Motorbolagen](https://europeiskamotor.se/bolagsinformation), [Förenade Bil Gruppen](https://forenadebil.se/om-oss-forenade-bil-gruppen/), [Lecab Gruppen](https://lecab.se/om-oss/historia/). Public size and ownership leads recorded in source register. Nordic Nest belongs to BHG; Hööks belongs to Jula Holding; Apohem and Eurocash are partly owned by Axfood and their employment scope needs separate review. No numeric ratios added; no raw SCB records published.
