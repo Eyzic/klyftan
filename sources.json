@@ -639,6 +639,14 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://bergendahls.se/eko-2/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://bergendahls.se/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.mannheimerswartling.se/uppdrag/glitter-international-ab-forvarvar-safira-group-ab/"
       }
     ]
   },
@@ -4459,6 +4467,454 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://nymansur.com/forsaljningsvillkor/"
+      }
+    ]
+  },
+  {
+    "name": "Storbutiken i Liljeholmen",
+    "scope": "Scheibler Aktiebolag · Storbutiken i Liljeholmen AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-liljeholmen-ab/stockholm/livsmedel/2K2TPAQI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Stormarknaden i Norrköping",
+    "scope": "Odin Andersson En God idé AB · Stormarknaden i Norrköping AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-norrk%C3%B6ping-ab/norrk%C3%B6ping/livsmedel/2KIJ7X7I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Stormarknaden på Tybble",
+    "scope": "ZANDIA AB · Stormarknaden på Tybble AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-p%C3%A5-tybble-ab/%C3%B6rebro/livsmedel/2K3T48PI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Torslanda Stormarknad",
+    "scope": "Stika AB · Torslanda Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/torslanda-stormarknad-ab/torslanda/livsmedel/2JZE4GTI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Traktören i Umeå",
+    "scope": "Liac Invest AB · Traktören i Umeå AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/trakt%C3%B6ren-i-ume%C3%A5-ab/ume%C3%A5/livsmedel/2JYU2MUI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Toftanäs Stormarknad",
+    "scope": "Havefun Toftanäs AB · Toftanäs Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/toftan%C3%A4s-stormarknad-ab/malm%C3%B6/butikshandel/2K2D3WKI63ILL"
+      }
+    ]
+  },
+  {
+    "name": "Vicmand",
+    "scope": "Hajtum AB · Vicmand AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vicmand-aktiebolag/varberg/livsmedel/2K186T4I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Växjö Stormarknad",
+    "scope": "Alpgatans Förvaltning AB · Växjö Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4xj%C3%B6-stormarknad-ab/v%C3%A4xj%C3%B6/detaljhandel/2K0NF4UI63ILU"
+      }
+    ]
+  },
+  {
+    "name": "Västerviks Stormarknad",
+    "scope": "Fast Walk Förvaltning AB · Västerviks Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4sterviks-stormarknad-ab/v%C3%A4stervik/livsmedel/2K34RKKI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Västra Varvsgatans Stormarknad",
+    "scope": "Västra Varvsgatans Stormarknad Holding AB · Västra Varvsgatans Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4stra-varvsgatans-stormarknad-ab/malm%C3%B6/butikshandel/2K29HUII63ILL"
+      }
+    ]
+  },
+  {
+    "name": "Ängelholms Stormarknad",
+    "scope": "MIDAM i Bjuv AB · Ängelholms Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%A4ngelholms-stormarknad-ab/%C3%A4ngelholm/butikshandel/2K1YQV1I63ILL"
+      }
+    ]
+  },
+  {
+    "name": "Överby Stormarknad",
+    "scope": "Direkt Förvaltning i Trollhättan AB · Överby Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%B6verby-stormarknad-ab/trollh%C3%A4ttan/livsmedel/2K270P2I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Bilbörsen",
+    "scope": "Max Hansson AB · Bilbörsen i Linköping AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilb%C3%B6rsen-i-link%C3%B6ping-ab/link%C3%B6ping/bilar/2K1GLLFI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Bilkompani Kalmar",
+    "scope": "TheTeKa Automotive i Kalmar AB · Bilkompani Kalmar AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilkompani-kalmar-ab/kalmar/bilar/2K23R7II5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "NordicFeel Group",
+    "scope": "Nordicfeel Group Holding AB · Nordic Feel Group AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/nordic%2Bfeel%20group%20ab/5567468904"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://eleven.se/om-eleven"
+      },
+      {
+        "label": "Additional eligibility or ownership evidence",
+        "url": "https://www.hitta.se/verksamhet/nordic-feel-group-ab-ccptdiacr"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://eleven.se/om-eleven"
+      }
+    ]
+  },
+  {
+    "name": "Ridestore",
+    "scope": "Ridestore Holding AB · Ridestore AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ridestore-ab/g%C3%B6teborg/postordere-handel/2K2HFXYI5YFIB"
+      },
+      {
+        "label": "Additional eligibility or ownership evidence",
+        "url": "https://www.allabolag.se/foretag/ridestore-ab/g%C3%B6teborg/kl%C3%A4der-skor/2K2HFXYI63II2"
+      }
+    ]
+  },
+  {
+    "name": "Ur & Penn",
+    "scope": "Osama S AB · Ur & Penn AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ur-penn-ab/stockholm/urmakare/2K0W4G6I63IL5"
+      }
+    ]
+  },
+  {
+    "name": "PWT Group",
+    "scope": "PWT Group A/S · Brothers AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/brothers-ab-brothers-kopxapbbx"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://pwt-group.com/2026/01/13/press-release-pwt-group-acquires-full-ownership-of-brothers-in-sweden/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://pwt-group.com/2026/01/13/press-release-pwt-group-acquires-full-ownership-of-brothers-in-sweden/"
+      }
+    ]
+  },
+  {
+    "name": "Hemmakväll",
+    "scope": "Strandsundbo AB · Hemmakväll AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hemmakv%C3%A4ll-ab/landskrona/livsmedel/2K0BXL1I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Indiska",
+    "scope": "Färna Invest AB · Indiska 1901 AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/indiska-1901-ab/stockholm/m%C3%B6bler-inredning-k%C3%B6k-och-belysningsutrustning/2KIHTI9I63IJH"
+      }
+    ]
+  },
+  {
+    "name": "Lagerhaus",
+    "scope": "Goodfellows Group AB · Goodjeran AB · Lagerhaus AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/lagerhaus%2Bab/5566628730"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.lagerhaus.se/lagerhaus/om-lagerhaus//"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.lagerhaus.se/lagerhaus/om-lagerhaus//"
+      }
+    ]
+  },
+  {
+    "name": "Broman Group",
+    "scope": "Broman Group Oy · Motonet AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/motonet%2Bab/5568019284"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.motonet.se/om-motonet"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.motonet.se/om-motonet"
+      }
+    ]
+  },
+  {
+    "name": "NA-KD",
+    "scope": "Nakdcom One World AB · operating group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/nakdcom%2Bone%20world%20ab/5569712002"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.na-kd.com/en/corporate-info"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.na-kd.com/en/corporate-info"
+      }
+    ]
+  },
+  {
+    "name": "T. Hansen Gruppen",
+    "scope": "T. Hansen Gruppen A/S · Swedish and international retail",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://jobb.thansen.se/om-thansen/"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://jobb.thansen.se/om-thansen/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://jobb.thansen.se/om-thansen/"
+      }
+    ]
+  },
+  {
+    "name": "Cheffelo",
+    "scope": "Cheffelo AB (publ) · Cheffelo NewCo AB · Cheffelo Sweden AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cheffelo-sweden-ab/sundbyberg/livsmedel/2K2W4DXI5YFWD"
+      },
+      {
+        "label": "Additional eligibility or ownership evidence",
+        "url": "https://www.allabolag.se/foretag/cheffelo-newco-ab/sundbyberg/kontorstj%C3%A4nster/2KG9FVSI63II9"
+      }
+    ]
+  },
+  {
+    "name": "Dogman",
+    "scope": "BrA Invest CKS AB · AB Dogman · Dogman Butiker AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/dogman-butiker-ab/%C3%A5storp/levande-djur/2KGXEHHI63IIL"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.allabolag.se/foretag/ab-dogman/%C3%A5storp/kl%C3%A4der/2K17YTBI5YEZD"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.allabolag.se/foretag/ab-dogman/%C3%A5storp/kl%C3%A4der/2K17YTBI5YEZD"
+      }
+    ]
+  },
+  {
+    "name": "Edblad",
+    "scope": "Edblad Intressenter AB · Edblad & Co AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/edblad-co-ab/stockholm/klockor-ur/2K2AWNPI5YEZ0"
+      }
+    ]
+  },
+  {
+    "name": "Hatstore",
+    "scope": "KIKKO AB · Hatstore World AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hatstore-world-ab/kalmar/konfektion/2K3PWEKI63II4"
+      }
+    ]
+  },
+  {
+    "name": "Oscar Jacobson",
+    "scope": "Scandinavian Heritage AB · Oscar Jacobson AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/oscar-jacobson-aktiebolag/bor%C3%A5s/kl%C3%A4der/2JYOEYGI5YEZD"
+      }
+    ]
+  },
+  {
+    "name": "Rugvista Group",
+    "scope": "Rugvista Group AB (publ) · Rugvista AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/rugvista-ab/malm%C3%B6/detaljhandel/2K10GIFI63ILU"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.allabolag.se/organisation/rugvista-ab/malm%C3%B6/detaljhandel/2K10GIFI63ILU"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.allabolag.se/organisation/rugvista-ab/malm%C3%B6/detaljhandel/2K10GIFI63ILU"
+      }
+    ]
+  },
+  {
+    "name": "Svenskt Tenn",
+    "scope": "Kjell och Märta Beijer AB · Svenskt Tenn AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/svenskt-tenn-aktiebolag/stockholm/m%C3%B6bler/2JYGYNRI5YGJV"
       }
     ]
   }
