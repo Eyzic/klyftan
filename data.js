@@ -4316,3 +4316,319 @@ Object.assign(data.find(r=>r.id==='volkswagen-group'),{
     "source": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/employees-and-non-employees.html"
   }
 });
+
+// Nine further Swedish consumer retail groups; no new numerical approvals.
+data.push(...[
+  {
+    "name": "Somnigroup",
+    "id": "somnigroup",
+    "cat": "home",
+    "scope": "Somnigroup International Inc. · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen omfattar SOVA i Sverige. VD/mediankvot enligt SEC-regler redovisas i proxyrapporten 2026, s. 62–63, inklusive en särskild engångstilldelning av optioner. Manuell kontroll och bedömning av jämförbarhet återstår.",
+      "The group includes SOVA in Sweden. CEO-to-median ratio under SEC rules is disclosed in the 2026 proxy, pp. 62–63, including a special one-time option award. Human verification and comparability review pending."
+    ],
+    "sources": [
+      {
+        "label": "2026 proxy statement · CEO Pay Ratio, pp. 62–63",
+        "url": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000035/sgi-20260330.htm"
+      },
+      {
+        "label": "Somnigroup · retail brands",
+        "url": "https://somnigroup.com/our-portfolio/retail-brands/default.aspx"
+      },
+      {
+        "label": "SOVA · company history",
+        "url": "https://www.sova.se/om-sova/allt-om-sova.html"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "SOVA",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "SOVA"
+        ],
+        "url": "https://somnigroup.com/our-portfolio/retail-brands/default.aspx"
+      }
+    ]
+  },
+  {
+    "name": "Skechers",
+    "id": "skechers",
+    "cat": "fashion",
+    "scope": "Skechers U.S.A., Inc. · global group before acquisition",
+    "year": "2024",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Proxyrapport 2025 redovisar en global VD/mediankvot för 2024 enligt SEC-regler. Medianpersonen arbetade deltid i USA och urvalet från 2023 återanvändes. Skechers förvärvades av 3G Capital i september 2025. Historisk uppgift, manuell kontroll återstår; ingen färgklassning.",
+      "The 2025 proxy discloses a global CEO-to-median ratio for 2024 under SEC rules. The median employee worked part-time in the US and the 2023 selection analysis was reused. 3G Capital acquired Skechers in September 2025. Historical disclosure, human verification pending; no colour rating."
+    ],
+    "sources": [
+      {
+        "label": "2025 proxy statement · CEO Pay Ratio, p. 39 (PDF 41)",
+        "url": "https://investors.skechers.com/financial-data/all-sec-filings/content/0000950170-25-052070/0000950170-25-052070.pdf#page=41"
+      },
+      {
+        "label": "Sports Connection · Nordic retail subsidiary",
+        "url": "https://www.sportsconnection.dk/en/about/"
+      },
+      {
+        "label": "Acquisition completed 12 September 2025",
+        "url": "https://about.skechers.com/press-release/3g-capital-completes-acquisition-of-skechers"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Sports Connection",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Sports Connection"
+        ],
+        "url": "https://www.sportsconnection.dk/en/about/"
+      }
+    ]
+  },
+  {
+    "name": "KungSängen",
+    "id": "kungsangen",
+    "cat": "home",
+    "scope": "KungSängen · Swedish manufacturing and retail operations",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bolaget har ett svenskt butiksnät och direktförsäljning. KungSängen Produktion AB redovisar verksamhet över urvalsgränsen. Ingen jämförbar mediankvot verifierad; rapportkontroll återstår.",
+      "The company operates Swedish stores and direct sales. KungSängen Produktion AB reports operations above the inclusion threshold. No comparable median ratio verified; report review pending."
+    ],
+    "sources": [
+      {
+        "label": "KungSängen · retail stores",
+        "url": "https://kungsangen.com/se/butiker"
+      },
+      {
+        "label": "KungSängen Produktion AB · financial statements lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kungs%C3%A4ngen%2Bproduktion%2Bab/5565538641"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Norrgavel",
+    "id": "norrgavel",
+    "cat": "home",
+    "scope": "Norrgavel AB · Swedish retail operations",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Möbelhandel i butik och online. Bolagsuppgifter för 2025 visar att verksamheten uppfyller urvalsgränsen. Ingen jämförbar mediankvot verifierad.",
+      "Furniture retail in stores and online. 2025 company data indicates the business meets the inclusion threshold. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Norrgavel · consumer retail",
+        "url": "https://norrgavel.se/mobler"
+      },
+      {
+        "label": "Norrgavel · environmental work",
+        "url": "https://norrgavel.se/information/om-norrgavel/miljoarbete"
+      },
+      {
+        "label": "Norrgavel AB · financial statements lead",
+        "url": "https://www.allabolag.se/foretag/norrgavel-ab/malm%C3%B6/m%C3%B6bler/2K17EN9I5YGJV"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lush",
+    "id": "lush",
+    "cat": "beauty",
+    "scope": "Lush Cosmetics Ltd · international group",
+    "year": "2024/25",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Svenska butiker ingår i den internationella verksamheten. Brittiska koncernredovisningen för året till 30 juni 2025 finns i Companies House; ingen jämförbar mediankvot verifierad. Fullständig rapportkontroll återstår.",
+      "Swedish stores are part of the international operations. UK group accounts to 30 June 2025 are filed at Companies House; no comparable median ratio verified. Full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Companies House · group accounts filing history",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04162033/filing-history"
+      },
+      {
+        "label": "Lush · Swedish stores",
+        "url": "https://www.lush.com/se/sv/places"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Burdock Outdoor Group",
+    "id": "burdock-outdoor-group",
+    "cat": "sport",
+    "scope": "Burdock Outdoor Group AB · Nordic retail and franchise group",
+    "year": "2024",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Jaktia och Interjakt förenades i koncernen 2023. Kedjans totala butiksomsättning är inte samma sak som koncernens egen nettoomsättning. Franchisetagare kan vara egna arbetsgivare. Ingen jämförbar mediankvot verifierad.",
+      "Jaktia and Interjakt combined in 2023. Total chain store sales are not the same as the group's own net revenue. Franchisees may be separate employers. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Burdock · group formation and retail operations",
+        "url": "https://www.burdockoutdoorgroup.com/se/nyheter/jaktia-och-interjakt-bildar-burdock-outdoor-group/"
+      },
+      {
+        "label": "Burdock · company and consolidated accounts lead",
+        "url": "https://www.ratsit.se/5593606899-Burdock_Outdoor_Group_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Jaktia · Interjakt",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Jaktia",
+          "Interjakt"
+        ],
+        "url": "https://www.burdockoutdoorgroup.com/se/nyheter/jaktia-och-interjakt-bildar-burdock-outdoor-group/"
+      }
+    ]
+  },
+  {
+    "name": "Møller Mobility Group",
+    "id": "moller-mobility-group",
+    "cat": "auto",
+    "scope": "Møller Mobility Group · Nordic and Baltic group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Møller Bil Sverige ingår i den familjeägda koncernen, inte Volkswagen AG. Års- och hållbarhetsrapporten innehåller lönekartläggning men sökning i rapporttexten gav ingen träff på median eller S1-16. Ingen jämförbar kvot verifierad.",
+      "Møller Bil Sweden belongs to the family-owned group, not Volkswagen AG. Annual and sustainability report includes pay mapping, but searches of the report text returned no match for median or S1-16. No comparable ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · ownership, p. 4",
+        "url": "https://mollergruppen.s3.eu-west-1.amazonaws.com/MMG-rapport-aars-og-baerekraft-2025.pdf#page=4"
+      },
+      {
+        "label": "Annual and sustainability report 2025 · pay metrics, p. 91",
+        "url": "https://mollergruppen.s3.eu-west-1.amazonaws.com/MMG-rapport-aars-og-baerekraft-2025.pdf#page=91"
+      },
+      {
+        "label": "Møller Bil · ownership",
+        "url": "https://mollerbil.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Möller Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Möller Bil"
+        ],
+        "url": "https://mollerbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Holmgrens Bil",
+    "id": "holmgrens-bil",
+    "cat": "auto",
+    "scope": "Holmgrens Bil AB · Swedish retail operations",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Familjeägd svensk bilhandel. Hållbarhetsrapport 2025 är publicerad på bolagets webbplats; ingen jämförbar mediankvot verifierad. Fullständig rapportkontroll återstår.",
+      "Family-owned Swedish automotive retailer. 2025 sustainability report published on company website; no comparable median ratio verified. Full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Holmgrens Bil · sustainability report 2025",
+        "url": "https://www.holmgrensbil.se/om-oss"
+      },
+      {
+        "label": "Financial statements lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/holmgrens%2Bbil%20ab/5563136620"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Liljas Bil",
+    "id": "liljas-bil",
+    "cat": "auto",
+    "scope": "Liljas Personbilar AB · Swedish automotive retail",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Svensk bilhandel som uppfyller urvalsgränsen. Hållbarhetsredovisning 2025 finns på bolagets webbplats; ingen jämförbar mediankvot verifierad. Fullständig rapportkontroll återstår.",
+      "Swedish automotive retailer meeting the inclusion threshold. The 2025 sustainability report is listed on the company website; no comparable median ratio verified. Full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Liljas Bil · sustainability report 2025",
+        "url": "https://www.liljasbil.se/hallbarhetsredovisning/"
+      },
+      {
+        "label": "Financial statements lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/5560505082"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

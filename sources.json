@@ -1953,5 +1953,181 @@
         "url": "https://www.varopreem.com/en/about-us/our-brand-portfolio/"
       }
     ]
+  },
+  {
+    "name": "Somnigroup",
+    "scope": "Somnigroup International Inc. · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "2026 proxy statement · CEO Pay Ratio, pp. 62–63",
+        "url": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000035/sgi-20260330.htm"
+      },
+      {
+        "label": "Somnigroup · retail brands",
+        "url": "https://somnigroup.com/our-portfolio/retail-brands/default.aspx"
+      },
+      {
+        "label": "SOVA · company history",
+        "url": "https://www.sova.se/om-sova/allt-om-sova.html"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://somnigroup.com/our-portfolio/retail-brands/default.aspx"
+      }
+    ]
+  },
+  {
+    "name": "Skechers",
+    "scope": "Skechers U.S.A., Inc. · global group before acquisition",
+    "year": "2024",
+    "status": "review",
+    "sources": [
+      {
+        "label": "2025 proxy statement · CEO Pay Ratio, p. 39 (PDF 41)",
+        "url": "https://investors.skechers.com/financial-data/all-sec-filings/content/0000950170-25-052070/0000950170-25-052070.pdf#page=41"
+      },
+      {
+        "label": "Sports Connection · Nordic retail subsidiary",
+        "url": "https://www.sportsconnection.dk/en/about/"
+      },
+      {
+        "label": "Acquisition completed 12 September 2025",
+        "url": "https://about.skechers.com/press-release/3g-capital-completes-acquisition-of-skechers"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.sportsconnection.dk/en/about/"
+      }
+    ]
+  },
+  {
+    "name": "KungSängen",
+    "scope": "KungSängen · Swedish manufacturing and retail operations",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "KungSängen · retail stores",
+        "url": "https://kungsangen.com/se/butiker"
+      },
+      {
+        "label": "KungSängen Produktion AB · financial statements lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kungs%C3%A4ngen%2Bproduktion%2Bab/5565538641"
+      }
+    ]
+  },
+  {
+    "name": "Norrgavel",
+    "scope": "Norrgavel AB · Swedish retail operations",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Norrgavel · consumer retail",
+        "url": "https://norrgavel.se/mobler"
+      },
+      {
+        "label": "Norrgavel · environmental work",
+        "url": "https://norrgavel.se/information/om-norrgavel/miljoarbete"
+      },
+      {
+        "label": "Norrgavel AB · financial statements lead",
+        "url": "https://www.allabolag.se/foretag/norrgavel-ab/malm%C3%B6/m%C3%B6bler/2K17EN9I5YGJV"
+      }
+    ]
+  },
+  {
+    "name": "Lush",
+    "scope": "Lush Cosmetics Ltd · international group",
+    "year": "2024/25",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Companies House · group accounts filing history",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04162033/filing-history"
+      },
+      {
+        "label": "Lush · Swedish stores",
+        "url": "https://www.lush.com/se/sv/places"
+      }
+    ]
+  },
+  {
+    "name": "Burdock Outdoor Group",
+    "scope": "Burdock Outdoor Group AB · Nordic retail and franchise group",
+    "year": "2024",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Burdock · group formation and retail operations",
+        "url": "https://www.burdockoutdoorgroup.com/se/nyheter/jaktia-och-interjakt-bildar-burdock-outdoor-group/"
+      },
+      {
+        "label": "Burdock · company and consolidated accounts lead",
+        "url": "https://www.ratsit.se/5593606899-Burdock_Outdoor_Group_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.burdockoutdoorgroup.com/se/nyheter/jaktia-och-interjakt-bildar-burdock-outdoor-group/"
+      }
+    ]
+  },
+  {
+    "name": "Møller Mobility Group",
+    "scope": "Møller Mobility Group · Nordic and Baltic group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · ownership, p. 4",
+        "url": "https://mollergruppen.s3.eu-west-1.amazonaws.com/MMG-rapport-aars-og-baerekraft-2025.pdf#page=4"
+      },
+      {
+        "label": "Annual and sustainability report 2025 · pay metrics, p. 91",
+        "url": "https://mollergruppen.s3.eu-west-1.amazonaws.com/MMG-rapport-aars-og-baerekraft-2025.pdf#page=91"
+      },
+      {
+        "label": "Møller Bil · ownership",
+        "url": "https://mollerbil.se/om-oss"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://mollerbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Holmgrens Bil",
+    "scope": "Holmgrens Bil AB · Swedish retail operations",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Holmgrens Bil · sustainability report 2025",
+        "url": "https://www.holmgrensbil.se/om-oss"
+      },
+      {
+        "label": "Financial statements lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/holmgrens%2Bbil%20ab/5563136620"
+      }
+    ]
+  },
+  {
+    "name": "Liljas Bil",
+    "scope": "Liljas Personbilar AB · Swedish automotive retail",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Liljas Bil · sustainability report 2025",
+        "url": "https://www.liljasbil.se/hallbarhetsredovisning/"
+      },
+      {
+        "label": "Financial statements lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/5560505082"
+      }
+    ]
   }
 ]
