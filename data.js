@@ -5647,3 +5647,288 @@ data.push(...[
     ]
   }
 ]);
+
+// Maintainer approvals: Fiskars and PPG; six additional retailers.
+Object.assign(data.find(r=>r.id==='fiskars-group'),{
+  "type": "reported",
+  "status": "incomparable",
+  "ratio": 33.4,
+  "ratingExcluded": true,
+  "note": [
+    "Bolagsredovisad kvot enligt S1-16: 33,4 (2025). Rapporten definierar uttryckligen måttet som högst betalda personens grundlön dividerad med övriga anställdas median för grundlön. Inte totalersättning; ingen färgklassning.",
+    "Company-reported S1-16 ratio: 33.4 (2025). The report expressly defines the measure as the highest-paid individual's base salary divided by other employees' median base salary. Not total remuneration; no colour classification."
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 18.7
+    },
+    {
+      "year": "2025",
+      "ratio": 33.4
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "2024 års jämförelsetal enligt 2025 års rapport; separat manuell historikkontroll återstår.",
+    "2024 comparative as stated in the 2025 report; separate historical verification pending."
+  ],
+  "review": {
+    "date": "2026-12-19",
+    "page": "102",
+    "method": "report-text",
+    "url": "https://fiskarsgroup.com/wp-content/uploads/2026/02/FiskarsGroup_Annual_Report_2025.pdf#page=102"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 33.4,
+    "source": "https://fiskarsgroup.com/wp-content/uploads/2026/02/FiskarsGroup_Annual_Report_2025.pdf#page=102"
+  },
+  "sources": [
+    {
+      "label": "Annual report 2025 · remuneration ratio, p. 102",
+      "url": "https://fiskarsgroup.com/wp-content/uploads/2026/02/FiskarsGroup_Annual_Report_2025.pdf#page=102"
+    },
+    {
+      "label": "Iittala · Swedish stores and retail brands",
+      "url": "https://iittala.com/sv-se/pages/butiker"
+    },
+    {
+      "label": "Iittala · Swedish consumer terms",
+      "url": "https://iittala.com/sv-se/pages/forsaljningsvillkor"
+    }
+  ],
+  "brandGroups": [
+    {
+      "label": [
+        "Koncernens verksamheter (urval)",
+        "Group businesses (selection)"
+      ],
+      "names": [
+        "Fiskars",
+        "Iittala",
+        "Rörstrand"
+      ],
+      "url": "https://iittala.com/sv-se/pages/butiker"
+    }
+  ]
+});
+Object.assign(data.find(r=>r.id==='ppg-industries'),{
+  "type": "reported",
+  "status": "ambiguous",
+  "ratio": 352,
+  "ratingExcluded": true,
+  "note": [
+    "Bolagsredovisad VD/mediankvot enligt SEC-regler: 352:1 (2025). Rapporten anger VD-ersättning 14 885 022 USD och medianersättning 47 032 USD; dessa belopp ger cirka 316,48 vid division, inte 352. Klyftan återger bolagets publicerade kvot utan att korrigera den. Ingen färgklassning på grund av metodskillnader och den numeriska avvikelsen.",
+    "Company-reported CEO-to-median ratio under SEC rules: 352:1 (2025). The filing states CEO compensation of USD 14,885,022 and median compensation of USD 47,032; division gives about 316.48, not 352. Klyftan preserves the issuer's published figure without correcting it. No colour classification due to methodology differences and the numerical discrepancy."
+  ],
+  "history": [
+    {
+      "year": "2025",
+      "ratio": 352
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "83",
+    "method": "report-text",
+    "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000088/ppg-20260304.htm"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 352,
+    "source": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000088/ppg-20260304.htm"
+  }
+});
+data.push(...[
+  {
+    "name": "Haypp Group",
+    "id": "haypp-group",
+    "cat": "other",
+    "scope": "Haypp Group AB (publ) · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Årsrapporten och den separata hållbarhetsrapporten 2025 lokaliserade. Sökning i rapporttexterna gav ingen träff på median eller ersättningskvot; ingen jämförbar kvot verifierad.",
+      "2025 annual report and separate sustainability report located. Report text searches did not locate a median remuneration ratio; no comparable ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · brands and operations, p. 25",
+        "url": "https://storage.mfn.se/5735977e-d398-4af5-b7b3-9a1c876015ee/annual-report-2025-haypp-group-eng.pdf#page=25"
+      },
+      {
+        "label": "Sustainability report 2025",
+        "url": "https://storage.mfn.se/5775e5be-df55-4962-97b1-5743faae54d5/sustainability-report-2025-haypp-group-eng.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Snusbolaget · Snusvaruhuset · Northerner",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Snusbolaget",
+          "Snusvaruhuset",
+          "Northerner"
+        ],
+        "url": "https://storage.mfn.se/5735977e-d398-4af5-b7b3-9a1c876015ee/annual-report-2025-haypp-group-eng.pdf#page=25"
+      }
+    ]
+  },
+  {
+    "name": "AllOffice",
+    "id": "alloffice",
+    "cat": "other",
+    "scope": "AllOffice Nordic AB · Swedish retail and business supply",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Direktförsäljning till både privatpersoner och företag bekräftas i bolagets köpvillkor. Årsuppgifter för 2025 visar att bolaget uppfyller urvalsgränsen. Ingen jämförbar mediankvot verifierad.",
+      "Direct sales to individuals and businesses confirmed in company terms. 2025 financial information indicates eligibility. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "AllOffice · consumer and business sales",
+        "url": "https://www.alloffice.se/kundsupport/vanliga-fragor"
+      },
+      {
+        "label": "2025 accounts lead",
+        "url": "https://www.bolagsfakta.se/5561859629-AllOffice_Nordic_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Börjessons Bil",
+    "id": "borjessons-bil",
+    "cat": "auto",
+    "scope": "Börjessons · family-owned automotive group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Familjeägd koncern med personbils- och lastbilshandel. Bolagets webbplats anger cirka 3 miljarder kronor i omsättning och 460 anställda. Ingen jämförbar mediankvot verifierad.",
+      "Family-owned group with passenger-car and truck retail. Company website states approximately SEK 3 billion in sales and 460 employees. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Börjessons · group operations and size",
+        "url": "https://www.borjessonsbil.se/om-borjessons"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Curt Landrin Bil",
+    "id": "landrins-bil",
+    "cat": "auto",
+    "scope": "Curt Landrin Bil AB · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapport 2025 omfattar moderbolag och dotterbolag. Ingen träff på median i tillgänglig rapporttext. Ingen jämförbar mediankvot verifierad.",
+      "2025 sustainability report covers parent and subsidiaries. No match for median in available report text. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2025",
+        "url": "https://landrinsbil.se/app/uploads/2026/06/Hallbarhetsredovisning-Landrins-Bil-2025.pdf"
+      },
+      {
+        "label": "Landrins Bil · operations",
+        "url": "https://landrinsbil.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Landrins Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Landrins Bil"
+        ],
+        "url": "https://landrinsbil.se/app/uploads/2026/06/Hallbarhetsredovisning-Landrins-Bil-2025.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "name": "Helmia Bil",
+    "id": "helmia-bil",
+    "cat": "auto",
+    "scope": "Helmia Bil AB · Helmia AB subsidiary",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapport 2025 för bilhandelsbolaget anger cirka 1,52 miljarder kronor i omsättning och 223 anställda i genomsnitt. Ingen träff på median i tillgänglig rapporttext. Ingen koncernkvot tillskrivs bolaget.",
+      "2025 sustainability report for the automotive subsidiary states approximately SEK 1.52 billion in sales and 223 average employees. No match for median in available report text. No parent-group ratio attributed to the subsidiary."
+    ],
+    "sources": [
+      {
+        "label": "Helmia Bil sustainability report 2025",
+        "url": "https://helmia.se/H%C3%A5llbarhetsrapport%20Helmia%20Bil%20AB.pdf"
+      },
+      {
+        "label": "Helmia · group scope",
+        "url": "https://helmia.se/om-helmia/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lindströms Bil",
+    "id": "lindstroms-bil",
+    "cat": "auto",
+    "scope": "Lindströms Bil AB · Swedish automotive retail",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ingen jämförbar mediankvot verifierad; fullständig rapportkontroll återstår.",
+      "No comparable median ratio verified; full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Lindströms Bil · retail operations",
+        "url": "https://www.lindstromsbil.se/vara-anlaggningar"
+      },
+      {
+        "label": "2025 accounts lead",
+        "url": "https://www.allabolag.se/foretag/lindstr%C3%B6ms-bil-aktiebolag/sk%C3%B6vde/bilreparationer/2JYLYL5I5YD2A"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

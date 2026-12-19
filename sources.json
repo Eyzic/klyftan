@@ -2302,23 +2302,23 @@
     "name": "Fiskars Group",
     "scope": "Fiskars Oyj Abp · global group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · remuneration ratio, p. 102",
         "url": "https://fiskarsgroup.com/wp-content/uploads/2026/02/FiskarsGroup_Annual_Report_2025.pdf#page=102"
       },
       {
-        "label": "Iittala · Swedish stores",
-        "url": "https://www.iittala.mom/sv-se/pages/butiker"
+        "label": "Iittala · Swedish stores and retail brands",
+        "url": "https://iittala.com/sv-se/pages/butiker"
       },
       {
-        "label": "Fiskars ownership",
-        "url": "https://www.iittala.com/sv-se/footer/fiskars-group"
+        "label": "Iittala · Swedish consumer terms",
+        "url": "https://iittala.com/sv-se/pages/forsaljningsvillkor"
       },
       {
         "label": "Brand relationship · Group businesses (selection)",
-        "url": "https://www.iittala.mom/sv-se/pages/butiker"
+        "url": "https://iittala.com/sv-se/pages/butiker"
       }
     ]
   },
@@ -2326,7 +2326,7 @@
     "name": "PPG Industries",
     "scope": "PPG Industries, Inc. · global group",
     "year": "2025",
-    "status": "ambiguous",
+    "status": "reported",
     "sources": [
       {
         "label": "SEC · 2026 proxy statement, pay ratio p. 83",
@@ -2571,6 +2571,106 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://www.coop.se/contentassets/ef7ad65426324e8e955ae9b713ffa6b2/arsredovisning-coop-varmland-2025.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "name": "Haypp Group",
+    "scope": "Haypp Group AB (publ) · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · brands and operations, p. 25",
+        "url": "https://storage.mfn.se/5735977e-d398-4af5-b7b3-9a1c876015ee/annual-report-2025-haypp-group-eng.pdf#page=25"
+      },
+      {
+        "label": "Sustainability report 2025",
+        "url": "https://storage.mfn.se/5775e5be-df55-4962-97b1-5743faae54d5/sustainability-report-2025-haypp-group-eng.pdf"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://storage.mfn.se/5735977e-d398-4af5-b7b3-9a1c876015ee/annual-report-2025-haypp-group-eng.pdf#page=25"
+      }
+    ]
+  },
+  {
+    "name": "AllOffice",
+    "scope": "AllOffice Nordic AB · Swedish retail and business supply",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "AllOffice · consumer and business sales",
+        "url": "https://www.alloffice.se/kundsupport/vanliga-fragor"
+      },
+      {
+        "label": "2025 accounts lead",
+        "url": "https://www.bolagsfakta.se/5561859629-AllOffice_Nordic_AB"
+      }
+    ]
+  },
+  {
+    "name": "Börjessons Bil",
+    "scope": "Börjessons · family-owned automotive group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Börjessons · group operations and size",
+        "url": "https://www.borjessonsbil.se/om-borjessons"
+      }
+    ]
+  },
+  {
+    "name": "Curt Landrin Bil",
+    "scope": "Curt Landrin Bil AB · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Sustainability report 2025",
+        "url": "https://landrinsbil.se/app/uploads/2026/06/Hallbarhetsredovisning-Landrins-Bil-2025.pdf"
+      },
+      {
+        "label": "Landrins Bil · operations",
+        "url": "https://landrinsbil.se/om-oss/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://landrinsbil.se/app/uploads/2026/06/Hallbarhetsredovisning-Landrins-Bil-2025.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "name": "Helmia Bil",
+    "scope": "Helmia Bil AB · Helmia AB subsidiary",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Helmia Bil sustainability report 2025",
+        "url": "https://helmia.se/H%C3%A5llbarhetsrapport%20Helmia%20Bil%20AB.pdf"
+      },
+      {
+        "label": "Helmia · group scope",
+        "url": "https://helmia.se/om-helmia/"
+      }
+    ]
+  },
+  {
+    "name": "Lindströms Bil",
+    "scope": "Lindströms Bil AB · Swedish automotive retail",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Lindströms Bil · retail operations",
+        "url": "https://www.lindstromsbil.se/vara-anlaggningar"
+      },
+      {
+        "label": "2025 accounts lead",
+        "url": "https://www.allabolag.se/foretag/lindstr%C3%B6ms-bil-aktiebolag/sk%C3%B6vde/bilreparationer/2JYLYL5I5YD2A"
       }
     ]
   }
