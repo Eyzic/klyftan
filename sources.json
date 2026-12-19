@@ -2861,5 +2861,129 @@
         "url": "https://wismogroup.com/en/home/"
       }
     ]
+  },
+  {
+    "name": "Skobes Group",
+    "scope": "Skobes Bil Support AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://www.skobes.se/om-skobes/organisation/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/skobes-bil-ab/tran%C3%A5s/detaljhandel/2K1H0ZCI63ILU"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.skobes.se/om-skobes/organisation/"
+      }
+    ]
+  },
+  {
+    "name": "Veho Group",
+    "scope": "Veho Oy Ab · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://www.vehobil.se/om-veho-bil/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://hedinmobilitygroup.com/news-and-media/news/hedin-mobility-group-and-veho-bil-have-agreed-on-the-sale-and-purchase-of-a-mercedes-benz-dealership-in-uppsala-DCDAF29786B3115A"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.vehobil.se/om-veho-bil/"
+      }
+    ]
+  },
+  {
+    "name": "Borås Bil gruppen",
+    "scope": "Borås Bil Förvaltning AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://www.borasbil.com/om-oss"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/bor%C3%A5s-bil-personbilar-ab/bor%C3%A5s/bilar/2JYP94FI5YCZW"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.borasbil.com/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Europeiska Motorbolagen",
+    "scope": "Europeiska Motorbolagen AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://europeiskamotor.se/bolagsinformation"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/europeiska-motor-ab/sundbyberg/bilar/2K0P8DKI5YCZW"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://europeiskamotor.se/bolagsinformation"
+      }
+    ]
+  },
+  {
+    "name": "Förenade Bil Gruppen",
+    "scope": "Förenade Bil Gruppen",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://forenadebil.se/om-oss-forenade-bil-gruppen/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/f%C3%B6renade-bil-aktiebolaget-i-malm%C3%B6/malm%C3%B6/bilar/2JYEACAI5YCZW"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://forenadebil.se/om-oss-forenade-bil-gruppen/"
+      }
+    ]
+  },
+  {
+    "name": "Lecab Gruppen",
+    "scope": "Lecabgruppen AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://lecab.se/om-oss/historia/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.ratsit.se/5560629007-Lecab_Bilaktiebolag"
+      },
+      {
+        "label": "Public company information · turnover",
+        "url": "https://www.allabolag.se/foretag/lecab-bilaktiebolag/karlstad/bilar/2JYNKSVI5YCZW"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://lecab.se/om-oss/historia/"
+      }
+    ]
   }
 ]
