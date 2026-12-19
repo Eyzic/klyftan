@@ -8496,3 +8496,1005 @@ data.push(...[
     ]
   }
 ]);
+
+// Coverage-only additions — 2026-12-19.
+data.push(...[
+  {
+    "name": "Framtidens Stormarknad",
+    "id": "framtidens-stormarknad",
+    "cat": "food",
+    "scope": "Ramus Holding AB · Framtidens Stormarknad i Västerås AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 117 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 117 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.ratsit.se/5563658557-Framtidens_Stormarknad_i_Vasteras_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Gävle",
+    "id": "ica-maxi-gavle",
+    "cat": "food",
+    "scope": "Johan Karlsson Livsmedel AB · JEMA Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 85 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 85 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/jema%2Blivs%2Bab/5591176010"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00300/jema-livs-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Gävle",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Gävle"
+        ],
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00300/jema-livs-ab"
+      }
+    ]
+  },
+  {
+    "name": "Ahlberg Bil",
+    "id": "ahlberg-bil",
+    "cat": "auto",
+    "scope": "Autivex Gruppen AB · Johan Ahlberg Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 91 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 91 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/johan%2Bahlberg%2Bbil%2Bab/5560575598"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ahlbergbil.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Ahlberg Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Ahlberg Bil"
+        ],
+        "url": "https://www.ahlbergbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "KTB Stormarknad",
+    "id": "ktb-stormarknad",
+    "cat": "food",
+    "scope": "TBJ Stormarknad AB · KTB Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 113 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 113 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/ktb-stormarknad-ab/l%C3%B6ddek%C3%B6pinge/livsmedel/2KG8UVII5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Karlskrona",
+    "id": "ica-maxi-karlskrona",
+    "cat": "food",
+    "scope": "Melins Livs AB · Karlskrona Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 81 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 81 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/karlskrona%2Bstormarknad%20ab/5591284491"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00303/karlskrona-stormarknad-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Karlskrona",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Karlskrona"
+        ],
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00303/karlskrona-stormarknad-ab"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Kristianstad",
+    "id": "ica-maxi-kristianstad",
+    "cat": "food",
+    "scope": "Rosengren i Kristianstad AB · Kristianstad Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 136 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 136 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kristianstad%2Bstormarknad%20ab/5564958949"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ratsit.se/5564958949-Kristianstad_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Kristianstad",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Kristianstad"
+        ],
+        "url": "https://www.ratsit.se/5564958949-Kristianstad_Stormarknad_AB"
+      }
+    ]
+  },
+  {
+    "name": "Bilcentrumgruppen",
+    "id": "bilcentrumgruppen",
+    "cat": "auto",
+    "scope": "Bilcentrumgruppen i Sverige AB · Kristianstads Bilcentrum AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 109 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 109 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/kristianstads-bilcentrum-ab/kristianstad/detaljhandel/2JYP7A8I63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.allabolag.se/organisation/kristianstads-bilcentrum-ab/kristianstad/detaljhandel/2JYP7A8I63ILU"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Kristianstads Bilcentrum",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Kristianstads Bilcentrum"
+        ],
+        "url": "https://www.allabolag.se/organisation/kristianstads-bilcentrum-ab/kristianstad/detaljhandel/2JYP7A8I63ILU"
+      }
+    ]
+  },
+  {
+    "name": "Kronhallen",
+    "id": "kronhallen",
+    "cat": "food",
+    "scope": "Kronhallen Invest AB · Kronhallen Butik AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 75 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 75 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/kronhallen-butik-ab/karlskoga/livsmedel/2K2XUBII5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kronhallen%2Bbutik%2Bab/5567826366"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Kronhallen Butik",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Kronhallen Butik"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kronhallen%2Bbutik%2Bab/5567826366"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Vetlanda",
+    "id": "ica-maxi-vetlanda",
+    "cat": "food",
+    "scope": "Klosterkungens Livs AB · LGC Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 92 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 92 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/lgc-stormarknad-ab/vetlanda/livsmedel/2KH2L3II5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.av.se/om-oss/diarium-och-allmanna-handlingar/bestall-handlingar/Company/?orgnr=5591562318"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Vetlanda",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Vetlanda"
+        ],
+        "url": "https://www.av.se/om-oss/diarium-och-allmanna-handlingar/bestall-handlingar/Company/?orgnr=5591562318"
+      }
+    ]
+  },
+  {
+    "name": "Matbolaget i Eskilstuna",
+    "id": "matbolaget-i-eskilstuna",
+    "cat": "food",
+    "scope": "Matbolaget i Eskilstuna AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bolaget redovisade cirka 627,7 miljoner kronor i omsättning 2026 enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show approximately SEK 627.7 million revenue in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.bolagsfakta.se/5566321682-Matbolaget_i_Eskilstuna_AB"
+      },
+      {
+        "label": "Group ownership",
+        "url": "https://www.ratsit.se/5566321682-Matbolaget_i_Eskilstuna_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Motorcentralen",
+    "id": "motorcentralen",
+    "cat": "auto",
+    "scope": "AB Live To Drive · Motorcentralen Förvaltning i Umeå AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 119 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 119 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/motorcentralen-i-ume%C3%A5-aktiebolag/ume%C3%A5/bilar/2JYJO9DI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/motorcentralen%2Bi%2Bume%C3%A5%2Baktiebolag/5560446865"
+      },
+      {
+        "label": "Retail operations",
+        "url": "https://motorcentralen.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Motorcentralen i Umeå",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Motorcentralen i Umeå"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/motorcentralen%2Bi%2Bume%C3%A5%2Baktiebolag/5560446865"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Täby C",
+    "id": "ica-kvantum-taby-c",
+    "cat": "food",
+    "scope": "Porsgården AB · Metroica AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 173 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 173 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/metroica%2Bab/5569175325"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://srmh.taby.se/OL2webbforms/Shops/Show/133"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Kvantum Täby C",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Kvantum Täby C"
+        ],
+        "url": "https://srmh.taby.se/OL2webbforms/Shops/Show/133"
+      }
+    ]
+  },
+  {
+    "name": "Nya Stormarknaden i Kristinehamn",
+    "id": "nya-stormarknaden-kristinehamn",
+    "cat": "food",
+    "scope": "REP i Kristinehamn AB · Nya Stormarknaden i Kristinehamn AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 58 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 58 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/nya-stormarknaden-i-kristinehamn-ab/kristinehamn/livsmedel/2K3K50SI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nyköping Stormarknad",
+    "id": "nykoping-stormarknad",
+    "cat": "food",
+    "scope": "Storbutiken i Nyköping AB · Nyköping Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 85 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 85 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/nyk%C3%B6ping-stormarknad-ab/nyk%C3%B6ping/livsmedel/2K2OXAEI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Rolf Ericson Bil",
+    "id": "rolf-ericson-bil",
+    "cat": "auto",
+    "scope": "Rolf Ericson Bil i Falun AB · Rolf Ericson Bil Företagen",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 178 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 178 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/rolf-ericson-bil-i-dalarna-ab/falun/detaljhandel/2K1U91LI63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://rebil.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Rolf Ericson Bil i Dalarna",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Rolf Ericson Bil i Dalarna"
+        ],
+        "url": "https://rebil.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Småländska Bil",
+    "id": "smalandska-bil",
+    "cat": "auto",
+    "scope": "Småländska Bil Holding AB · Småländska bilaktiebolaget",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 99 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 99 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/sm%C3%A5l%C3%A4ndska-bilaktiebolaget/v%C3%A4xj%C3%B6/bilar/2JYLPPFI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Svenstigs Bil",
+    "id": "svenstigs-bil",
+    "cat": "auto",
+    "scope": "Wilhelm Svenstig AB · Svenstigs Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 117 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 117 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/svenstigs-bil-ab/v%C3%A4rnamo/detaljhandel/2K0T9B7I63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://svenstigs.se/om-svenstigs/historia/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Svenstigs Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Svenstigs Bil"
+        ],
+        "url": "https://svenstigs.se/om-svenstigs/historia/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Falun",
+    "id": "ica-maxi-falun",
+    "cat": "food",
+    "scope": "JD Detaljhandel AB · Storbutiken i Falun AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 109 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 109 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-falun-ab/falun/livsmedel/2K2BQ65I5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://alkt.falun.se/OL2Webbforms/Shops/Show/18"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Falun",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Falun"
+        ],
+        "url": "https://alkt.falun.se/OL2Webbforms/Shops/Show/18"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Lindhagen",
+    "id": "ica-maxi-lindhagen",
+    "cat": "food",
+    "scope": "Larister Invest AB · Larister Management AB · Storbutiken i Lindhagen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 89 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 89 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/storbutiken%2Bi%20lindhagen%20ab/5567440077"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-lindhagen-ab/stockholm/livsmedel/2K2PK99I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Lindhagen",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Lindhagen"
+        ],
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-lindhagen-ab/stockholm/livsmedel/2K2PK99I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Sundsvall",
+    "id": "ica-maxi-sundsvall",
+    "cat": "food",
+    "scope": "T.E Invest AB · Storbutiken i Sundsvall AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 100 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 100 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/storbutiken%2Bi%2Bsundsvall%2Bab/5566971668"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.av.se/om-oss/diarium-och-allmanna-handlingar/bestall-handlingar/Case/?id=2022%2F061256"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Sundsvall",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Sundsvall"
+        ],
+        "url": "https://www.av.se/om-oss/diarium-och-allmanna-handlingar/bestall-handlingar/Case/?id=2022%2F061256"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Värmdö",
+    "id": "ica-maxi-varmdo",
+    "cat": "food",
+    "scope": "Pepgo AB · Storbutiken i Värmdö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 87 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 87 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/storbutiken%2Bi%20v%C3%A4rmd%C3%B6%20ab/5568620586"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.cancerfonden.se/insamlingar/ica-maxi-varmdo"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Värmdö",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Värmdö"
+        ],
+        "url": "https://www.cancerfonden.se/insamlingar/ica-maxi-varmdo"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Moraberg",
+    "id": "ica-maxi-moraberg",
+    "cat": "food",
+    "scope": "MPL Holding AB · Stormarknaden Moraberg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 72 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 72 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/stormarknaden%2Bmoraberg%2Bab/5590270764"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ica.se/butiker/maxi/sodertalje/maxi-ica-stormarknad-moraberg-1003735/om-oss/for-leverantorer/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Moraberg",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Moraberg"
+        ],
+        "url": "https://www.ica.se/butiker/maxi/sodertalje/maxi-ica-stormarknad-moraberg-1003735/om-oss/for-leverantorer/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Bromma",
+    "id": "ica-maxi-bromma",
+    "cat": "food",
+    "scope": "Ruccola AB · Stormarknaden i Bromma AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 88 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 88 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-bromma-ab/bromma/detaljhandel/2KGWJOLI63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-bromma-ab/bromma/detaljhandel/2KGWJOLI63ILU"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Bromma",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Bromma"
+        ],
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-bromma-ab/bromma/detaljhandel/2KGWJOLI63ILU"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Flemingsberg",
+    "id": "ica-maxi-flemingsberg",
+    "cat": "food",
+    "scope": "Mat på Linggatan AB · Stormarknaden i Flemingsberg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 77 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 77 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-flemingsberg-ab/huddinge/livsmedel/2KGAP9RI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://alkt.huddinge.se/OL2Webbforms/Shops/Show/610"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Flemingsberg",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Flemingsberg"
+        ],
+        "url": "https://alkt.huddinge.se/OL2Webbforms/Shops/Show/610"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Gnista",
+    "id": "ica-maxi-gnista",
+    "cat": "food",
+    "scope": "Förvaltning i Gnista AB · Stormarknaden i Gnista AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 60 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 60 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-gnista-ab/uppsala/livsmedel/2K34RWYI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ratsit.se/5568149842-Stormarknaden_i_Gnista_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Gnista",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Gnista"
+        ],
+        "url": "https://www.ratsit.se/5568149842-Stormarknaden_i_Gnista_AB"
+      }
+    ]
+  },
+  {
+    "name": "Toyota Motor Corporation",
+    "id": "toyota-motor-corporation",
+    "cat": "auto",
+    "scope": "Toyota Motor Corporation · group (Swedish direct retail through Toyota Center Göteborg)",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Toyota Center Göteborg är en egen återförsäljarverksamhet inom Toyota och har 100–199 anställda enligt offentliga bolagsuppgifter. Oberoende återförsäljare är separata arbetsgivare.",
+      "Toyota Center Göteborg is a group-owned retailer with 100–199 employees according to public company records. Independent dealers are separate employers."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/toyota-center-g%C3%B6teborg-aktiebolag/m%C3%B6lndal/bilar/2K0AE3LI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://jobb.toyotagoteborg.se/"
+      },
+      {
+        "label": "Toyota Motor Corporation ownership of dealer (company profile)",
+        "url": "https://se.linkedin.com/company/toyota-center-g%C3%B6teborg-ab"
+      },
+      {
+        "label": "Dealer corporate information",
+        "url": "https://www.toyotagoteborg.se/bolagsinformation"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Toyota Center Göteborg",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Toyota Center Göteborg"
+        ],
+        "url": "https://jobb.toyotagoteborg.se/"
+      }
+    ]
+  },
+  {
+    "name": "Nymans Ur 1851",
+    "id": "nymans-ur-1851",
+    "cat": "fashion",
+    "scope": "Leoett Holding AB · AB Nymans Ur 1851",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 66 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show 66 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/ab-nymans-ur-1851/stockholm/urmakare/2K1QPZUI63IL5"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://nymansur.com/forsaljningsvillkor/"
+      },
+      {
+        "label": "Group ownership",
+        "url": "https://www.ratsit.se/5565814554-AB_Nymans_Ur_1851"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Nymans Ur 1851",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Nymans Ur 1851"
+        ],
+        "url": "https://nymansur.com/forsaljningsvillkor/"
+      }
+    ]
+  }
+]);
