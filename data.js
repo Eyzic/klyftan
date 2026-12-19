@@ -6356,3 +6356,251 @@ data.push({
     }
   ]
 });
+
+// SCB coverage-first: additional Swedish automotive retail groups.
+data.push(...[
+  {
+    "name": "Skobes Group",
+    "id": "skobes-group",
+    "cat": "auto",
+    "scope": "Skobes Bil Support AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bilhandelskoncern med konsumentförsäljning i Sverige. Storlekskravet uppfyllt enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Automotive retail group with consumer sales in Sweden. Meets size threshold according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://www.skobes.se/om-skobes/organisation/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/skobes-bil-ab/tran%C3%A5s/detaljhandel/2K1H0ZCI63ILU"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Skobes Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Skobes Bil"
+        ],
+        "url": "https://www.skobes.se/om-skobes/organisation/"
+      }
+    ]
+  },
+  {
+    "name": "Veho Group",
+    "id": "veho-group",
+    "cat": "auto",
+    "scope": "Veho Oy Ab · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bilhandelskoncern med konsumentförsäljning i Sverige. Storlekskravet uppfyllt enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Automotive retail group with consumer sales in Sweden. Meets size threshold according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://www.vehobil.se/om-veho-bil/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://hedinmobilitygroup.com/news-and-media/news/hedin-mobility-group-and-veho-bil-have-agreed-on-the-sale-and-purchase-of-a-mercedes-benz-dealership-in-uppsala-DCDAF29786B3115A"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Veho Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Veho Bil"
+        ],
+        "url": "https://www.vehobil.se/om-veho-bil/"
+      }
+    ]
+  },
+  {
+    "name": "Borås Bil gruppen",
+    "id": "boras-bil-gruppen",
+    "cat": "auto",
+    "scope": "Borås Bil Förvaltning AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bilhandelskoncern med konsumentförsäljning i Sverige. Storlekskravet uppfyllt enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Automotive retail group with consumer sales in Sweden. Meets size threshold according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://www.borasbil.com/om-oss"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/bor%C3%A5s-bil-personbilar-ab/bor%C3%A5s/bilar/2JYP94FI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Borås Bil Personbilar",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Borås Bil Personbilar"
+        ],
+        "url": "https://www.borasbil.com/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Europeiska Motorbolagen",
+    "id": "europeiska-motorbolagen",
+    "cat": "auto",
+    "scope": "Europeiska Motorbolagen AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bilhandelskoncern med konsumentförsäljning i Sverige. Storlekskravet uppfyllt enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Automotive retail group with consumer sales in Sweden. Meets size threshold according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://europeiskamotor.se/bolagsinformation"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/europeiska-motor-ab/sundbyberg/bilar/2K0P8DKI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Europeiska Motor",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Europeiska Motor"
+        ],
+        "url": "https://europeiskamotor.se/bolagsinformation"
+      }
+    ]
+  },
+  {
+    "name": "Förenade Bil Gruppen",
+    "id": "forenade-bil-gruppen",
+    "cat": "auto",
+    "scope": "Förenade Bil Gruppen",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bilhandelskoncern med konsumentförsäljning i Sverige. Storlekskravet uppfyllt enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Automotive retail group with consumer sales in Sweden. Meets size threshold according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://forenadebil.se/om-oss-forenade-bil-gruppen/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.allabolag.se/foretag/f%C3%B6renade-bil-aktiebolaget-i-malm%C3%B6/malm%C3%B6/bilar/2JYEACAI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Förenade Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Förenade Bil"
+        ],
+        "url": "https://forenadebil.se/om-oss-forenade-bil-gruppen/"
+      }
+    ]
+  },
+  {
+    "name": "Lecab Gruppen",
+    "id": "lecab-gruppen",
+    "cat": "auto",
+    "scope": "Lecabgruppen AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bilhandelskoncern med konsumentförsäljning i Sverige. Storlekskravet uppfyllt enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Automotive retail group with consumer sales in Sweden. Meets size threshold according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Company · retail and group information",
+        "url": "https://lecab.se/om-oss/historia/"
+      },
+      {
+        "label": "Public company information · size and group",
+        "url": "https://www.ratsit.se/5560629007-Lecab_Bilaktiebolag"
+      },
+      {
+        "label": "Public company information · turnover",
+        "url": "https://www.allabolag.se/foretag/lecab-bilaktiebolag/karlstad/bilar/2JYNKSVI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Lecab Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Lecab Bil"
+        ],
+        "url": "https://lecab.se/om-oss/historia/"
+      }
+    ]
+  }
+]);
