@@ -7677,3 +7677,822 @@ Object.assign(data.find(r=>r.id==='gottebiten'),{
     }
   ]
 });
+
+// Coverage-only additions — 2026-12-19.
+data.push(...[
+  {
+    "name": "Björkmans Bil",
+    "id": "bjorkmans-bil",
+    "cat": "auto",
+    "scope": "Carl Björkman AB · Bertil Björkman Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 226 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 226 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bertil-bj%C3%B6rkman-bil-ab/v%C3%A4ster%C3%A5s/bilar/2K08NO6I5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.bjorkmansbil.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Björkmans Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Björkmans Bil"
+        ],
+        "url": "https://www.bjorkmansbil.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Nybergs Bil",
+    "id": "nybergs-bil",
+    "cat": "auto",
+    "scope": "Mats Nyberg Projekt AB · Nybergs Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 144 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 144 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/nybergs-bil-ab/j%C3%B6nk%C3%B6ping/bilar/2JYM2WQI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://nybergsbil.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Nybergs Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Nybergs Bil"
+        ],
+        "url": "https://nybergsbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Askling Bil",
+    "id": "askling-bil",
+    "cat": "auto",
+    "scope": "Askling Holding AB · Askling Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning i redovisad verksamhet 1161,6 miljoner kronor (2025). Ersättningsgranskning återstår.",
+      "Revenue in the reported business was SEK 1161.6 million (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/askling%2Bbil%2Bab/5564982311"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Aftén Group",
+    "id": "aften-group",
+    "cat": "auto",
+    "scope": "Aftén Group AB · Aftén Mobility AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 88 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 88 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/aft%C3%A9n-bilcenter-ab/%C3%A5kersberga/bilar/2KH4NBKI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ratsit.se/5591902357-Aften_Mobility_AB"
+      },
+      {
+        "label": "Aftén Bil size and common ownership",
+        "url": "https://www.allabolag.se/foretag/aft%C3%A9n-bil-ab/%C3%A5kersberga/bilar/2K2QH2OI5YCZW"
+      },
+      {
+        "label": "Aftén Bilcentrum ownership",
+        "url": "https://www.ratsit.se/5560301268-Aften_Bilcentrum_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Aftén Bil · Aftén Bilcenter · Aftén Bilcentrum · Aftén Bil Outlet",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Aftén Bil",
+          "Aftén Bilcenter",
+          "Aftén Bilcentrum",
+          "Aftén Bil Outlet"
+        ],
+        "url": "https://www.ratsit.se/5591902357-Aften_Mobility_AB"
+      }
+    ]
+  },
+  {
+    "name": "Bendt Bil",
+    "id": "bendt-bil",
+    "cat": "auto",
+    "scope": "BEJ i Halmstad AB · Bendt Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 100 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 100 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bendt-bil-ab/halmstad/bilar/2JZ1N9FI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Liljedahl Group",
+    "id": "liljedahl-group",
+    "cat": "auto",
+    "scope": "Liljedahl Group AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning i redovisad verksamhet 3800 miljoner kronor (2025). Ersättningsgranskning återstår.",
+      "Revenue in the reported business was SEK 3800 million (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://finnvedensbil.se/om-oss/"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://liljedahlgroup.se/innehav/tage-rejmes-bil-o-finnvedens-bil"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Finnvedens Bil · Tage Rejmes Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Finnvedens Bil",
+          "Tage Rejmes Bil"
+        ],
+        "url": "https://liljedahlgroup.se/innehav/tage-rejmes-bil-o-finnvedens-bil"
+      }
+    ]
+  },
+  {
+    "name": "Engströms Bil",
+    "id": "engstroms-bil",
+    "cat": "auto",
+    "scope": "Bil AB Josef Engström · Engströms Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 220 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 220 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/engstr%C3%B6ms-bil-ab/v%C3%A4stervik/bilar/2JYQEISI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Norrlands Bil",
+    "id": "norrlands-bil",
+    "cat": "auto",
+    "scope": "HAX Förvaltning AB · Skellefteå Bil Holding AB · Norrlands Bil Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 253 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 253 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/norrlands-bil-sverige-ab/skellefte%C3%A5/detaljhandel/2JYXXC7I63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/norrlands%2Bbil%20sverige%20ab/5561111815"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Norrlands Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Norrlands Bil"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/norrlands%2Bbil%20sverige%20ab/5561111815"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Flygstaden",
+    "id": "ica-maxi-flygstaden",
+    "cat": "food",
+    "scope": "HaSö Butiks AB · Söndrum Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 129 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 129 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/s%C3%B6ndrum-stormarknad-ab/halmstad/livsmedel/2K29TXEI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.largestcompanies.se/foretag/Sondrum-Stormarknad-AB-224000"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Flygstaden",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Flygstaden"
+        ],
+        "url": "https://www.largestcompanies.se/foretag/Sondrum-Stormarknad-AB-224000"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Flygfyren",
+    "id": "ica-kvantum-flygfyren",
+    "cat": "food",
+    "scope": "Sycava AB · Varuhuset Flygfyren AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 126 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 126 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/varuhuset-flygfyren-aktiebolag/norrt%C3%A4lje/detaljhandel/2K1GLRVI63ILU"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://srmh.taby.se/OL2Webbforms/Shops/Show/98"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Kvantum Flygfyren",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Kvantum Flygfyren"
+        ],
+        "url": "https://srmh.taby.se/OL2Webbforms/Shops/Show/98"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum BEA",
+    "id": "ica-kvantum-bea",
+    "cat": "food",
+    "scope": "Arne, Lennart & Inger Andersson Invest AB · Bea Livsmedel AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning i redovisad verksamhet 497,9 miljoner kronor (2025). Ersättningsgranskning återstår.",
+      "Revenue in the reported business was SEK 497.9 million (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bea-livsmedel-aktiebolag/enskede/butikshandel/2JYLOACI63ILL"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00353/bea-livsmedel-aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Kvantum BEA Livsmedel",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Kvantum BEA Livsmedel"
+        ],
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00353/bea-livsmedel-aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Biltrean",
+    "id": "biltrean",
+    "cat": "auto",
+    "scope": "Bil Trean i Uppsala AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning i redovisad verksamhet 850 miljoner kronor (2025). Ersättningsgranskning återstår.",
+      "Revenue in the reported business was SEK 850 million (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bil-trean-i-uppsala-aktiebolag/uppsala/bilar/2JZBHJ8I5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.biltrean.se/bolagsinformation"
+      },
+      {
+        "label": "Group structure",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/bil%2Btrean%20i%20uppsala%20aktiebolag/5561744516"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Biltrean",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Biltrean"
+        ],
+        "url": "https://www.biltrean.se/bolagsinformation"
+      }
+    ]
+  },
+  {
+    "name": "Bildeve",
+    "id": "bildeve",
+    "cat": "auto",
+    "scope": "Sundsporten AB · Bildeve AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning i redovisad verksamhet 926,1 miljoner kronor (2024). Ersättningsgranskning återstår.",
+      "Revenue in the reported business was SEK 926.1 million (2024). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bildeve-aktiebolag/helsingborg/bilar/2JYS297I5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.bildeve.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Bildeve",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bildeve"
+        ],
+        "url": "https://www.bildeve.se/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Visby",
+    "id": "ica-maxi-visby",
+    "cat": "food",
+    "scope": "Brukets Livs AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 79 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 79 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/brukets-livs-aktiebolag/visby/livsmedel/2K1DVP2I5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://maxivisbycatering.se/pages/kopvillkor"
+      },
+      {
+        "label": "Independent ownership",
+        "url": "https://www.ratsit.se/5565215414-Brukets_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Visby",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Visby"
+        ],
+        "url": "https://maxivisbycatering.se/pages/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Bilkompaniet Dalarna",
+    "id": "bilkompaniet-dalarna",
+    "cat": "auto",
+    "scope": "Finnbäcken Invest AB · Bilkompaniet Dalarna AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 125 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 125 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/bilkompaniet-dalarna-ab/mora/bilar/2JYIQWYI5YCZW"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://bilkompaniet.se/bilforsaljning/bilkompaniet-dalarna-ab/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Bilkompaniet Dalarna",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bilkompaniet Dalarna"
+        ],
+        "url": "https://bilkompaniet.se/bilforsaljning/bilkompaniet-dalarna-ab/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Motala",
+    "id": "ica-maxi-motala",
+    "cat": "food",
+    "scope": "UPB Invest AB · Borgs Specerier AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 74 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 74 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/borgs-specerier-ab/motala/butikshandel/2KHT106I63ILL"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.ica.se/butiker/maxi/motala/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Motala",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Motala"
+        ],
+        "url": "https://www.ica.se/butiker/maxi/motala/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Borlänge",
+    "id": "ica-maxi-borlange",
+    "cat": "food",
+    "scope": "Dalarnas Stormarknads Invest AB · Dalarnas Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 94 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 94 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/dalarnas-stormarknad-ab/borl%C3%A4nge/livsmedel/2K2FIVQI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://se.linkedin.com/jobs/view/butiksmedarbetare-ica-maxi-borl%C3%A4nge-at-dalarnas-stormarknad-ab-4478640566"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Borlänge",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Borlänge"
+        ],
+        "url": "https://se.linkedin.com/jobs/view/butiksmedarbetare-ica-maxi-borl%C3%A4nge-at-dalarnas-stormarknad-ab-4478640566"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Kungsbacka",
+    "id": "ica-maxi-kungsbacka",
+    "cat": "food",
+    "scope": "Mullsjö Järn AB · Forsheda Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 137 anställda enligt bolagsuppgifter (2026). Ersättningsgranskning återstår.",
+      "The operating company had 137 employees according to public company records (2026). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/forsheda-livs-aktiebolag/kungsbacka/livsmedel/2K0YU6BI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/forsheda%2Blivs%2Bab/5564513603"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Kungsbacka · ICA To Go Onsala",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Kungsbacka",
+          "ICA To Go Onsala"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/forsheda%2Blivs%2Bab/5564513603"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Hjertberg",
+    "id": "ica-kvantum-hjertberg",
+    "cat": "food",
+    "scope": "FDA Retail AB · Framnäs Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 77 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 77 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/framn%C3%A4s-livs-ab/lidk%C3%B6ping/livsmedel/2JYR8SDI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/framn%C3%A4s%2Blivs%2Bab/5560800061"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Kvantum Hjertberg",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Kvantum Hjertberg"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/framn%C3%A4s%2Blivs%2Bab/5560800061"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Gränby",
+    "id": "ica-kvantum-granby",
+    "cat": "food",
+    "scope": "CERGAB AB · Gränby Storbutik Gunnar Carlson AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 108 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 108 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/gr%C3%A4nby-storbutik-gunnar-carlson-aktiebolag/uppsala/livsmedel/2JZYM7DI5YFWD"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://www.hitta.se/verksamhet/ica-kvantum-granby-cgvdjacmn"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Kvantum Gränby",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Kvantum Gränby"
+        ],
+        "url": "https://www.hitta.se/verksamhet/ica-kvantum-granby-cgvdjacmn"
+      }
+    ]
+  },
+  {
+    "name": "Matsmart",
+    "id": "matsmart",
+    "cat": "food",
+    "scope": "Matsmart in Scandinavia AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 131 anställda enligt bolagsuppgifter (2025). Ersättningsgranskning återstår.",
+      "The operating company had 131 employees according to public company records (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and ownership evidence",
+        "url": "https://www.hitta.se/verksamhet/matsmart-in-scandinavia-ab-klsdapxj"
+      },
+      {
+        "label": "Retail activity / brand relationship",
+        "url": "https://people.matsmart.se/"
+      },
+      {
+        "label": "Group structure",
+        "url": "https://www.ratsit.se/5569016354-Matsmart_in_Scandinavia_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Matsmart · Motatos",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Matsmart",
+          "Motatos"
+        ],
+        "url": "https://people.matsmart.se/"
+      }
+    ]
+  }
+]);
