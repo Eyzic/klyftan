@@ -1906,11 +1906,15 @@
     "name": "Volkswagen Group",
     "scope": "Volkswagen AG · global manufacturing and retail group",
     "year": "2025",
-    "status": "review",
+    "status": "reported",
     "sources": [
       {
         "label": "Annual report 2025 · pay gaps and annual total gross remuneration",
         "url": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/employees-and-non-employees.html"
+      },
+      {
+        "label": "Annual report 2024 · employees and non-employees",
+        "url": "https://annualreport2024.volkswagen-group.com/sustainability-report/social/employees-and-non-employees.html"
       },
       {
         "label": "Din Bil · group ownership",

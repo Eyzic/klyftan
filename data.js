@@ -4263,3 +4263,56 @@ data.push(...[
     ]
   }
 ]);
+
+// Maintainer verified both Volkswagen approximate ratios; no colour classification.
+Object.assign(data.find(r=>r.id==='volkswagen-group'),{
+  "type": "reported",
+  "status": "incomparable",
+  "ratio": 162,
+  "ratingExcluded": true,
+  "note": [
+    "Koncernens rapporterade ungefärliga kvot enligt ESRS S1-16 är 162 (2025) respektive 195 (2024). Medianersättningen uppskattas med bolagens lönenivåer och lönefördelningar. Värdena är bolagets approximationer, inte Klyftans egna beräkningar. Ingen färgklassning på grund av beräkningsmetoden. Fristående återförsäljare är egna arbetsgivare.",
+    "The group reports approximate ESRS S1-16 ratios of 162 (2025) and 195 (2024). Median remuneration is estimated using company-level pay levels and distributions. These are company-reported approximations, not Klyftan's own estimates. No colour classification due to the estimation method. Independent dealers are separate employers."
+  ],
+  "sources": [
+    {
+      "label": "Annual report 2025 · pay gaps and annual total gross remuneration",
+      "url": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/employees-and-non-employees.html"
+    },
+    {
+      "label": "Annual report 2024 · employees and non-employees",
+      "url": "https://annualreport2024.volkswagen-group.com/sustainability-report/social/employees-and-non-employees.html"
+    },
+    {
+      "label": "Din Bil · group ownership",
+      "url": "https://dinbil.se/vilka-ar-dinbil"
+    }
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 195
+    },
+    {
+      "year": "2025",
+      "ratio": 162
+    }
+  ],
+  "comparable": false,
+  "historyNote": [
+    "Båda åren är ungefärliga värden enligt bolagets rapporter. Bolaget anger en minskning med 17 procent.",
+    "Both years are approximate company-reported values. The company reports a 17% decrease."
+  ],
+  "review": {
+    "date": "2026-12-19",
+    "page": "Pay gaps and annual total gross remuneration (printed p. 368)",
+    "method": "report-text",
+    "url": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/employees-and-non-employees.html"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 162,
+    "source": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/employees-and-non-employees.html"
+  }
+});
