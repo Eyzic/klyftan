@@ -479,6 +479,14 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://www.wearebhg.com/brands/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://web3.golvpoolen.se/om-golvpoolen/integritetspolicy/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://homefurnishingnordic.teamtailor.com/pages/om-hfn"
       }
     ]
   },
@@ -2099,6 +2107,10 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://mollerbil.se/om-oss"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://mollersportbilar.se/om-oss/"
       }
     ]
   },
@@ -2183,6 +2195,10 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://www.synoptik.se/om-synoptik/vad-vill-synoptik"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.lensway.se/about"
       }
     ]
   },
@@ -2515,22 +2531,26 @@
     ]
   },
   {
-    "name": "Gottebiten",
-    "scope": "Gottebiten En Gros AB · Orvelin Group retail operations",
-    "year": "2025",
+    "name": "Orvelin Group",
+    "scope": "Orvelin Group Holding AB · group",
+    "year": "—",
     "status": "review",
     "sources": [
       {
-        "label": "Gottebiten · brands and ownership",
-        "url": "https://jobba-hos-oss.gottebiten.se/departments/gottebiten"
+        "label": "Group operations",
+        "url": "https://orvelin.se/en"
       },
       {
-        "label": "Annual accounts lead",
-        "url": "https://www.hitta.se/f%C3%B6retagsinformation/gottebiten%2Ben%20gros%20ab/5562757236"
+        "label": "Hypermat acquisition and size",
+        "url": "https://orvelin.se/en/news/article"
+      },
+      {
+        "label": "Gottebiten ownership",
+        "url": "https://orvelin.se/en/businesses/gottebiten-en-gros-ab"
       },
       {
         "label": "Brand relationship · Group businesses (selection)",
-        "url": "https://jobba-hos-oss.gottebiten.se/departments/gottebiten"
+        "url": "https://orvelin.se/en"
       }
     ]
   },
@@ -3247,6 +3267,270 @@
       {
         "label": "Public company records · parent",
         "url": "https://www.ratsit.se/5569101503-Carlssons_Livs_i_Helsingborg_AB"
+      }
+    ]
+  },
+  {
+    "name": "Hufvudstaden",
+    "scope": "Hufvudstaden AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://hufvudstaden.se/om-oss/vara-affarsomraden/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/nk-retail-ab/stockholm/kl%C3%A4der-skor/2KHQMO7I63II2"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://hufvudstaden.se/om-oss/vara-affarsomraden/"
+      }
+    ]
+  },
+  {
+    "name": "WS WeSports Group",
+    "scope": "WS WeSports Group AB (publ) · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://careers.spobik.se/pages/valkommen-till-spobik-ab"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/spobik-ab/j%C3%B6nk%C3%B6ping/detaljhandel/2KH2GPLI63ILU"
+      },
+      {
+        "label": "HSNG proposed acquisition, 27 November 2026",
+        "url": "https://view.news.eu.nasdaq.com/view?id=b0c6790ac9fabf7867c37f5367723ee6c&lang=en&src=listed"
+      },
+      {
+        "label": "Spobik retail destinations",
+        "url": "https://www.mfn.se/a/ws-we-sports-group/wesports-group-rekordomsattning-for-nordens-storsta-cykelspecialist-det-egna-varumarket-made-okade-med-159-procent.iframe"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://careers.spobik.se/pages/valkommen-till-spobik-ab"
+      }
+    ]
+  },
+  {
+    "name": "Pet Pawr Group",
+    "scope": "Pet Pawr Group AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://zoo.attract.reachmee.com/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.ratsit.se/5563763332-Pet_Pawr_Group_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://zoo.attract.reachmee.com/"
+      }
+    ]
+  },
+  {
+    "name": "Swedemount",
+    "scope": "Swedemount Holding AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://sportshopen.varbi.com/se/what%3Ajob/jobID%3A996245/iframeEmbedded%3A0/where%3A4"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/swedemount-sportswear-fashion-ab/grebbestad/sport/2K0VTBDI5YHR6"
+      },
+      {
+        "label": "Group parent",
+        "url": "https://www.ratsit.se/5568830813-Swedemount_Holding_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://sportshopen.varbi.com/se/what%3Ajob/jobID%3A996245/iframeEmbedded%3A0/where%3A4"
+      }
+    ]
+  },
+  {
+    "name": "KGK Holding",
+    "scope": "KGK Holding AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.autoexperten.se/om-autoexperten/autoexperten-butik/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/autoexperten%2Bdetaljist%20i%20sverige%20ab/5560788522"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.autoexperten.se/om-autoexperten/autoexperten-butik/"
+      }
+    ]
+  },
+  {
+    "name": "Whiteaway Group",
+    "scope": "Whiteaway Group A/S · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://whiteawaygroup.com/about/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://whiteawaygroup.com/about/story-of-whiteaway-group/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://whiteawaygroup.com/about/"
+      }
+    ]
+  },
+  {
+    "name": "Ahlsell Group",
+    "scope": "Ahlsell Group · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://news.cision.com/se/proffsmagasinet/om"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/proffsmagasinet-svenska-ab/stockholm/j%C3%A4rnvaror/2K2M7PTI5YEU5"
+      },
+      {
+        "label": "Consumer purchase terms",
+        "url": "https://www.proffsmagasinet.se/kop-och-leveransvillkor"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://news.cision.com/se/proffsmagasinet/om"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Råå",
+    "scope": "Jagolix AB · Helsingborgs Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://tillstandsenheten.helsingborg.se/ol2webbforms/Shops/Show/529"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/helsingborgs-stormarknad-ab/helsingborg/livsmedel/2K2M4BNI5YFWD"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://tillstandsenheten.helsingborg.se/ol2webbforms/Shops/Show/529"
+      }
+    ]
+  },
+  {
+    "name": "Kungälvs Livs",
+    "scope": "Klingson Livs AB · Kungälvs Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kung%C3%A4lvs%2Blivs%20aktiebolag/5561976365"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/kung%C3%A4lvs-livs-aktiebolag/kung%C3%A4lv/livsmedel/2JZGGFHI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Nacka",
+    "scope": "Mevak Invest AB · Nacka Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://maxinackacatering.se/pages/kopvillkor"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/nacka-stormarknad-ab/nacka/livsmedel/2K1WEH5I5YFWD"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://maxinackacatering.se/pages/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Sparköp i Lerum",
+    "scope": "Promittens AB · Rosica Livs AB · Sparköp i Lerum AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/spark%C3%B6p%2Bi%20lerum%20ab/5561832279"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/spark%C3%B6p-i-lerum-ab/lerum/livsmedel/2JZDD93I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Barkarby",
+    "scope": "Hagnesta Hill AB · Storbutiken i Barkarby AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.ratsit.se/5568994049-Storbutiken_i_Barkarby_AB"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-barkarby-ab/j%C3%A4rf%C3%A4lla/detaljhandel/2K3MVB5I63ILU"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5568994049-Storbutiken_i_Barkarby_AB"
+      }
+    ]
+  },
+  {
+    "name": "Stormarknaden i Jämtland",
+    "scope": "Bangårdsgatans Lågpris i Östersund AB · Stormarknaden i Jämtland AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.ratsit.se/5567633242-Stormarknaden_i_Jamtland_AB"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-j%C3%A4mtland-ab/%C3%B6stersund/livsmedel/2K2TPAYI5YFWD"
       }
     ]
   }
