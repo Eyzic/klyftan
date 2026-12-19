@@ -11520,3 +11520,575 @@ data.push(...[
 ]);
 
 {const r=data.find(x=>x.name==='Hedin Mobility Group');r.alias=[r.alias,'Carstore'].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Carstore"],"url":"https://carstore.se/om-carstore/om-oss"}];}
+
+// Coverage-only additions — 2026-12-19.
+data.push(...[
+  {
+    "name": "Nordiska Galleriet Group",
+    "id": "nordiska-galleriet-group",
+    "cat": "home",
+    "scope": "NO GA Group AB · NO GA Commerce AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 94 anställda (2024). Ersättningsgranskning återstår.",
+      "Operating company had 94 employees (2024). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/no-ga-commerce-ab/stockholm/detaljhandel-annat/2KHXAZ9I63ILV"
+      },
+      {
+        "label": "Group and brand evidence",
+        "url": "https://www.nglm.com/companies"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Nordiska Galleriet · Länna Möbler · Dusty Deco",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Nordiska Galleriet",
+          "Länna Möbler",
+          "Dusty Deco"
+        ],
+        "url": "https://www.nglm.com/companies"
+      }
+    ]
+  },
+  {
+    "name": "Mobivia",
+    "id": "mobivia",
+    "cat": "auto",
+    "scope": "Mobivia · Nordic automotive retail operations",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 772,959 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 772.959m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ab-skruvat-reservdelar/stockholm/detaljhandel/2K1VXBSI63ILU"
+      },
+      {
+        "label": "Group and brand evidence",
+        "url": "https://www.mobivia.com/en/beliefs/history/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.skruvat.se/about"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Skruvat · Bythjul · Däckskiftarna",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Skruvat",
+          "Bythjul",
+          "Däckskiftarna"
+        ],
+        "url": "https://www.mobivia.com/en/beliefs/history/"
+      }
+    ]
+  },
+  {
+    "name": "Groupe SEB",
+    "id": "groupe-seb",
+    "cat": "home",
+    "scope": "Groupe SEB · Tefal - OBH Nordica Group AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 117 anställda (2024). Ersättningsgranskning återstår.",
+      "Operating company had 117 employees (2024). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tefal-obh-nordica-group-ab/sundbyberg/hush%C3%A5llsutrustningar-vitvaror/2JZY8OCI5YF83"
+      },
+      {
+        "label": "Group and brand evidence",
+        "url": "https://www.obhnordica.com/about-obh-nordica"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.obhnordica.se/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "OBH Nordica · Tefal",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "OBH Nordica",
+          "Tefal"
+        ],
+        "url": "https://www.obhnordica.com/about-obh-nordica"
+      }
+    ]
+  },
+  {
+    "name": "Dyson",
+    "id": "dyson",
+    "cat": "electronics",
+    "scope": "Dyson Home Technologies Pte Ltd · Dyson Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 804,088 mkr i omsättning (2024). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 804.088m revenue (2024). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/dyson-sweden-ab/stockholm/detaljhandel/2KGJWUCI63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/dyson%2Bsweden%2Bab/5590691076"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.dyson.se/om-dyson/villkor/villkor-och-foreskrifter"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "FlinksBilar",
+    "id": "flinksbilar",
+    "cat": "auto",
+    "scope": "FlinksBilar AB · independent company",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 745,175 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 745.175m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/flinksbilar-ab/arlandastad/bilar/2K3U5FZI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569333775-FlinksBilar_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://flinksbilar.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "X:-tra (Lågpris i Sverige)",
+    "id": "x-tra-lagpris-i-sverige",
+    "cat": "food",
+    "scope": "Lågpris i Sverige AB · jointly owned by Coop Östra and Coop Väst",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 298,993 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 298.993m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/l%C3%A5gpris-i-sverige-ab/uddevalla/livsmedel/2JZPE7GI5YFWD"
+      },
+      {
+        "label": "Group and brand evidence",
+        "url": "https://www.hitta.se/verksamhet/lagpris-i-sverige-ab-x-tra-boras-aklgbxze"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://news.cision.com/se/coop-ostra/r/jan-richter-blir-vd-for-lagpris-i-sverige-ab%2Cc4435534"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "X:-tra",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "X:-tra"
+        ],
+        "url": "https://www.hitta.se/verksamhet/lagpris-i-sverige-ab-x-tra-boras-aklgbxze"
+      }
+    ]
+  },
+  {
+    "name": "Fru Bär",
+    "id": "fru-bar",
+    "cat": "food",
+    "scope": "Sibbesson Holding AB · Fru Bär AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 56 anställda (2025). Ersättningsgranskning återstår.",
+      "Operating company had 56 employees (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fru-b%C3%A4r-ab/n%C3%A4sum/livsmedel/2K2B6PZI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://frubar.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "NA Svensson",
+    "id": "na-svensson",
+    "cat": "home",
+    "scope": "AB NA Svensson Holding · AB NA Svensson",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 70 anställda (2024). Ersättningsgranskning återstår.",
+      "Operating company had 70 employees (2024). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ab-na-svensson/nyk%C3%B6ping/j%C3%A4rnvaror/2JYD5ZSI5YEU5"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ahlms Livsmedel",
+    "id": "ahlms-livsmedel",
+    "cat": "food",
+    "scope": "A & S Holding AB · Ahlms Livsmedel i Trelleborg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 73 anställda (2025). Ersättningsgranskning återstår.",
+      "Operating company had 73 employees (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ahlms-livsmedel-i-trelleborg-ab/trelleborg/butikshandel/2K1R8UFI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565838983-Ahlms_Livsmedel_i_Trelleborg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Anders Eklöf Livs",
+    "id": "anders-eklof-livs",
+    "cat": "food",
+    "scope": "A. E. Förvaltning AB · Anders Eklöf Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 315,833 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 315.833m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/anders-ekl%C3%B6f-livs-ab/f%C3%A4rjestaden/livsmedel/2K10DBSI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Carstedts Bil",
+    "id": "carstedts-bil",
+    "cat": "auto",
+    "scope": "Ecosystem i Scandinavien AB · Carstedts Holding AB · Carstedts Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 102 anställda (2024). Ersättningsgranskning återstår.",
+      "Operating company had 102 employees (2024). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/carstedts-bil-aktiebolag/%C3%B6rnsk%C3%B6ldsvik/bilar/2JYNGYOI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/carstedts%2Bbil%20aktiebolag/5560624032"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hem Livs i Kungsbacka",
+    "id": "hem-livs-i-kungsbacka",
+    "cat": "food",
+    "scope": "Hem Livs Holding AB · Hem Livs i Kungsbacka AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 74 anställda (2025). Ersättningsgranskning återstår.",
+      "Operating company had 74 employees (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hem-livs-i-kungsbacka-ab/kungsbacka/livsmedel/2K1F2S2I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Håkan Lönnberg",
+    "id": "hakan-lonnberg",
+    "cat": "food",
+    "scope": "Håkan Lönnberg Invest AB · Håkan Lönnberg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 61 anställda (2025). Ersättningsgranskning återstår.",
+      "Operating company had 61 employees (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/h%C3%A5kan-l%C3%B6nnberg-ab/stockholm/livsmedel/2K12175I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jobrom Matmarknad",
+    "id": "jobrom-matmarknad",
+    "cat": "food",
+    "scope": "Jonssons Livsmedel i Kåge AB · Jobrom Matmarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 85 anställda (2025). Ersättningsgranskning återstår.",
+      "Operating company had 85 employees (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jobrom-matmarknad-ab/skellefte%C3%A5/livsmedel/2K3JE7SI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "K. Kjellgren Livs",
+    "id": "k-kjellgren-livs",
+    "cat": "food",
+    "scope": "KMM Kjellgren AB · K. Kjellgren Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 285,6 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 285.6m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/k.-kjellgren-livs-aktiebolag/stockholm/livsmedel/2K11IQSI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Livsmedelshallen Trossen",
+    "id": "livsmedelshallen-trossen",
+    "cat": "food",
+    "scope": "Lunasfer AB · Livsmedelshallen Trossen i Trosa AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 328,123 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 328.123m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/livsmedelshallen-trossen-i-trosa-aktiebolag/trosa/livsmedel/2JYSMVKI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560864976-Livsmedelshallen_Trossen_i_Trosa_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Luthagens Livs",
+    "id": "luthagens-livs",
+    "cat": "food",
+    "scope": "Brunnbergs Förvaltning AB · Luthagens Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 74 anställda (2025). Ersättningsgranskning återstår.",
+      "Operating company had 74 employees (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/luthagens-livs-ab/uppsala/livsmedel/2K1F11ZI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matpuls i Umeå",
+    "id": "matpuls-i-umea",
+    "cat": "food",
+    "scope": "Högbom Holding AB · Matpuls i Umeå AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 434,277 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 434.277m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matpuls-i-ume%C3%A5-aktiebolag/ume%C3%A5/livsmedel/2K13B1LI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564722089-Matpuls_i_Umea_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mega i Gårda",
+    "id": "mega-i-garda",
+    "cat": "food",
+    "scope": "Improve AB · Mega i Gårda AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 341,674 mkr i omsättning (2025). Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 341.674m revenue (2025). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mega-i-g%C3%A5rda-aktiebolag/g%C3%B6teborg/livsmedel/2JZVNQSI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==="STARK Group");r.alias=[r.alias,...["Centro Kakel & Klinker","Kakeldaxgruppen (tidigare namn)"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Centro Kakel & Klinker","Kakeldaxgruppen (tidigare namn)"],"url":"https://kakeldaxgruppen.se/kakeldaxgruppen-blir-en-del-av-centro-kakel-klinker"}];}
+
+{const r=data.find(x=>x.name==="Ahlberg Bil");r.alias=[r.alias,...["Toyota Sydost"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Toyota Sydost"],"url":"https://toyotasydost.se/bolagsinformation"}];}
+
+{const r=data.find(x=>x.name==="Varner");r.alias=[r.alias,...["Poco Loco Svenska AB"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Poco Loco Svenska AB"],"url":"https://www.hitta.se/f%C3%B6retagsinformation/poco%2Bloco%2Bsvenska%2Bab/5565318325"}];}
+
+{const r=data.find(x=>x.name==="Flying Tiger Copenhagen");r.alias=[r.alias,...["TZ-shops South Sweden AB"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["TZ-shops South Sweden AB"],"url":"https://www.hitta.se/f%C3%B6retagsinformation/tz%2Bshops%2Bsouth%2Bsweden%2Bab/5567530539"}];}
+
+{const r=data.find(x=>x.name==='Ahlberg Bil');r.sources.push({"label":"Toyota Sydost legal parent (former name)","url":"https://www.hitta.se/f%C3%B6retagsinformation/bil%2Boch%2Bmotor%2Bi%2Bsydost%2Bab/5569999351"},{"label":"Autivex parent name change","url":"https://boolag.se/bolag/Johan%20Ahlberg%20Holding%20AB/5568195688/f3d9c7c9-4c4a-4612-9fd6-25652e0aa711"});}
