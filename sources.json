@@ -1667,6 +1667,10 @@
       {
         "label": "Adlibris · climate reporting",
         "url": "https://www.adlibris.com/sv/om-adlibris/adlibris-klimatarbete"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.adlibris.com/sv/pressmeddelanden/adlibris-forvarvar-pocket-shop-starker-narvaro-i-fysiska-butiker"
       }
     ]
   },
@@ -4584,13 +4588,25 @@
   },
   {
     "name": "Vicmand",
-    "scope": "Hajtum AB · Vicmand AB",
+    "scope": "Vicinity Invest AB · Hajtum AB · grocery operations",
     "year": "—",
     "status": "review",
     "sources": [
       {
         "label": "Public eligibility evidence",
         "url": "https://www.allabolag.se/foretag/vicmand-aktiebolag/varberg/livsmedel/2K186T4I5YFWD"
+      },
+      {
+        "label": "Common parent of Vicmand",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/vicmand%2Bab/5564949880"
+      },
+      {
+        "label": "Magnus Andersson Livsmedel ownership and size",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/magnus%2Bandersson%2Blivsmedel%2Baktiebolag/5560847344"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/magnus%2Bandersson%2Blivsmedel%2Baktiebolag/5560847344"
       }
     ]
   },
@@ -5883,6 +5899,290 @@
       {
         "label": "Public company eligibility evidence",
         "url": "https://www.allabolag.se/foretag/mega-i-g%C3%A5rda-aktiebolag/g%C3%B6teborg/livsmedel/2JZVNQSI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Zinzino",
+    "scope": "Zinzino AB (publ) · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5566552658-Zinzino_Operations_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/zinzino-sverige-ab/v%C3%A4stra-fr%C3%B6lunda/livsmedel/2K24OJXI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.zinzino.com/site/is/en-gb/partnerweb"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5566552658-Zinzino_Operations_AB"
+      }
+    ]
+  },
+  {
+    "name": "Vacker",
+    "scope": "Agapimo AB · Vacker Moder AB · Vacker Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/vacker%2Bsverige%2Bab/5568065857"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/vacker-sverige-ab/helsingborg/kosmetik-parfym-och-fris%C3%B6rartiklar/2K32Z41I63IIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://vacker.se/pages/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Stalands Möbler",
+    "scope": "Formannen AB · AB Stalands Möbler",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ab%2Bstalands%2Bm%C3%B6bler/5562448356"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://stalands.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Klädkällaren",
+    "scope": "Lindberg Blohm Holding AB · AB Klädkällaren i Göteborg",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/aktiebolag%2Bkl%C3%A4dk%C3%A4llaren%20i%20g%C3%B6teborg/5564056249"
+      }
+    ]
+  },
+  {
+    "name": "Gudrun Sjödén",
+    "scope": "Gudrun Sjoden Group AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5561938233-Gudrun_Sjoden_Sverige_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5561938233-Gudrun_Sjoden_Sverige_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.gudrunsjoden.com/sv-se/kundservice/om-foretaget"
+      }
+    ]
+  },
+  {
+    "name": "AudioNord Group",
+    "scope": "AudioNord Group · Hi-Fi Klubben Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/hi-fi-klubben-sverige-ab-ntdhiicq"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://elek-data.dk/artikel/branche-og-teknologi/hifi-klubben-god-lyd-er-tilbage-i-stuerne"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://elek-data.dk/artikel/branche-og-teknologi/hifi-klubben-god-lyd-er-tilbage-i-stuerne"
+      }
+    ]
+  },
+  {
+    "name": "John Henric",
+    "scope": "JH Holding AB · John Henric AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/john-henric-ab/malm%C3%B6/konfektion/2K2UZCTI63II4"
+      }
+    ]
+  },
+  {
+    "name": "Jordanes",
+    "scope": "Jordanes Invest · The Feelgood Company · MMSports AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5568410343-MMSports_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://capman.com/articles/capman-buyout-exits-mm-sports-to-the-feelgood-company/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://ehandel.com/mm-sports-management-on-the-turnaround-stronger-purchasing-power-and-nordic-expansion/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://ehandel.com/mm-sports-management-on-the-turnaround-stronger-purchasing-power-and-nordic-expansion/"
+      }
+    ]
+  },
+  {
+    "name": "Mini Rodini",
+    "scope": "Mini Rodini AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mini-rodini-ab/stockholm/konfektion/2K2X8EJI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567797963-Mini_Rodini_AB"
+      }
+    ]
+  },
+  {
+    "name": "Bubbleroom",
+    "scope": "New Bubbleroom Sweden AB (publ)",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/new-bubbleroom-sweden-ab/bor%C3%A5s/konfektion/2K2G432I63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566999214-New_Bubbleroom_Sweden_AB"
+      }
+    ]
+  },
+  {
+    "name": "Partyking",
+    "scope": "Fight Boredom AB · Partyking AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/partyking-ab/g%C3%A4vle/detaljhandel-annat/2K2JWZAI63ILV"
+      }
+    ]
+  },
+  {
+    "name": "Egmont LivingNordic",
+    "scope": "Egmont · Story House Egmont · LivingNordic retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/royal-design-group-ab/nybro/m%C3%B6bler-inredning-k%C3%B6k-och-belysningsutrustning/2K1OYMII63IJH"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.mynewsdesk.com/se/egmont-publishing/pressreleases/egmont-livingnordic-lanserar-ny-koncernorganisation-och-etablerar-huvudkontor-foer-royal-design-i-goeteborg-3426674"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.mynewsdesk.com/se/egmont-publishing/pressreleases/egmont-livingnordic-lanserar-ny-koncernorganisation-och-etablerar-huvudkontor-foer-royal-design-i-goeteborg-3426674"
+      }
+    ]
+  },
+  {
+    "name": "C Malmborg",
+    "scope": "C Malmborg AB · independent grocery retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/c-malmborg-ab/limhamn/butikshandel/2K2PWW5I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567456453-C_Malmborg_AB"
+      }
+    ]
+  },
+  {
+    "name": "Gullex Livs",
+    "scope": "Corinne Holding AB · Gullex Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5566700364-Gullex_Livs_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566700364-Gullex_Livs_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Kurvans Matmarknad",
+    "scope": "Kurvans Matmarknad AB · independent grocery retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kurvans-matmarknad-ab/kungens-kurva/livsmedel/2K1RHJFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.boolag.se/bolag/Kurvans%20Matmarknad%20AB/5565850251/ac13ec4d-44bc-42e9-b4b4-bb223853dd97"
+      }
+    ]
+  },
+  {
+    "name": "Lars Andersson i Fokus",
+    "scope": "Lund i Fokus AB · Lars Andersson i Fokus AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lars-andersson-i-fokus-aktiebolag/lund/livsmedel/2JZA93NI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Livsmakarna",
+    "scope": "Fridica AB · Livsmakarna AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/livsmakarna-ab/liding%C3%B6/livsmedel/2K34RL0I5YFWD"
       }
     ]
   }
