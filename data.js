@@ -7120,3 +7120,560 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions (2026-12-19); no remuneration figures.
+data.push(...[
+  {
+    "name": "Hufvudstaden",
+    "id": "hufvudstaden",
+    "cat": "fashion",
+    "scope": "Hufvudstaden AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "NK Retail AB: 306 anställda 2025. Ersättningsgranskning återstår.",
+      "NK Retail AB: 306 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://hufvudstaden.se/om-oss/vara-affarsomraden/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/nk-retail-ab/stockholm/kl%C3%A4der-skor/2KHQMO7I63II2"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "NK Retail",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "NK Retail"
+        ],
+        "url": "https://hufvudstaden.se/om-oss/vara-affarsomraden/"
+      }
+    ]
+  },
+  {
+    "name": "WS WeSports Group",
+    "id": "ws-wesports-group",
+    "cat": "sport",
+    "scope": "WS WeSports Group AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Spobik hade 108 anställda 2024. Avtal om förvärv av HSNG har offentliggjorts; tillträde ej bekräftat. Ersättningsgranskning återstår.",
+      "Spobik had 108 employees in 2024. An agreement to acquire HSNG has been announced; closing not confirmed. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://careers.spobik.se/pages/valkommen-till-spobik-ab"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/spobik-ab/j%C3%B6nk%C3%B6ping/detaljhandel/2KH2GPLI63ILU"
+      },
+      {
+        "label": "HSNG proposed acquisition, 27 November 2026",
+        "url": "https://view.news.eu.nasdaq.com/view?id=b0c6790ac9fabf7867c37f5367723ee6c&lang=en&src=listed"
+      },
+      {
+        "label": "Spobik retail destinations",
+        "url": "https://www.mfn.se/a/ws-we-sports-group/wesports-group-rekordomsattning-for-nordens-storsta-cykelspecialist-det-egna-varumarket-made-okade-med-159-procent.iframe"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Spobik · Bikester · Cykelkraft",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Spobik"
+        ],
+        "url": "https://careers.spobik.se/pages/valkommen-till-spobik-ab"
+      }
+    ]
+  },
+  {
+    "name": "Pet Pawr Group",
+    "id": "pet-pawr-group",
+    "cat": "other",
+    "scope": "Pet Pawr Group AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncern med fysiska zoobutiker och e-handel; rörelsebolaget har över 50 anställda. Ersättningsgranskning återstår.",
+      "Pet retail group with physical shops and online sales; operating company has more than 50 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://zoo.attract.reachmee.com/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.ratsit.se/5563763332-Pet_Pawr_Group_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ZOO.se · Tinybuddy · Pritax · PetXL · Dyrekassen",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ZOO.se",
+          "Tinybuddy",
+          "Pritax",
+          "PetXL",
+          "Dyrekassen"
+        ],
+        "url": "https://zoo.attract.reachmee.com/"
+      }
+    ]
+  },
+  {
+    "name": "Swedemount",
+    "id": "swedemount",
+    "cat": "sport",
+    "scope": "Swedemount Holding AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Swedemount Sportswear & Fashion AB hade 208 anställda 2025. Ersättningsgranskning återstår.",
+      "Swedemount Sportswear & Fashion AB had 208 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://sportshopen.varbi.com/se/what%3Ajob/jobID%3A996245/iframeEmbedded%3A0/where%3A4"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/swedemount-sportswear-fashion-ab/grebbestad/sport/2K0VTBDI5YHR6"
+      },
+      {
+        "label": "Group parent",
+        "url": "https://www.ratsit.se/5568830813-Swedemount_Holding_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Sportshopen · Bazar",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Sportshopen",
+          "Bazar"
+        ],
+        "url": "https://sportshopen.varbi.com/se/what%3Ajob/jobID%3A996245/iframeEmbedded%3A0/where%3A4"
+      }
+    ]
+  },
+  {
+    "name": "KGK Holding",
+    "id": "kgk-holding",
+    "cat": "auto",
+    "scope": "KGK Holding AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Autoexperten Detaljist i Sverige AB hade 246 anställda 2025. Fristående verkstäder kan vara egna arbetsgivare. Ersättningsgranskning återstår.",
+      "Autoexperten Detaljist i Sverige AB had 246 employees in 2025. Independent workshops may be separate employers. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.autoexperten.se/om-autoexperten/autoexperten-butik/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/autoexperten%2Bdetaljist%20i%20sverige%20ab/5560788522"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Autoexperten",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Autoexperten"
+        ],
+        "url": "https://www.autoexperten.se/om-autoexperten/autoexperten-butik/"
+      }
+    ]
+  },
+  {
+    "name": "Whiteaway Group",
+    "id": "whiteaway-group",
+    "cat": "home",
+    "scope": "Whiteaway Group A/S · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen uppger över 370 medarbetare och bedriver konsumenthandel i Sverige. Ersättningsgranskning återstår.",
+      "The group states it has over 370 employees and operates consumer retail in Sweden. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://whiteawaygroup.com/about/"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://whiteawaygroup.com/about/story-of-whiteaway-group/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Tretti · Skousen · Whiteaway",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Tretti",
+          "Skousen",
+          "Whiteaway"
+        ],
+        "url": "https://whiteawaygroup.com/about/"
+      }
+    ]
+  },
+  {
+    "name": "Ahlsell Group",
+    "id": "ahlsell-group",
+    "cat": "home",
+    "scope": "Ahlsell Group · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Kvalificerar genom helägda Proffsmagasinet som säljer till privatkunder och hade 68 anställda 2025. Ahlsells ordinarie butiker är företagsinriktade. Ersättningsgranskning återstår.",
+      "Qualifies through wholly owned Proffsmagasinet, which sells to consumers and had 68 employees in 2025. Ahlsell's ordinary stores serve business customers. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://news.cision.com/se/proffsmagasinet/om"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/proffsmagasinet-svenska-ab/stockholm/j%C3%A4rnvaror/2K2M7PTI5YEU5"
+      },
+      {
+        "label": "Consumer purchase terms",
+        "url": "https://www.proffsmagasinet.se/kop-och-leveransvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Proffsmagasinet",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Proffsmagasinet"
+        ],
+        "url": "https://news.cision.com/se/proffsmagasinet/om"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Råå",
+    "id": "ica-maxi-raa",
+    "cat": "food",
+    "scope": "Jagolix AB · Helsingborgs Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Fristående ICA-handlare; rörelsebolaget har 157 anställda. Ersättningsgranskning återstår.",
+      "Independent ICA retailer; operating company has 157 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://tillstandsenheten.helsingborg.se/ol2webbforms/Shops/Show/529"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/helsingborgs-stormarknad-ab/helsingborg/livsmedel/2K2M4BNI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Råå",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Råå"
+        ],
+        "url": "https://tillstandsenheten.helsingborg.se/ol2webbforms/Shops/Show/529"
+      }
+    ]
+  },
+  {
+    "name": "Kungälvs Livs",
+    "id": "kungalvs-livs",
+    "cat": "food",
+    "scope": "Klingson Livs AB · Kungälvs Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Fristående livsmedelshandlare; 118 anställda 2025. Ersättningsgranskning återstår.",
+      "Independent grocery retailer; 118 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kung%C3%A4lvs%2Blivs%20aktiebolag/5561976365"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/kung%C3%A4lvs-livs-aktiebolag/kung%C3%A4lv/livsmedel/2JZGGFHI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Nacka",
+    "id": "ica-maxi-nacka",
+    "cat": "food",
+    "scope": "Mevak Invest AB · Nacka Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Fristående ICA-handlare; 159 anställda enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Independent ICA retailer; 159 employees according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://maxinackacatering.se/pages/kopvillkor"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/nacka-stormarknad-ab/nacka/livsmedel/2K1WEH5I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Nacka",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Nacka"
+        ],
+        "url": "https://maxinackacatering.se/pages/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Sparköp i Lerum",
+    "id": "sparkop-i-lerum",
+    "cat": "food",
+    "scope": "Promittens AB · Rosica Livs AB · Sparköp i Lerum AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Fristående livsmedelshandlare; 124 anställda 2025. Ersättningsgranskning återstår.",
+      "Independent grocery retailer; 124 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/spark%C3%B6p%2Bi%20lerum%20ab/5561832279"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/spark%C3%B6p-i-lerum-ab/lerum/livsmedel/2JZDD93I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Barkarby",
+    "id": "ica-maxi-barkarby",
+    "cat": "food",
+    "scope": "Hagnesta Hill AB · Storbutiken i Barkarby AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Fristående ICA-handlare; 135 anställda enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Independent ICA retailer; 135 employees according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.ratsit.se/5568994049-Storbutiken_i_Barkarby_AB"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-barkarby-ab/j%C3%A4rf%C3%A4lla/detaljhandel/2K3MVB5I63ILU"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "ICA Maxi Barkarby",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "ICA Maxi Barkarby"
+        ],
+        "url": "https://www.ratsit.se/5568994049-Storbutiken_i_Barkarby_AB"
+      }
+    ]
+  },
+  {
+    "name": "Stormarknaden i Jämtland",
+    "id": "stormarknaden-i-jamtland",
+    "cat": "food",
+    "scope": "Bangårdsgatans Lågpris i Östersund AB · Stormarknaden i Jämtland AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Fristående ICA-handlare; 113 anställda 2025. Ersättningsgranskning återstår.",
+      "Independent ICA retailer; 113 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Retail activity and ownership",
+        "url": "https://www.ratsit.se/5567633242-Stormarknaden_i_Jamtland_AB"
+      },
+      {
+        "label": "Public size and group evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-j%C3%A4mtland-ab/%C3%B6stersund/livsmedel/2K2TPAYI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==="BHG Group"); if(!r)throw Error('Missing group'); r.alias=[r.alias,...["Golvpoolen","Home Furnishing Nordic"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),...[{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Golvpoolen"],"url":"https://web3.golvpoolen.se/om-golvpoolen/integritetspolicy/"},{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Home Furnishing Nordic"],"url":"https://homefurnishingnordic.teamtailor.com/pages/om-hfn"}]];}
+
+{const r=data.find(x=>x.name==="EssilorLuxottica"); if(!r)throw Error('Missing group'); r.alias=[r.alias,...["Lensway"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),...[{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Lensway"],"url":"https://www.lensway.se/about"}]];}
+
+{const r=data.find(x=>x.name==="Møller Mobility Group"); if(!r)throw Error('Missing group'); r.alias=[r.alias,...["Möller Sportbilar"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),...[{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Möller Sportbilar"],"url":"https://mollersportbilar.se/om-oss/"}]];}
+
+// Broaden the existing grey Gottebiten profile to its parent; retain stable id.
+Object.assign(data.find(r=>r.id==='gottebiten'),{
+  "name": "Orvelin Group",
+  "scope": "Orvelin Group Holding AB · group",
+  "year": "—",
+  "alias": "Gottebiten · Godisfabriken · SBG · Hypermat · Bodypower · Sportkost",
+  "note": [
+    "Gottebiten och Hypermat ingår i Orvelin Group. Hypermat förvärvades helt 2024 och hade cirka 150 anställda enligt koncernen. Ingen koncernkvot verifierad.",
+    "Gottebiten and Hypermat belong to Orvelin Group. Hypermat was fully acquired in 2024 and had around 150 employees according to the group. No group remuneration ratio verified."
+  ],
+  "sources": [
+    {
+      "label": "Group operations",
+      "url": "https://orvelin.se/en"
+    },
+    {
+      "label": "Hypermat acquisition and size",
+      "url": "https://orvelin.se/en/news/article"
+    },
+    {
+      "label": "Gottebiten ownership",
+      "url": "https://orvelin.se/en/businesses/gottebiten-en-gros-ab"
+    }
+  ],
+  "brandGroups": [
+    {
+      "label": [
+        "Koncernens verksamheter (urval)",
+        "Group businesses (selection)"
+      ],
+      "names": [
+        "Gottebiten",
+        "Godisfabriken",
+        "SBG",
+        "Hypermat",
+        "Bodypower",
+        "Sportkost"
+      ],
+      "url": "https://orvelin.se/en"
+    }
+  ]
+});
