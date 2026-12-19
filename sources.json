@@ -2297,5 +2297,281 @@
         "url": "https://www.coop.se/contentassets/462d8eb3b5a04f4791ef8ce8a5cf49ea/arsrapport-2025...pdf"
       }
     ]
+  },
+  {
+    "name": "Fiskars Group",
+    "scope": "Fiskars Oyj Abp · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · remuneration ratio, p. 102",
+        "url": "https://fiskarsgroup.com/wp-content/uploads/2026/02/FiskarsGroup_Annual_Report_2025.pdf#page=102"
+      },
+      {
+        "label": "Iittala · Swedish stores",
+        "url": "https://www.iittala.mom/sv-se/pages/butiker"
+      },
+      {
+        "label": "Fiskars ownership",
+        "url": "https://www.iittala.com/sv-se/footer/fiskars-group"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.iittala.mom/sv-se/pages/butiker"
+      }
+    ]
+  },
+  {
+    "name": "PPG Industries",
+    "scope": "PPG Industries, Inc. · global group",
+    "year": "2025",
+    "status": "ambiguous",
+    "sources": [
+      {
+        "label": "SEC · 2026 proxy statement, pay ratio p. 83",
+        "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000088/ppg-20260304.htm"
+      },
+      {
+        "label": "Alcro Studio · consumer sales terms",
+        "url": "https://www.alcrostudio.se/sv-SE/kop-och-returvillkor"
+      },
+      {
+        "label": "PPG · Tikkurila acquisition",
+        "url": "https://investor.ppg.com/news/news-details/2021/PPG-Completes-its-Acquisition-of-Tikkurila-a-Leading-Nordic-Paint-and-Coatings-Company/default.aspx"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.mynewsdesk.com/se/ppgsverige/pressreleases/ppg-launches-new-retail-chain-alcro-studio-3367678"
+      }
+    ]
+  },
+  {
+    "name": "STARK Group",
+    "scope": "STARK Group A/S · international building materials group",
+    "year": "2025/26",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2026 · ESRS index, p. 137",
+        "url": "https://via.ritzau.dk/files/13560860/15306451/619319/en#page=137"
+      },
+      {
+        "label": "Beijer · group and consumer operations",
+        "url": "https://www.beijerbygg.se/privat/sv/var-affarside"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.beijerbygg.se/privat/sv/var-affarside"
+      }
+    ]
+  },
+  {
+    "name": "Persson Invest",
+    "scope": "AB Persson Invest · diversified Swedish group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Persson Invest · car business",
+        "url": "https://www.perssoninvest.com/28966.bilar.html"
+      },
+      {
+        "label": "Bilbolaget Nord · company information",
+        "url": "https://www.bilbolaget.com/om-bilbolaget/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.perssoninvest.com/28966.bilar.html"
+      }
+    ]
+  },
+  {
+    "name": "Bilbolaget Invest Sundsvall",
+    "scope": "Bilbolaget Invest Sundsvall AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Bilbolaget · group and ownership",
+        "url": "https://bilbolaget.nu/om-oss/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://bilbolaget.nu/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Atteviksgruppen",
+    "scope": "Atteviksgruppen AB · automotive group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Atteviks · group and retail operations",
+        "url": "https://www.atteviks.se/om-oss"
+      },
+      {
+        "label": "Atteviks Bil · annual accounts lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/atteviks%2Bbil%20ab/5562104124"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.atteviks.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Brandt Bil",
+    "scope": "Bröderna Brandt Bil AB · group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Brandt · sustainability report 2025",
+        "url": "https://www.brandtbil.se/om-brandt/miljo-och-kvalitet/"
+      },
+      {
+        "label": "Brandt · group operations",
+        "url": "https://www.brandtbil.se/om-brandt/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.brandtbil.se/om-brandt/"
+      }
+    ]
+  },
+  {
+    "name": "Bilmånsson",
+    "scope": "Bilmånsson i Skåne AB · automotive retail",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Bilmånsson · sustainability reporting",
+        "url": "https://www.bilmansson.se/om-bilmansson/"
+      },
+      {
+        "label": "2025 accounts lead",
+        "url": "https://www.allabolag.se/foretag/bilm%C3%A5nsson-i-sk%C3%A5ne-ab/esl%C3%B6v/bilar/2JZT4WTI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Toveks Bil",
+    "scope": "G. Toveks Bil AB · automotive group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Toveks Bil · group and operations",
+        "url": "https://toveksbil.se/om-oss"
+      },
+      {
+        "label": "G. Toveks Bil · accounts lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/g.%2Btoveks%20bil%20aktiebolag/5564618980"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://toveksbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Carla",
+    "scope": "Carla AB · Swedish online automotive retail",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Carla · company operations",
+        "url": "https://www.carla.se/om-oss"
+      },
+      {
+        "label": "2025 results · company release",
+        "url": "https://news.cision.com/se/carla-ab/r/carla-levererar-rekordar-och-starker-lonsamheten%2Cc4307618"
+      }
+    ]
+  },
+  {
+    "name": "Kvd Group",
+    "scope": "Kvd Group AB (publ) · vehicle marketplace and retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Ratos · disposal agreement and group scope",
+        "url": "https://www.ratos.com/en/press-releases/ratos-divests-kvd-group-as-part-of-its-2030-strategy"
+      },
+      {
+        "label": "Kvdbil · operations",
+        "url": "https://www.kvd.se/om-kvd"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratos.com/en/press-releases/ratos-divests-kvd-group-as-part-of-its-2030-strategy"
+      }
+    ]
+  },
+  {
+    "name": "Gottebiten",
+    "scope": "Gottebiten En Gros AB · Orvelin Group retail operations",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Gottebiten · brands and ownership",
+        "url": "https://jobba-hos-oss.gottebiten.se/departments/gottebiten"
+      },
+      {
+        "label": "Annual accounts lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/gottebiten%2Ben%20gros%20ab/5562757236"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://jobba-hos-oss.gottebiten.se/departments/gottebiten"
+      }
+    ]
+  },
+  {
+    "name": "Grensemat",
+    "scope": "Grensemat AB · cross-border grocery group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Coop Väst · 2025 annual brochure, p. 7",
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsbroschyr-2025.pdf#page=7"
+      },
+      {
+        "label": "Coop Väst · 2024 annual brochure, ownership, p. 15",
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsbroschyr-2024.pdf#page=15"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsbroschyr-2025.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "name": "Coop Värmland",
+    "scope": "Coop Värmland ekonomisk förening · regional cooperative group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual accounts 2025 · group scope, p. 2",
+        "url": "https://www.coop.se/contentassets/ef7ad65426324e8e955ae9b713ffa6b2/arsredovisning-coop-varmland-2025.pdf#page=2"
+      },
+      {
+        "label": "Coop Värmland · operations",
+        "url": "https://www.coop.se/Globala-sidor/OmKF/Konsumentforeningar/coop-varmland/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.coop.se/contentassets/ef7ad65426324e8e955ae9b713ffa6b2/arsredovisning-coop-varmland-2025.pdf#page=2"
+      }
+    ]
   }
 ]

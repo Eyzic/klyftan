@@ -5092,3 +5092,558 @@ Object.assign(data.find(r=>r.id==='tesla'),{
     }
   }
 });
+
+// Further large consumer retailers; no unapproved ratios.
+data.push(...[
+  {
+    "name": "Fiskars Group",
+    "id": "fiskars-group",
+    "cat": "home",
+    "scope": "Fiskars Oyj Abp · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Årsrapporten s. 102 definierar ersättningskvoten som grundlön dividerad med medianen för grundlön, inte totalersättning. Manuell kontroll av siffran återstår.",
+      "Annual report p. 102 defines the remuneration ratio as base salary divided by median base salary, not total remuneration. Human verification of the figure pending."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · remuneration ratio, p. 102",
+        "url": "https://fiskarsgroup.com/wp-content/uploads/2026/02/FiskarsGroup_Annual_Report_2025.pdf#page=102"
+      },
+      {
+        "label": "Iittala · Swedish stores",
+        "url": "https://www.iittala.mom/sv-se/pages/butiker"
+      },
+      {
+        "label": "Fiskars ownership",
+        "url": "https://www.iittala.com/sv-se/footer/fiskars-group"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Fiskars · Iittala · Rörstrand",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Fiskars",
+          "Iittala",
+          "Rörstrand"
+        ],
+        "url": "https://www.iittala.mom/sv-se/pages/butiker"
+      }
+    ]
+  },
+  {
+    "name": "PPG Industries",
+    "id": "ppg-industries",
+    "cat": "home",
+    "scope": "PPG Industries, Inc. · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "ambiguous",
+    "note": [
+      "SEC:s proxyrapport s. 83 innehåller en rapporterad VD/mediankvot som inte går ihop med de angivna ersättningsbeloppen. Ingen jämförbar huvudkvot i avvaktan på manuell kontroll. Tikkurila säljer direkt till svenska konsumenter genom Alcro Studio; fristående partnerbutiker är egna arbetsgivare.",
+      "SEC proxy p. 83 contains a reported CEO/median ratio that does not reconcile with the stated compensation amounts. No comparable primary ratio pending human verification. Tikkurila sells directly to Swedish consumers through Alcro Studio; independent partner stores are separate employers."
+    ],
+    "sources": [
+      {
+        "label": "SEC · 2026 proxy statement, pay ratio p. 83",
+        "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000088/ppg-20260304.htm"
+      },
+      {
+        "label": "Alcro Studio · consumer sales terms",
+        "url": "https://www.alcrostudio.se/sv-SE/kop-och-returvillkor"
+      },
+      {
+        "label": "PPG · Tikkurila acquisition",
+        "url": "https://investor.ppg.com/news/news-details/2021/PPG-Completes-its-Acquisition-of-Tikkurila-a-Leading-Nordic-Paint-and-Coatings-Company/default.aspx"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Tikkurila · Alcro Studio · Alcro · Beckers",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Tikkurila",
+          "Alcro Studio",
+          "Alcro",
+          "Beckers"
+        ],
+        "url": "https://www.mynewsdesk.com/se/ppgsverige/pressreleases/ppg-launches-new-retail-chain-alcro-studio-3367678"
+      }
+    ]
+  },
+  {
+    "name": "STARK Group",
+    "id": "stark-group",
+    "cat": "home",
+    "scope": "STARK Group A/S · international building materials group",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Beijer säljer byggmaterial även till privatpersoner. I ESRS-indexet i årsrapport 2026 anges ingen sida för reviderade S1-15 (ersättningsmått). Ingen mediankvot hittad i tillgänglig rapporttext.",
+      "Beijer also sells construction materials to consumers. The 2026 annual report ESRS index lists no page for revised S1-15 remuneration metrics. No median ratio found in available report text."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2026 · ESRS index, p. 137",
+        "url": "https://via.ritzau.dk/files/13560860/15306451/619319/en#page=137"
+      },
+      {
+        "label": "Beijer · group and consumer operations",
+        "url": "https://www.beijerbygg.se/privat/sv/var-affarside"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Beijer Byggmaterial",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Beijer Byggmaterial"
+        ],
+        "url": "https://www.beijerbygg.se/privat/sv/var-affarside"
+      }
+    ]
+  },
+  {
+    "name": "Persson Invest",
+    "id": "persson-invest",
+    "cat": "auto",
+    "scope": "AB Persson Invest · diversified Swedish group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Bilbolaget Nord ingår i Persson Invest. Bilinorr är en gemensamt ägd verksamhet, inte helägd. Ingen jämförbar mediankvot verifierad.",
+      "Bilbolaget Nord belongs to Persson Invest. Bilinorr is jointly owned, not a wholly owned subsidiary. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Persson Invest · car business",
+        "url": "https://www.perssoninvest.com/28966.bilar.html"
+      },
+      {
+        "label": "Bilbolaget Nord · company information",
+        "url": "https://www.bilbolaget.com/om-bilbolaget/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Bilbolaget Nord",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bilbolaget Nord"
+        ],
+        "url": "https://www.perssoninvest.com/28966.bilar.html"
+      }
+    ]
+  },
+  {
+    "name": "Bilbolaget Invest Sundsvall",
+    "id": "bilbolaget-invest-sundsvall",
+    "cat": "auto",
+    "scope": "Bilbolaget Invest Sundsvall AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Separat koncern från Persson Invest. Bilinorr ägs till 51 procent av Bilbolaget Invest och 49 procent av Bilbolaget Nord enligt bolagets webbplats. Ingen jämförbar mediankvot verifierad.",
+      "Separate group from Persson Invest. Bilinorr is 51% owned by Bilbolaget Invest and 49% by Bilbolaget Nord according to the company website. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Bilbolaget · group and ownership",
+        "url": "https://bilbolaget.nu/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Bilbolaget · Bilinorr",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bilbolaget",
+          "Bilinorr"
+        ],
+        "url": "https://bilbolaget.nu/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Atteviksgruppen",
+    "id": "atteviksgruppen",
+    "cat": "auto",
+    "scope": "Atteviksgruppen AB · automotive group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ingen jämförbar mediankvot verifierad. Fullständig rapportkontroll återstår.",
+      "No comparable median ratio verified. Full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Atteviks · group and retail operations",
+        "url": "https://www.atteviks.se/om-oss"
+      },
+      {
+        "label": "Atteviks Bil · annual accounts lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/atteviks%2Bbil%20ab/5562104124"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Atteviks Bil",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Atteviks Bil"
+        ],
+        "url": "https://www.atteviks.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Brandt Bil",
+    "id": "brandt-bil",
+    "cat": "auto",
+    "scope": "Bröderna Brandt Bil AB · group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapport 2025 är listad på bolagets webbplats men fullständig rapport kunde inte öppnas. Ingen jämförbar mediankvot verifierad.",
+      "2025 sustainability report listed on company website, but the complete report could not be opened. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Brandt · sustainability report 2025",
+        "url": "https://www.brandtbil.se/om-brandt/miljo-och-kvalitet/"
+      },
+      {
+        "label": "Brandt · group operations",
+        "url": "https://www.brandtbil.se/om-brandt/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Brandt Personbilar",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Brandt Personbilar"
+        ],
+        "url": "https://www.brandtbil.se/om-brandt/"
+      }
+    ]
+  },
+  {
+    "name": "Bilmånsson",
+    "id": "bilmansson",
+    "cat": "auto",
+    "scope": "Bilmånsson i Skåne AB · automotive retail",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ingen jämförbar mediankvot verifierad. Fullständig rapportkontroll återstår.",
+      "No comparable median ratio verified. Full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Bilmånsson · sustainability reporting",
+        "url": "https://www.bilmansson.se/om-bilmansson/"
+      },
+      {
+        "label": "2025 accounts lead",
+        "url": "https://www.allabolag.se/foretag/bilm%C3%A5nsson-i-sk%C3%A5ne-ab/esl%C3%B6v/bilar/2JZT4WTI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Toveks Bil",
+    "id": "toveks-bil",
+    "cat": "auto",
+    "scope": "G. Toveks Bil AB · automotive group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen omfattar både personbils- och lastbilshandel. Ingen jämförbar mediankvot verifierad; fullständig rapportkontroll återstår.",
+      "Group includes passenger-car and truck sales. No comparable median ratio verified; full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Toveks Bil · group and operations",
+        "url": "https://toveksbil.se/om-oss"
+      },
+      {
+        "label": "G. Toveks Bil · accounts lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/g.%2Btoveks%20bil%20aktiebolag/5564618980"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Toveks Personbilar · Toveks Bil i Syd",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Toveks Personbilar",
+          "Toveks Bil i Syd"
+        ],
+        "url": "https://toveksbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Carla",
+    "id": "carla",
+    "cat": "auto",
+    "scope": "Carla AB · Swedish online automotive retail",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ingen jämförbar mediankvot verifierad. Fullständig rapportkontroll återstår.",
+      "No comparable median ratio verified. Full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Carla · company operations",
+        "url": "https://www.carla.se/om-oss"
+      },
+      {
+        "label": "2025 results · company release",
+        "url": "https://news.cision.com/se/carla-ab/r/carla-levererar-rekordar-och-starker-lonsamheten%2Cc4307618"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kvd Group",
+    "id": "kvd-group",
+    "cat": "auto",
+    "scope": "Kvd Group AB (publ) · vehicle marketplace and retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ratos meddelade 15 november 2026 avtal om försäljning till Remman Mobility Group, med förväntat slutförande första kvartalet 2027. Ägarbytet är inte bekräftat som slutfört. Ingen jämförbar mediankvot verifierad.",
+      "Ratos announced an agreement to sell to Remman Mobility Group on 15 November 2026, expected to close in Q1 2027. Completion has not been confirmed. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Ratos · disposal agreement and group scope",
+        "url": "https://www.ratos.com/en/press-releases/ratos-divests-kvd-group-as-part-of-its-2030-strategy"
+      },
+      {
+        "label": "Kvdbil · operations",
+        "url": "https://www.kvd.se/om-kvd"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Kvdbil · Forsbergs Fritidscenter",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Kvdbil",
+          "Forsbergs Fritidscenter"
+        ],
+        "url": "https://www.ratos.com/en/press-releases/ratos-divests-kvd-group-as-part-of-its-2030-strategy"
+      }
+    ]
+  },
+  {
+    "name": "Gottebiten",
+    "id": "gottebiten",
+    "cat": "food",
+    "scope": "Gottebiten En Gros AB · Orvelin Group retail operations",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Ingår i Orvelin Group. Bolaget driver tre butikskoncept. Ingen jämförbar mediankvot verifierad; ingen kvot för den bredare ägarkoncernen tillskrivs bolaget.",
+      "Part of Orvelin Group. The company operates three store concepts. No comparable median ratio verified; no ratio for the wider owner group attributed to the company."
+    ],
+    "sources": [
+      {
+        "label": "Gottebiten · brands and ownership",
+        "url": "https://jobba-hos-oss.gottebiten.se/departments/gottebiten"
+      },
+      {
+        "label": "Annual accounts lead",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/gottebiten%2Ben%20gros%20ab/5562757236"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Godisfabriken · SBG",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Godisfabriken",
+          "SBG"
+        ],
+        "url": "https://jobba-hos-oss.gottebiten.se/departments/gottebiten"
+      }
+    ]
+  },
+  {
+    "name": "Grensemat",
+    "id": "grensemat",
+    "cat": "food",
+    "scope": "Grensemat AB · cross-border grocery group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Nordby Supermarket, MaxiMat Nordby och MaxiMat Svinesund ingår i koncernen. Samägd av Coop Väst och norska Coop Öst enligt Coop Västs rapport. Ingen jämförbar mediankvot verifierad.",
+      "Nordby Supermarket, MaxiMat Nordby and MaxiMat Svinesund are part of the group. Jointly owned by Coop Väst and Norwegian Coop Øst according to Coop Väst reporting. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Coop Väst · 2025 annual brochure, p. 7",
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsbroschyr-2025.pdf#page=7"
+      },
+      {
+        "label": "Coop Väst · 2024 annual brochure, ownership, p. 15",
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsbroschyr-2024.pdf#page=15"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Nordby Supermarket · MaxiMat Nordby · MaxiMat Svinesund",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Nordby Supermarket",
+          "MaxiMat Nordby",
+          "MaxiMat Svinesund"
+        ],
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsbroschyr-2025.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "name": "Coop Värmland",
+    "id": "coop-varmland",
+    "cat": "food",
+    "scope": "Coop Värmland ekonomisk förening · regional cooperative group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Separat konsumentförening. Pekås och Gränsköp Värmland (MaxiMat) ingår i koncernen. Sökning i årsrapportens text gav ingen träff på median; ingen jämförbar mediankvot verifierad.",
+      "Separate consumer cooperative. Pekås and Gränsköp Värmland (MaxiMat) are part of the group. Annual accounts text search returned no match for median; no comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual accounts 2025 · group scope, p. 2",
+        "url": "https://www.coop.se/contentassets/ef7ad65426324e8e955ae9b713ffa6b2/arsredovisning-coop-varmland-2025.pdf#page=2"
+      },
+      {
+        "label": "Coop Värmland · operations",
+        "url": "https://www.coop.se/Globala-sidor/OmKF/Konsumentforeningar/coop-varmland/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Pekås · MaxiMat · Gränsköp Värmland",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Pekås",
+          "MaxiMat",
+          "Gränsköp Värmland"
+        ],
+        "url": "https://www.coop.se/contentassets/ef7ad65426324e8e955ae9b713ffa6b2/arsredovisning-coop-varmland-2025.pdf#page=2"
+      }
+    ]
+  }
+]);
