@@ -1927,6 +1927,10 @@
       {
         "label": "Financial reports",
         "url": "https://hedinmobilitygroup.com/financial"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://carstore.se/om-carstore/om-oss"
       }
     ]
   },
@@ -5339,6 +5343,214 @@
       {
         "label": "Public eligibility evidence",
         "url": "https://www.allabolag.se/foretag/v%C3%A4lsviken-stormarknad-ab/karlstad/detaljhandel-annat/2KGGPSMI63ILV"
+      }
+    ]
+  },
+  {
+    "name": "Autoropa",
+    "scope": "Formula Holding 2017 A/S · Autoropa AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/autoropa%2Bab/5560332024"
+      }
+    ]
+  },
+  {
+    "name": "Rejmes Bil (Halmstad)",
+    "scope": "Rejmes Bilaktiebolag · Rejmes Personvagnar AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/rejmes-personvagnar-aktiebolag/halmstad/bilar/2JYTC7MI5YCZW"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.rejmesbil.se/foretaget"
+      }
+    ]
+  },
+  {
+    "name": "Upplands Bilforum",
+    "scope": "Upplands Bilforum Holding AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/upplands-bilforum-ab/uppsala/bilar/2K1XHLLI5YCZW"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.upplandsbilforum.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Autowåx Bil",
+    "scope": "Consensio Invest AB · Autowåx Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/autow%C3%A5x-bil-aktiebolag/karlstad/bilar/2K1FBZ0I5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Torvalla Bil",
+    "scope": "JTJ Holding AB · Torvalla Bil Haninge AB · Torvalla Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/torvalla-bil-ab/%C3%B6sterhaninge/bilar/2KH636LI5YCZW"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/torvalla%2Bbil%2Bab/5591725725"
+      }
+    ]
+  },
+  {
+    "name": "CHANGE Lingerie",
+    "scope": "Change of Scandinavia Holding A/S · Twilfit AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/twilfit-ab/nacka/konfektion/2K24JUBI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/twilfit%2Bab/5566459763"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://twilfit.zendesk.com/hc/sv/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://twilfit.zendesk.com/hc/sv/"
+      }
+    ]
+  },
+  {
+    "name": "Acne Studios",
+    "scope": "Acne Studios Holding AB · Acne Retail AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/acne-retail-ab/stockholm/konfektion/2K23WMRI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/acne%2Bretail%20ab/5566429683"
+      }
+    ]
+  },
+  {
+    "name": "aim'n",
+    "scope": "Aim Apparel AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/aim-apparel-ab/getinge/konfektion/2K3ZH4VI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://ehandel.com/aimn-official-annual-report-doubles-profit-and-explodes-cash-balance/"
+      }
+    ]
+  },
+  {
+    "name": "Axel Arigato",
+    "scope": "Axel Arigato Holding AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/axel-arigato-ab/g%C3%B6teborg/skor-detaljister/2K3YD6UI63IKK"
+      }
+    ]
+  },
+  {
+    "name": "Care of Carl",
+    "scope": "Care of Carl Holding AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/care-of-carl-ab/bor%C3%A5s/konfektion/2K31OQ3I63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.careofcarl.se/sv/om-care-of-carl"
+      }
+    ]
+  },
+  {
+    "name": "Chanel",
+    "scope": "Chanel Ltd · Chanel Sweden AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/chanel-sweden-ab/stockholm/konfektion/2KG6WI4I63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/chanel%2Bsweden%20ab/5590084108"
+      }
+    ]
+  },
+  {
+    "name": "DK Company",
+    "scope": "Jens Paulsen Holding ApS · DK Company group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/dk-company-sweden-ab/nacka-strand/konfektion/2K0XIMYI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/dk%2Bcompany%20sweden%20ab/5564451994"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.ehandel.se/tvasiffrigt-tapp-for-danska-modekoncernen-i-sverige"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ehandel.se/tvasiffrigt-tapp-for-danska-modekoncernen-i-sverige"
+      }
+    ]
+  },
+  {
+    "name": "Daniel Wellington",
+    "scope": "JFT Holding AB · Daniel Wellington AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/daniel-wellington-ab/stockholm/klockor-ur/2K3HRKXI5YEZ0"
       }
     ]
   }
