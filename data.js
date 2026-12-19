@@ -5068,3 +5068,27 @@ Object.assign(data.find(r=>r.id==='tesla'),{
     "The reported SEC ratio includes accounting values for conditional equity awards, including an award subsequently forfeited. The company also gives an alternative based on realized CEO compensation, which is not the same measure. No primary numerical ratio or colour classification pending a methodology decision."
   ]
 });
+
+// Maintainer approved supplementary-only Tesla disclosure; intentionally no primary ratio.
+Object.assign(data.find(r=>r.id==='tesla'),{
+  "status": "incomparable",
+  "note": [
+    "Kompletterande, manuellt kontrollerade uppgifter för 2025: SEC-kvot 2 522 203:1; alternativ kvot baserad på VD:s realiserade ersättning 0:1. Redovisad VD-ersättning 158 359 009 867 USD, medianersättning 62 786 USD. Den redovisade VD-ersättningen består till övervägande del av värderingar av villkorade aktieprogram; inga aktier i 2025 års prestationsprogram hade intjänats vid inlämningen. Ett interimistiskt aktieprogram om cirka 26,1 miljarder USD förverkades i april 2026. Alternativet 0:1 använder realiserad VD-ersättning, inte en separat median av realiserad ersättning eller den högst betalda personens ersättning. Båda uppgifterna visas endast som kompletterande information, utan huvudkvot, rangordning eller färgklassning.",
+    "Supplementary, manually verified disclosures for 2025: SEC ratio 2,522,203:1; alternative based on realized CEO compensation 0:1. Reported CEO compensation USD 158,359,009,867, median compensation USD 62,786. Reported CEO compensation consists predominantly of accounting valuations of conditional equity awards; no shares in the 2025 performance award had vested as of filing. An interim equity award valued at approximately USD 26.1 billion was forfeited in April 2026. The 0:1 alternative uses realized CEO compensation, not a separate realized-pay median or the highest-paid individual's pay. Both are supplementary only, with no primary ratio, ranking or colour classification."
+  ],
+  "supplementaryDisclosure": {
+    "period": "2025",
+    "reportedRatio": 2522203,
+    "realizedCeoRatio": 0,
+    "ceoReportedUsd": 158359009867,
+    "medianReportedUsd": 62786,
+    "source": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+    "manualReview": {
+      "date": "2026-12-19",
+      "period": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+      "reportedRatio": 2522203,
+      "realizedCeoRatio": 0
+    }
+  }
+});

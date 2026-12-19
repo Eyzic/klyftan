@@ -20,9 +20,9 @@ Klyftan utgår från bolagens redovisade kvot mellan den högst betalda personen
 
 - Inga egna uppskattningar av ersättningskvoter.
 - Genomsnittsbaserade kvoter visas utan färgklassning.
-- Saknade uppgifter ger ingen färgklassning.
+- Saknade uppgifter ger ingen färgklassning. Exceptionella eller väsentligt avvikande mått kan visas separat, utan huvudkvot eller rangordning.
 - Koncernkvoter tillskrivs inte enskilda handlare.
-- Skillnader i rapporteringsmetod redovisas.
+- Skillnader i rapporteringsmetod redovisas. En uppenbart felaktig procentbeteckning för en tydligt definierad ESRS-kvot noteras men påverkar inte i sig färgklassningen.
 - Redovisad totalersättning är inte samma sak som utbetald eller realiserad ersättning. Den kan omfatta redovisade värden för aktier, optioner och andra långsiktiga incitament. Alternativa mått på realiserad ersättning ersätter inte den rapporterade kvoten.
 
 Värderingsskalan är Klyftans eget ställningstagande och avser ersättningsklyftor, inte företagens etik i sin helhet.

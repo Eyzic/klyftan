@@ -7,7 +7,7 @@ Rapportera en rättelse eller ny uppgift via [klyftan.nu](https://klyftan.nu/cor
 - Använd endast offentligt tillgängliga källor.
 - Hämta kvoter från originalrapporter, officiella inlämningar eller bolagets egen publiceringstjänst.
 - För amerikanska börsbolag, prioritera originalinlämningen i [SEC EDGAR](https://www.sec.gov/edgar/search/), normalt den definitiva fullmaktsredogörelsen (DEF 14A), avsnittet CEO Pay Ratio. Länka direkt till inlämningen på sec.gov. Kontrollera räkenskapsår, beräkningsmetod, personalomfattning och eventuella undantag. Om en nyare inlämning saknas efter avnotering eller ägarbyte, märk uppgiften som historisk. Bolagets investerarsida kan användas som kompletterande källa.
-- Kontrollera siffra, period, enhet, personalomfattning och ersättningsdefinition.
+- Kontrollera siffra, period, enhet, personalomfattning och ersättningsdefinition; skilj uppenbara noteringsfel från verklig metodavvikelse.
 - Kontrollera att täljare och nämnare har jämförbara ersättningskomponenter.
 - Skilj på redovisad, målsatt och realiserad ersättning, inklusive tilldelningsvärden och senare förverkade aktieprogram. Dokumentera heltids-/helårsjustering, personalomfattning och väsentliga undantag. Ersätt inte en rapporterad kvot med ett alternativt realiserat VD-mått.
 - Redovisa metodskillnader, osäkerhet och förändringar i beräkningsunderlaget.
@@ -24,7 +24,8 @@ De ursprungliga åtta mediankvoterna, Dustin samt Inditex, Hornbach och Kesko ko
 - Färgklassa endast jämförbara, koncernövergripande mediankvoter. Redovisade mediankvoter med täljare och nämnare från olika räkenskapsår visas utan färgklassning.
 - Visa bolagsredovisade genomsnitt i grått.
 - Godta inte genomsnitt av dotterbolags kvoter som koncernkvot.
-- Flagga oklar enhet eller definition; tillskriv inte bolaget ett motiv.
+- Utgå från bolagets uttryckliga ESRS-definition och manuellt kontrollerade rapportering, om inte konkret underlag visar en väsentlig avvikelse. En uppenbart felaktig procentbeteckning för en i övrigt tydligt definierad kvot dokumenteras som en noteringsavvikelse, men är inte ensam skäl att avstå från färgklassning. Vid genuint oklar innebörd eller definition, utred vidare; tillskriv inte bolaget ett motiv.
+- Vid väsentlig metodavvikelse kan verifierade alternativa eller exceptionella redovisningsmått visas som kompletterande uppgifter, utan numerisk huvudkvot, rangordning eller färgklassning. Tillämpa samma regel oavsett bolag.
 - Skilj på ej väsentlig uppgift, saknad uppgift och pågående granskning.
 - Visa inte en förbättringspil när beräkningsmetoden ändrats.
 - Skilj koncernens arbetsgivare från handlarägda och andra fristående verksamheter.
