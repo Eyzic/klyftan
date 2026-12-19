@@ -11141,3 +11141,382 @@ data.push(...[
 {const r=data.find(x=>x.name==="ICA Gruppen");r.alias=[r.alias,...["Stormarknaden i Gunnesbo AB"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Stormarknaden i Gunnesbo AB"],"url":"https://www.allabolag.se/foretag/stormarknaden-i-gunnesbo-ab/lund/livsmedel/2K3MVCQI5YFWD"}];}
 
 {const r=data.find(x=>x.name==="INTERSPORT");r.alias=[r.alias,...["Löplabbet"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Löplabbet"],"url":"https://www.allabolag.se/foretag/l%C3%B6plabbetgruppen-ab/m%C3%B6lndal/postordere-handel/2K2T1JOI5YFIB"}];}
+
+// Coverage-only additions — 2026-12-19.
+data.push(...[
+  {
+    "name": "Autoropa",
+    "id": "autoropa",
+    "cat": "auto",
+    "scope": "Formula Holding 2017 A/S · Autoropa AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Autoropa AB: 56 anställda. Ersättningsgranskning återstår.",
+      "Autoropa AB: 56 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/autoropa%2Bab/5560332024"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Rejmes Bil (Halmstad)",
+    "id": "rejmes-bil-halmstad",
+    "cat": "auto",
+    "scope": "Rejmes Bilaktiebolag · Rejmes Personvagnar AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget omsatte 914,5 mkr 2025. Skilt från Tage Rejmes Bil. Ersättningsgranskning återstår.",
+      "Operating company revenue SEK 914.5m in 2025. Separate from Tage Rejmes Bil. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/rejmes-personvagnar-aktiebolag/halmstad/bilar/2JYTC7MI5YCZW"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.rejmesbil.se/foretaget"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Upplands Bilforum",
+    "id": "upplands-bilforum",
+    "cat": "auto",
+    "scope": "Upplands Bilforum Holding AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget omsatte 588,6 mkr 2024. Ersättningsgranskning återstår.",
+      "Operating company revenue SEK 588.6m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/upplands-bilforum-ab/uppsala/bilar/2K1XHLLI5YCZW"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.upplandsbilforum.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Autowåx Bil",
+    "id": "autowax-bil",
+    "cat": "auto",
+    "scope": "Consensio Invest AB · Autowåx Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget omsatte 631,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company revenue SEK 631.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/autow%C3%A5x-bil-aktiebolag/karlstad/bilar/2K1FBZ0I5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Torvalla Bil",
+    "id": "torvalla-bil",
+    "cat": "auto",
+    "scope": "JTJ Holding AB · Torvalla Bil Haninge AB · Torvalla Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget omsatte 737,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company revenue SEK 737.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/torvalla-bil-ab/%C3%B6sterhaninge/bilar/2KH636LI5YCZW"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/torvalla%2Bbil%2Bab/5591725725"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "CHANGE Lingerie",
+    "id": "change-lingerie",
+    "cat": "fashion",
+    "scope": "Change of Scandinavia Holding A/S · Twilfit AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Twilfit AB hade 345 anställda. Ersättningsgranskning återstår.",
+      "Twilfit AB had 345 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/twilfit-ab/nacka/konfektion/2K24JUBI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/twilfit%2Bab/5566459763"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://twilfit.zendesk.com/hc/sv/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Twilfit · Twilfit by CHANGE Lingerie",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Twilfit",
+          "Twilfit by CHANGE Lingerie"
+        ],
+        "url": "https://twilfit.zendesk.com/hc/sv/"
+      }
+    ]
+  },
+  {
+    "name": "Acne Studios",
+    "id": "acne-studios",
+    "cat": "fashion",
+    "scope": "Acne Studios Holding AB · Acne Retail AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Acne Retail AB omsatte 155,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Acne Retail AB revenue SEK 155.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/acne-retail-ab/stockholm/konfektion/2K23WMRI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/acne%2Bretail%20ab/5566429683"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "aim'n",
+    "id": "aim-n",
+    "cat": "fashion",
+    "scope": "Aim Apparel AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Aim Apparel AB hade 72 anställda 2025. Ersättningsgranskning återstår.",
+      "Aim Apparel AB had 72 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/aim-apparel-ab/getinge/konfektion/2K3ZH4VI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://ehandel.com/aimn-official-annual-report-doubles-profit-and-explodes-cash-balance/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Axel Arigato",
+    "id": "axel-arigato",
+    "cat": "fashion",
+    "scope": "Axel Arigato Holding AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Axel Arigato AB hade 54 anställda 2025. Ersättningsgranskning återstår.",
+      "Axel Arigato AB had 54 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/axel-arigato-ab/g%C3%B6teborg/skor-detaljister/2K3YD6UI63IKK"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Care of Carl",
+    "id": "care-of-carl",
+    "cat": "fashion",
+    "scope": "Care of Carl Holding AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Care of Carl AB hade 65 anställda 2025. Ersättningsgranskning återstår.",
+      "Care of Carl AB had 65 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/care-of-carl-ab/bor%C3%A5s/konfektion/2K31OQ3I63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.careofcarl.se/sv/om-care-of-carl"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Chanel",
+    "id": "chanel",
+    "cat": "fashion",
+    "scope": "Chanel Ltd · Chanel Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Chanel Sweden AB hade 79 anställda 2025. Ersättningsgranskning återstår.",
+      "Chanel Sweden AB had 79 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/chanel-sweden-ab/stockholm/konfektion/2KG6WI4I63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/chanel%2Bsweden%20ab/5590084108"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "DK Company",
+    "id": "dk-company",
+    "cat": "fashion",
+    "scope": "Jens Paulsen Holding ApS · DK Company group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "DK Company Sweden AB hade 50 anställda 2024. Ersättningsgranskning återstår.",
+      "DK Company Sweden AB had 50 employees in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/dk-company-sweden-ab/nacka-strand/konfektion/2K0XIMYI63II4"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/dk%2Bcompany%20sweden%20ab/5564451994"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.ehandel.se/tvasiffrigt-tapp-for-danska-modekoncernen-i-sverige"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Part Two · B.young · Gestuz · Kaffe",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Part Two",
+          "B.young",
+          "Gestuz",
+          "Kaffe"
+        ],
+        "url": "https://www.ehandel.se/tvasiffrigt-tapp-for-danska-modekoncernen-i-sverige"
+      }
+    ]
+  },
+  {
+    "name": "Daniel Wellington",
+    "id": "daniel-wellington",
+    "cat": "fashion",
+    "scope": "JFT Holding AB · Daniel Wellington AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Daniel Wellington AB hade 70 anställda 2025. Ersättningsgranskning återstår.",
+      "Daniel Wellington AB had 70 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility and ownership evidence",
+        "url": "https://www.allabolag.se/foretag/daniel-wellington-ab/stockholm/klockor-ur/2K3HRKXI5YEZ0"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==='Hedin Mobility Group');r.alias=[r.alias,'Carstore'].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Carstore"],"url":"https://carstore.se/om-carstore/om-oss"}];}
