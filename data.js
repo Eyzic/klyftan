@@ -6313,3 +6313,46 @@ Object.assign(data.find(r=>r.id==='nobia'),{
     "source": "https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=75"
   }
 });
+
+// SCB coverage-first review: verified group ownership and Swedish retail activity.
+data.push({
+  "name": "Global Auto Holdings",
+  "id": "global-auto-holdings",
+  "cat": "auto",
+  "scope": "Global Auto Holdings Ltd. · Wismo Group",
+  "year": "—",
+  "type": "unknown",
+  "ratio": null,
+  "status": "review",
+  "note": [
+    "Wismo Group ingår i Global Auto Holdings och driver egna bilhandlare i Sverige. Ingen jämförbar koncernkvot verifierad; ersättningsgranskning återstår.",
+    "Wismo Group belongs to Global Auto Holdings and operates its own Swedish car dealerships. No comparable group ratio verified; remuneration review pending."
+  ],
+  "sources": [
+    {
+      "label": "Wismo Group · Swedish dealer network",
+      "url": "https://wismogroup.com/en/about-wismo/"
+    },
+    {
+      "label": "Global Auto Holdings · acquisition and ownership",
+      "url": "https://www.globalautoholdings.com/news/news-kw-bruun/"
+    }
+  ],
+  "history": [],
+  "comparable": false,
+  "historyNote": null,
+  "alias": "Wismo Group · J BIL",
+  "brandGroups": [
+    {
+      "label": [
+        "Koncernens verksamheter (urval)",
+        "Group businesses (selection)"
+      ],
+      "names": [
+        "Wismo Group",
+        "J BIL"
+      ],
+      "url": "https://wismogroup.com/en/home/"
+    }
+  ]
+});
