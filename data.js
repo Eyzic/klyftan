@@ -4684,3 +4684,35 @@ Object.assign(data.find(r=>r.id==='skechers'),{
     }
   ]
 });
+
+// Maintainer verified Skechers FY2024 using SEC EDGAR.
+Object.assign(data.find(r=>r.id==='skechers'),{
+  "type": "reported",
+  "ratio": 2155,
+  "status": "incomparable",
+  "ratingExcluded": true,
+  "note": [
+    "Historisk, bolagsredovisad global VD/mediankvot enligt amerikanska SEC-regler: 2 155:1 för 2024. VD 23 525 357 USD; medianperson 10 918 USD. Medianpersonen arbetade deltid i USA och urvalsanalysen från 2023 återanvändes. Skechers förvärvades av 3G Capital i september 2025; uppgiften avser tiden före förvärvet. Ingen färgklassning på grund av metodskillnader.",
+    "Historical company-reported global CEO-to-median ratio under US SEC rules: 2,155:1 for 2024. CEO USD 23,525,357; median employee USD 10,918. The median employee worked part-time in the US and the 2023 selection analysis was reused. 3G Capital acquired Skechers in September 2025; this disclosure predates the acquisition. No colour classification due to methodology differences."
+  ],
+  "history": [
+    {
+      "year": "2024",
+      "ratio": 2155
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "CEO Pay Ratio (printed p. 39)",
+    "method": "report-text",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065837/000095017025052070/skx-20250408.htm"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2024",
+    "ratio": 2155,
+    "source": "https://www.sec.gov/Archives/edgar/data/1065837/000095017025052070/skx-20250408.htm"
+  }
+});

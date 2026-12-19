@@ -112,3 +112,7 @@ The maintainer explicitly verified both [2025](https://annualreport2025.volkswag
 ## Somnigroup approval — 2026-12-19
 
 The maintainer explicitly verified [Somnigroup 2025 CEO pay ratio](https://www.sec.gov/Archives/edgar/data/1206264/000120626426000035/sgi-20260330.htm): 726:1, median employee identified October 1, 2025. Recorded without colour classification under SEC methodology; the company also reports an alternative 332:1 excluding a special one-time option award, not substituted for the official figure. Skechers direct [SEC filing](https://www.sec.gov/Archives/edgar/data/1065837/000095017025052070/skx-20250408.htm) added to facilitate verification, with no numerical approval yet. No SCB records included.
+
+## Skechers approval and SEC source preference — 2026-12-19
+
+The maintainer explicitly verified [Skechers FY2024 CEO Pay Ratio in the original SEC filing](https://www.sec.gov/Archives/edgar/data/1065837/000095017025052070/skx-20250408.htm): 2,155:1, CEO USD 23,525,357 and median employee USD 10,918. The median employee worked part-time in the US; the selection analysis from 2023 was reused. Historical pre-acquisition figure, displayed without colour classification. The FY2023 ratio remains outside the data history pending separate manual approval. The maintainer directed that SEC EDGAR be the preferred primary source for US-listed companies; CONTRIBUTING.md now records this practice. No SCB records included.
