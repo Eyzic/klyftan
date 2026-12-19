@@ -12092,3 +12092,524 @@ data.push(...[
 {const r=data.find(x=>x.name==="Flying Tiger Copenhagen");r.alias=[r.alias,...["TZ-shops South Sweden AB"]].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["TZ-shops South Sweden AB"],"url":"https://www.hitta.se/f%C3%B6retagsinformation/tz%2Bshops%2Bsouth%2Bsweden%2Bab/5567530539"}];}
 
 {const r=data.find(x=>x.name==='Ahlberg Bil');r.sources.push({"label":"Toyota Sydost legal parent (former name)","url":"https://www.hitta.se/f%C3%B6retagsinformation/bil%2Boch%2Bmotor%2Bi%2Bsydost%2Bab/5569999351"},{"label":"Autivex parent name change","url":"https://boolag.se/bolag/Johan%20Ahlberg%20Holding%20AB/5568195688/f3d9c7c9-4c4a-4612-9fd6-25652e0aa711"});}
+
+// Coverage-only additions — 2026-12-19.
+data.push(...[
+  {
+    "name": "Zinzino",
+    "id": "zinzino",
+    "cat": "health",
+    "scope": "Zinzino AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Zinzino Operations AB: 141 anställda 2025. Fristående distributörer är inte koncernanställda. Ersättningsgranskning återstår.",
+      "Zinzino Operations AB: 141 employees in 2025. Independent distributors are not group employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5566552658-Zinzino_Operations_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/zinzino-sverige-ab/v%C3%A4stra-fr%C3%B6lunda/livsmedel/2K24OJXI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.zinzino.com/site/is/en-gb/partnerweb"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Zinzino Operations · Zinzino Sverige",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Zinzino Operations",
+          "Zinzino Sverige"
+        ],
+        "url": "https://www.ratsit.se/5566552658-Zinzino_Operations_AB"
+      }
+    ]
+  },
+  {
+    "name": "Vacker",
+    "id": "vacker",
+    "cat": "beauty",
+    "scope": "Agapimo AB · Vacker Moder AB · Vacker Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Vacker Sverige AB hade 156 anställda och omsatte 142,8 mkr 2025. Butiker säljer hårvårdsprodukter och erbjuder salongstjänster. Ersättningsgranskning återstår.",
+      "Vacker Sverige AB had 156 employees and SEK 142.8m revenue in 2025. Shops sell hair care products and offer salon services. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/vacker%2Bsverige%2Bab/5568065857"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/vacker-sverige-ab/helsingborg/kosmetik-parfym-och-fris%C3%B6rartiklar/2K32Z41I63IIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://vacker.se/pages/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stalands Möbler",
+    "id": "stalands-mobler",
+    "cat": "home",
+    "scope": "Formannen AB · AB Stalands Möbler",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "104 anställda 2025. Medlem i Svenska Hem; ingen ägarrelation till övriga medlemsbutiker antas. Ersättningsgranskning återstår.",
+      "104 employees in 2025. Member of Svenska Hem; no ownership of other member stores inferred. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ab%2Bstalands%2Bm%C3%B6bler/5562448356"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://stalands.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Klädkällaren",
+    "id": "kladkallaren",
+    "cat": "fashion",
+    "scope": "Lindberg Blohm Holding AB · AB Klädkällaren i Göteborg",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget redovisade cirka 156,4 mkr i omsättning enligt senast tillgängliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Operating company reported approximately SEK 156.4m revenue in the latest available public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/aktiebolag%2Bkl%C3%A4dk%C3%A4llaren%20i%20g%C3%B6teborg/5564056249"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Gudrun Sjödén",
+    "id": "gudrun-sjoden",
+    "cat": "fashion",
+    "scope": "Gudrun Sjoden Group AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Gudrun Sjödén Sverige AB omsatte 280,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Gudrun Sjödén Sverige AB reported SEK 280.8m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5561938233-Gudrun_Sjoden_Sverige_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5561938233-Gudrun_Sjoden_Sverige_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.gudrunsjoden.com/sv-se/kundservice/om-foretaget"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "AudioNord Group",
+    "id": "audionord-group",
+    "cat": "electronics",
+    "scope": "AudioNord Group · Hi-Fi Klubben Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hi-Fi Klubben Sverige AB hade 56 anställda 2025. Ersättningsgranskning återstår.",
+      "Hi-Fi Klubben Sverige AB had 56 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/hi-fi-klubben-sverige-ab-ntdhiicq"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://elek-data.dk/artikel/branche-og-teknologi/hifi-klubben-god-lyd-er-tilbage-i-stuerne"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Hi-Fi Klubben · Nordic Hi-Fi",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Hi-Fi Klubben",
+          "Nordic Hi-Fi"
+        ],
+        "url": "https://elek-data.dk/artikel/branche-og-teknologi/hifi-klubben-god-lyd-er-tilbage-i-stuerne"
+      }
+    ]
+  },
+  {
+    "name": "John Henric",
+    "id": "john-henric",
+    "cat": "fashion",
+    "scope": "JH Holding AB · John Henric AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget hade 51 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Operating company had 51 employees according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/john-henric-ab/malm%C3%B6/konfektion/2K2UZCTI63II4"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jordanes",
+    "id": "jordanes",
+    "cat": "health",
+    "scope": "Jordanes Invest · The Feelgood Company · MMSports AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "MMSports AB hade 84 anställda 2024. The Feelgood Company förvärvade bolaget 2025. Ersättningsgranskning återstår.",
+      "MMSports AB had 84 employees in 2024. The Feelgood Company acquired the business in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5568410343-MMSports_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://capman.com/articles/capman-buyout-exits-mm-sports-to-the-feelgood-company/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://ehandel.com/mm-sports-management-on-the-turnaround-stronger-purchasing-power-and-nordic-expansion/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "MM Sports · The Feelgood Company",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "MM Sports",
+          "The Feelgood Company"
+        ],
+        "url": "https://ehandel.com/mm-sports-management-on-the-turnaround-stronger-purchasing-power-and-nordic-expansion/"
+      }
+    ]
+  },
+  {
+    "name": "Mini Rodini",
+    "id": "mini-rodini",
+    "cat": "fashion",
+    "scope": "Mini Rodini AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har 55 anställda enligt aktuella bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Operating company has 55 employees according to current public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mini-rodini-ab/stockholm/konfektion/2K2X8EJI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567797963-Mini_Rodini_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bubbleroom",
+    "id": "bubbleroom",
+    "cat": "fashion",
+    "scope": "New Bubbleroom Sweden AB (publ)",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "67 anställda och 426,4 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "67 employees and SEK 426.4m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/new-bubbleroom-sweden-ab/bor%C3%A5s/konfektion/2K2G432I63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566999214-New_Bubbleroom_Sweden_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Partyking",
+    "id": "partyking",
+    "cat": "other",
+    "scope": "Fight Boredom AB · Partyking AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "73 anställda och 284,4 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "73 employees and SEK 284.4m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/partyking-ab/g%C3%A4vle/detaljhandel-annat/2K2JWZAI63ILV"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Egmont LivingNordic",
+    "id": "egmont-livingnordic",
+    "cat": "home",
+    "scope": "Egmont · Story House Egmont · LivingNordic retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Royal Design Group AB har 97 anställda enligt aktuella bolagsuppgifter. Egmont LivingNordic omfattar fyra nordiska e-handelsverksamheter. Ersättningsgranskning återstår.",
+      "Royal Design Group AB has 97 employees according to current public company records. Egmont LivingNordic encompasses four Nordic online retail businesses. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/royal-design-group-ab/nybro/m%C3%B6bler-inredning-k%C3%B6k-och-belysningsutrustning/2K1OYMII63IJH"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.mynewsdesk.com/se/egmont-publishing/pressreleases/egmont-livingnordic-lanserar-ny-koncernorganisation-och-etablerar-huvudkontor-foer-royal-design-i-goeteborg-3426674"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Royal Design · Rum21 · Bagaren och Kocken · AndLight",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Royal Design",
+          "Rum21",
+          "Bagaren och Kocken",
+          "AndLight"
+        ],
+        "url": "https://www.mynewsdesk.com/se/egmont-publishing/pressreleases/egmont-livingnordic-lanserar-ny-koncernorganisation-och-etablerar-huvudkontor-foer-royal-design-i-goeteborg-3426674"
+      }
+    ]
+  },
+  {
+    "name": "C Malmborg",
+    "id": "c-malmborg",
+    "cat": "food",
+    "scope": "C Malmborg AB · independent grocery retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "70 anställda och 367,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "70 employees and SEK 367.0m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/c-malmborg-ab/limhamn/butikshandel/2K2PWW5I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567456453-C_Malmborg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Gullex Livs",
+    "id": "gullex-livs",
+    "cat": "food",
+    "scope": "Corinne Holding AB · Gullex Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "52 anställda 2025. Ersättningsgranskning återstår.",
+      "52 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5566700364-Gullex_Livs_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566700364-Gullex_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kurvans Matmarknad",
+    "id": "kurvans-matmarknad",
+    "cat": "food",
+    "scope": "Kurvans Matmarknad AB · independent grocery retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "67 anställda och 475,4 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "67 employees and SEK 475.4m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kurvans-matmarknad-ab/kungens-kurva/livsmedel/2K1RHJFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.boolag.se/bolag/Kurvans%20Matmarknad%20AB/5565850251/ac13ec4d-44bc-42e9-b4b4-bb223853dd97"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lars Andersson i Fokus",
+    "id": "lars-andersson-i-fokus",
+    "cat": "food",
+    "scope": "Lund i Fokus AB · Lars Andersson i Fokus AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "73 anställda och 365,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "73 employees and SEK 365.0m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lars-andersson-i-fokus-aktiebolag/lund/livsmedel/2JZA93NI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Livsmakarna",
+    "id": "livsmakarna",
+    "cat": "food",
+    "scope": "Fridica AB · Livsmakarna AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "56 anställda och 418,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "56 employees and SEK 418.9m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/livsmakarna-ab/liding%C3%B6/livsmedel/2K34RL0I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==='Adlibris');r.alias=[r.alias,'Pocket Shop'].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Pocket Shop"],"url":"https://www.adlibris.com/sv/pressmeddelanden/adlibris-forvarvar-pocket-shop-starker-narvaro-i-fysiska-butiker"}];}
+
+{const r=data.find(x=>x.name==='Vicmand');if(r.type!=='unknown'||r.ratio!==null)throw Error('Vicmand ratio');r.scope='Vicinity Invest AB · Hajtum AB · grocery operations';r.alias=[r.alias,'Vicmand','Magnus Andersson Livsmedel'].filter(Boolean).join(' · ');r.sources.push({"label":"Common parent of Vicmand","url":"https://www.hitta.se/f%C3%B6retagsinformation/vicmand%2Bab/5564949880"},{"label":"Magnus Andersson Livsmedel ownership and size","url":"https://www.hitta.se/f%C3%B6retagsinformation/magnus%2Bandersson%2Blivsmedel%2Baktiebolag/5560847344"});r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Vicmand","Magnus Andersson Livsmedel"],"url":"https://www.hitta.se/f%C3%B6retagsinformation/magnus%2Bandersson%2Blivsmedel%2Baktiebolag/5560847344"}];r.note=['Vicmand AB och Magnus Andersson Livsmedel AB har gemensamt moderbolag Hajtum AB, inom Vicinity Invest AB. Ersättningsgranskning återstår.','Vicmand AB and Magnus Andersson Livsmedel AB share parent Hajtum AB, within Vicinity Invest AB. Remuneration review pending.'];}
