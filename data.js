@@ -6796,3 +6796,327 @@ Object.assign(data.find(r=>r.id==="forenade-bil-gruppen"),{
     "Förenade Bil Aktiebolaget i Malmö reported SEK 1,737.2 million turnover and 160 employees in 2025. Public company records name GIPEJO Förvaltnings AB as its parent. Full group boundary and remuneration review remain pending."
   ]
 });
+
+// Coverage-only additions; no remuneration figures.
+data.push(...[
+  {
+    "name": "ICA Maxi Grafiska vägen",
+    "id": "ica-maxi-grafiska-vagen",
+    "cat": "food",
+    "scope": "CHPH Livs AB · retail group",
+    "alias": "Grafiska Vägen Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Grafiska Vägen Livs AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Grafiska Vägen Livs AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/grafiska-v%C3%A4gen-livs-aktiebolag/g%C3%B6teborg/livsmedel/2JZVUMBI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Hälla",
+    "id": "ica-maxi-halla",
+    "cat": "food",
+    "scope": "Morviken Förvaltning AB · retail group",
+    "alias": "Hälla Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Hälla Stormarknad AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Hälla Stormarknad AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/h%C3%A4lla-stormarknad-aktiebolag/v%C3%A4ster%C3%A5s/livsmedel/2K1UXFQI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Högsbo",
+    "id": "ica-maxi-hogsbo",
+    "cat": "food",
+    "scope": "Högsbo Matmarknad AB · retail group",
+    "alias": "Högsbo Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Högsbo Stormarknad AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Högsbo Stormarknad AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/h%C3%B6gsbo-stormarknad-ab/v%C3%A4stra-fr%C3%B6lunda/livsmedel/2K2D3V8I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Jönköping",
+    "id": "ica-maxi-jonkoping",
+    "cat": "food",
+    "scope": "Enebro Sverige AB · retail group",
+    "alias": "Jönköpings Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Jönköpings Stormarknad AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Jönköpings Stormarknad AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/j%C3%B6nk%C3%B6pings-stormarknad-ab/j%C3%B6nk%C3%B6ping/livsmedel/2K1XKT4I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Häggvik",
+    "id": "ica-maxi-haggvik",
+    "cat": "food",
+    "scope": "Angel Fall AB · retail group",
+    "alias": "Storbutiken i Häggvik AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Storbutiken i Häggvik AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Storbutiken i Häggvik AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-h%C3%A4ggvik-ab/sollentuna/livsmedel/2K2BQ5OI5YFWD"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.ratsit.se/5566794540-Storbutiken_i_Haggvik_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Söderbyleden Stormarknad",
+    "id": "soderbyleden-stormarknad",
+    "cat": "food",
+    "scope": "GA Förvaltning i Söderby AB · retail group",
+    "alias": "Söderbyleden Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Söderbyleden Stormarknad AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Söderbyleden Stormarknad AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/s%C3%B6derbyleden-stormarknad-ab/s%C3%B6derby/livsmedel-tillverkning/2JYV6SXI63IIO"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.ratsit.se/5560984113-Soderbyleden_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Tornby Stormarknad",
+    "id": "tornby-stormarknad",
+    "cat": "food",
+    "scope": "Lundvalls Livs AB · retail group",
+    "alias": "Tornby Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Tornby Stormarknad AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Tornby Stormarknad AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/tornby-stormarknad-ab/link%C3%B6ping/livsmedel/2K1VZ3ZI5YFWD"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.ratsit.se/5566059647-Tornby_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Alingsås Stormarknad",
+    "id": "alingsas-stormarknad",
+    "cat": "food",
+    "scope": "Nolgården Förvaltning AB · retail group",
+    "alias": "Alingsås Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Alingsås Stormarknad AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Alingsås Stormarknad AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/alings%C3%A5s-stormarknad-ab/alings%C3%A5s/livsmedel/2K3R1E7I5YFWD"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.ratsit.se/5569188559-Alingsas_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Borås Stormarknad",
+    "id": "boras-stormarknad",
+    "cat": "food",
+    "scope": "Borås Livs AB · retail group",
+    "alias": "Borås Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Borås Stormarknad AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Borås Stormarknad AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/bor%C3%A5s-stormarknad-ab/bor%C3%A5s/livsmedel/2K2MGIHI5YFWD"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.ratsit.se/5567295257-Boras_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Chroma Livs",
+    "id": "chroma-livs",
+    "cat": "food",
+    "scope": "Valernico AB · retail group",
+    "alias": "Chroma Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Chroma Livs AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Chroma Livs AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/chroma-livs-ab/%C3%B6rebro/livsmedel/2K1SGSEI5YFWD"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.ratsit.se/5565895934-Chroma_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "City Sparköp",
+    "id": "city-sparkop",
+    "cat": "food",
+    "scope": "Knapen AB · retail group",
+    "alias": "City Sparköp Knalleland AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom City Sparköp Knalleland AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through City Sparköp Knalleland AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/city-spark%C3%B6p-knalleland-ab/bor%C3%A5s/livsmedel/2JZ2K5XI5YFWD"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/city%2Bspark%C3%B6p%2Bknalleland%2Bab/5561328021"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Carlssons Livs i Helsingborg",
+    "id": "carlssons-livs-helsingborg",
+    "cat": "food",
+    "scope": "J & C Holding AB · retail group",
+    "alias": "Carlssons Livs i Helsingborg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Detaljhandel genom Carlssons Livs i Helsingborg AB. Offentliga bolagsuppgifter bekräftar storlekskrav och koncerntillhörighet. Ersättningsgranskning återstår.",
+      "Retail operations through Carlssons Livs i Helsingborg AB. Public company records support size eligibility and group ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company records · retail, size and ownership",
+        "url": "https://www.allabolag.se/foretag/carlssons-livs-i-helsingborg-ab/helsingborg/livsmedel/2K3P67ZI5YFWD"
+      },
+      {
+        "label": "Public company records · parent",
+        "url": "https://www.ratsit.se/5569101503-Carlssons_Livs_i_Helsingborg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
