@@ -5020,3 +5020,51 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Maintainer verified Electrolux; Tesla presentation pending methodology decision.
+Object.assign(data.find(r=>r.id==='electrolux'),{
+  "type": "reported",
+  "ratio": 98,
+  "ratingExcluded": true,
+  "status": "incomparable",
+  "note": [
+    "Bolagsredovisad koncernkvot enligt S1-16: 98:1 för 2025. Avtalsenlig årlig bruttogrundlön och rörlig ersättning vid måluppfyllelse används för både täljare och nämnare; uppgifter hämtas den 1 oktober. Pension, sjukvårdsförmåner, invaliditetsförmåner och tjänstebilar ingår inte. Måttet avser därmed inte nödvändigtvis utbetald totalersättning. Ingen färgklassning på grund av avgränsad ersättningsdefinition.",
+    "Company-reported group ratio under S1-16: 98:1 for 2025. Annual contractual gross base pay and variable pay at target are used for both numerator and denominator; data extracted October 1. Pension, medical benefits, disability benefits and company cars are excluded. The measure therefore does not necessarily reflect actual total remuneration paid. No colour classification due to the restricted compensation definition."
+  ],
+  "sources": [
+    {
+      "label": "Annual report 2025 · total remuneration ratio, p. 116",
+      "url": "https://www.electroluxgroup.com/wp-content/uploads/sites/2/2026/02/Annual-Report-2025.pdf#page=116"
+    },
+    {
+      "label": "Electrolux · Swedish webshop terms",
+      "url": "https://www.electrolux.se/local/shop-terms-and-conditions/"
+    }
+  ],
+  "history": [
+    {
+      "year": "2025",
+      "ratio": 98
+    }
+  ],
+  "comparable": false,
+  "historyNote": null,
+  "review": {
+    "date": "2026-12-19",
+    "page": "116",
+    "method": "report-text",
+    "url": "https://www.electroluxgroup.com/wp-content/uploads/sites/2/2026/02/Annual-Report-2025.pdf#page=116"
+  },
+  "manualReview": {
+    "date": "2026-12-19",
+    "period": "2025",
+    "ratio": 98,
+    "source": "https://www.electroluxgroup.com/wp-content/uploads/sites/2/2026/02/Annual-Report-2025.pdf#page=116"
+  }
+});
+Object.assign(data.find(r=>r.id==='tesla'),{
+  "note": [
+    "SEC:s rapporterade kvot omfattar redovisade värden för villkorade aktieprogram, inklusive en tilldelning som senare förverkades. Bolaget redovisar också ett alternativ baserat på VD:s realiserade ersättning, vilket inte är samma mått. Ingen numerisk huvudkvot eller färgklassning i avvaktan på metodbeslut.",
+    "The reported SEC ratio includes accounting values for conditional equity awards, including an award subsequently forfeited. The company also gives an alternative based on realized CEO compensation, which is not the same measure. No primary numerical ratio or colour classification pending a methodology decision."
+  ]
+});

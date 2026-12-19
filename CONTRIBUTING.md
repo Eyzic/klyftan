@@ -9,6 +9,7 @@ Rapportera en rättelse eller ny uppgift via [klyftan.nu](https://klyftan.nu/cor
 - För amerikanska börsbolag, prioritera originalinlämningen i [SEC EDGAR](https://www.sec.gov/edgar/search/), normalt den definitiva fullmaktsredogörelsen (DEF 14A), avsnittet CEO Pay Ratio. Länka direkt till inlämningen på sec.gov. Kontrollera räkenskapsår, beräkningsmetod, personalomfattning och eventuella undantag. Om en nyare inlämning saknas efter avnotering eller ägarbyte, märk uppgiften som historisk. Bolagets investerarsida kan användas som kompletterande källa.
 - Kontrollera siffra, period, enhet, personalomfattning och ersättningsdefinition.
 - Kontrollera att täljare och nämnare har jämförbara ersättningskomponenter.
+- Skilj på redovisad, målsatt och realiserad ersättning, inklusive tilldelningsvärden och senare förverkade aktieprogram. Dokumentera heltids-/helårsjustering, personalomfattning och väsentliga undantag. Ersätt inte en rapporterad kvot med ett alternativt realiserat VD-mått.
 - Redovisa metodskillnader, osäkerhet och förändringar i beräkningsunderlaget.
 - Ange rapporttitel, sida, källänk och faktiskt kontrolldatum.
 - Källbelägg även ägarrelationer och varumärken.

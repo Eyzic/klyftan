@@ -23,6 +23,7 @@ Klyftan utgår från bolagens redovisade kvot mellan den högst betalda personen
 - Saknade uppgifter ger ingen färgklassning.
 - Koncernkvoter tillskrivs inte enskilda handlare.
 - Skillnader i rapporteringsmetod redovisas.
+- Redovisad totalersättning är inte samma sak som utbetald eller realiserad ersättning. Den kan omfatta redovisade värden för aktier, optioner och andra långsiktiga incitament. Alternativa mått på realiserad ersättning ersätter inte den rapporterade kvoten.
 
 Värderingsskalan är Klyftans eget ställningstagande och avser ersättningsklyftor, inte företagens etik i sin helhet.
 
