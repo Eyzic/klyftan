@@ -2133,5 +2133,169 @@
         "url": "https://www.hitta.se/f%C3%B6retagsinformation/5560505082"
       }
     ]
+  },
+  {
+    "name": "Tesla",
+    "scope": "Tesla, Inc. · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "SEC · 2026 definitive proxy, 2025 Pay Ratio Disclosure, p. 60",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm"
+      },
+      {
+        "label": "Tesla · direct Swedish consumer sales",
+        "url": "https://www.tesla.com/sv_se/support/ordering-new-vehicle"
+      }
+    ]
+  },
+  {
+    "name": "Electrolux",
+    "scope": "AB Electrolux · global manufacturing and retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · total remuneration ratio, p. 116",
+        "url": "https://www.electroluxgroup.com/wp-content/uploads/sites/2/2026/02/Annual-Report-2025-1.pdf#page=116"
+      },
+      {
+        "label": "Electrolux · Swedish webshop terms",
+        "url": "https://www.electrolux.se/local/shop-terms-and-conditions/"
+      }
+    ]
+  },
+  {
+    "name": "EssilorLuxottica",
+    "scope": "EssilorLuxottica SA · global group",
+    "year": "2025",
+    "status": "incomparable",
+    "sources": [
+      {
+        "label": "2025 Sustainability Report · total remuneration ratio, printed p. 79",
+        "url": "https://www.essilorluxottica.com/api/getCapContent/?download=false&id=287842#page=81"
+      },
+      {
+        "label": "Synoptik · ownership and Smarteyes",
+        "url": "https://www.synoptik.se/om-synoptik/vad-vill-synoptik"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.synoptik.se/om-synoptik/vad-vill-synoptik"
+      }
+    ]
+  },
+  {
+    "name": "DCC Energy",
+    "scope": "DCC plc / DCC Energy · international group",
+    "year": "2025/26",
+    "status": "incomparable",
+    "sources": [
+      {
+        "label": "Annual report 2026 · pay ratios, printed p. 119",
+        "url": "https://www.dccenergy.com/~/media/Files/D/Dcc-Corp-v3/documents/investors/annual-and-sustainability-reports/2026/annual-report-2026.pdf#page=121"
+      },
+      {
+        "label": "Qstar · DCC ownership and consumer retail",
+        "url": "https://qstar.se/om-oss/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://qstar.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Riddermark Bil",
+    "scope": "Riddermark Bil AB · Swedish automotive retail",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Riddermark · sustainability",
+        "url": "https://www.riddermarkbil.se/hallbar-verksamhet/"
+      },
+      {
+        "label": "Riddermark · direct consumer sales",
+        "url": "https://www.riddermarkbil.se/om-oss/"
+      },
+      {
+        "label": "2025 financial accounts lead",
+        "url": "https://www.allabolag.se/foretag/riddermark-bil-ab/bromma/bilar/2K2R0FHI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Fazer Group",
+    "scope": "Oy Karl Fazer Ab · manufacturing and retail group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Fazer · annual reports and financial statements",
+        "url": "https://www.fazergroup.com/financials/annual-reports-and-financial-statements/"
+      },
+      {
+        "label": "Fazer · Gateau retail operations",
+        "url": "https://www.fazergroup.com/about-us/business-areas/fazer-confectionery/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.fazergroup.com/about-us/business-areas/fazer-confectionery/"
+      }
+    ]
+  },
+  {
+    "name": "Coop Östra",
+    "scope": "Coop Östra · regional consumer cooperative group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Coop Östra · annual reports and cooperative scope",
+        "url": "https://coopostra.se/om-oss/"
+      },
+      {
+        "label": "Coop Syd merger, 1 May 2026",
+        "url": "https://coopostra.se/valkommen/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://coopostra.se/valkommen/"
+      }
+    ]
+  },
+  {
+    "name": "Coop Väst",
+    "scope": "Coop Väst ekonomisk förening · regional cooperative group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Coop Väst · annual reports",
+        "url": "https://www.coop.se/Globala-sidor/OmKF/Konsumentforeningar/Coop-Vast/Om-Coop-Vast/Verksamhetsberattelse--stadgar/"
+      },
+      {
+        "label": "Annual report 2025",
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsredovisning-2025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Coop Mitt",
+    "scope": "Coop Mitt · regional consumer cooperative group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Coop Mitt · annual report 2025",
+        "url": "https://www.coop.se/Globala-sidor/OmKF/Konsumentforeningar/coop-mitt/start/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://www.coop.se/contentassets/462d8eb3b5a04f4791ef8ce8a5cf49ea/arsrapport-2025...pdf"
+      }
+    ]
   }
 ]

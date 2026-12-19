@@ -4716,3 +4716,307 @@ Object.assign(data.find(r=>r.id==='skechers'),{
     "source": "https://www.sec.gov/Archives/edgar/data/1065837/000095017025052070/skx-20250408.htm"
   }
 });
+
+// Nine further large Swedish-market retailers; no unapproved ratios.
+data.push(...[
+  {
+    "name": "Tesla",
+    "id": "tesla",
+    "cat": "auto",
+    "scope": "Tesla, Inc. · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Global VD/mediankvot enligt SEC-regler redovisas i proxyrapporten 2026, s. 60. Ersättningen omfattar redovisningsvärden för villkorade aktieprogram, inte realiserad ersättning. Manuell kontroll återstår; ingen färgklassning.",
+      "Global CEO-to-median ratio under SEC rules is disclosed in the 2026 proxy, p. 60. Compensation includes accounting valuations of conditional equity awards, not realized pay. Human verification pending; no colour classification."
+    ],
+    "sources": [
+      {
+        "label": "SEC · 2026 definitive proxy, 2025 Pay Ratio Disclosure, p. 60",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm"
+      },
+      {
+        "label": "Tesla · direct Swedish consumer sales",
+        "url": "https://www.tesla.com/sv_se/support/ordering-new-vehicle"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Electrolux",
+    "id": "electrolux",
+    "cat": "electronics",
+    "scope": "AB Electrolux · global manufacturing and retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "S1-16 redovisas på s. 116 i årsrapporten. Måttet omfattar avtalsenlig grundlön och rörlig ersättning vid måluppfyllelse, men inte bland annat pensioner och andra förmåner. Manuell kontroll återstår; ingen färgklassning.",
+      "S1-16 is disclosed on p. 116 of the annual report. The metric includes contractual base pay and variable pay at target, excluding pensions and other benefits among other items. Human verification pending; no colour classification."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · total remuneration ratio, p. 116",
+        "url": "https://www.electroluxgroup.com/wp-content/uploads/sites/2/2026/02/Annual-Report-2025-1.pdf#page=116"
+      },
+      {
+        "label": "Electrolux · Swedish webshop terms",
+        "url": "https://www.electrolux.se/local/shop-terms-and-conditions/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "EssilorLuxottica",
+    "id": "essilorluxottica",
+    "cat": "health",
+    "scope": "EssilorLuxottica SA · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "incomparable",
+    "note": [
+      "Koncernens hållbarhetsrapport anger uttryckligen att ersättningskvoten beräknas för fransk personal enligt AFEP/MEDEF. Ingen jämförbar koncernövergripande mediankvot verifierad. Synoptik och Smarteyes ingår i koncernen.",
+      "The sustainability report explicitly states that its remuneration ratio uses French employee scope under AFEP/MEDEF. No comparable group-wide median ratio verified. Synoptik and Smarteyes are part of the group."
+    ],
+    "sources": [
+      {
+        "label": "2025 Sustainability Report · total remuneration ratio, printed p. 79",
+        "url": "https://www.essilorluxottica.com/api/getCapContent/?download=false&id=287842#page=81"
+      },
+      {
+        "label": "Synoptik · ownership and Smarteyes",
+        "url": "https://www.synoptik.se/om-synoptik/vad-vill-synoptik"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Synoptik · Smarteyes",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Synoptik",
+          "Smarteyes"
+        ],
+        "url": "https://www.synoptik.se/om-synoptik/vad-vill-synoptik"
+      }
+    ]
+  },
+  {
+    "name": "DCC Energy",
+    "id": "dcc-energy",
+    "cat": "auto",
+    "scope": "DCC plc / DCC Energy · international group",
+    "year": "2025/26",
+    "type": "unknown",
+    "ratio": null,
+    "status": "incomparable",
+    "note": [
+      "Qstar ingår i DCC. Årsrapporten redovisar en VD/mediankvot för brittiska anställda och en genomsnittsbaserad koncernkvot. Ingen jämförbar koncernmediankvot verifierad.",
+      "Qstar belongs to DCC. Its annual report discloses a CEO-to-median ratio for UK employees and a group mean-based ratio. No comparable group median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2026 · pay ratios, printed p. 119",
+        "url": "https://www.dccenergy.com/~/media/Files/D/Dcc-Corp-v3/documents/investors/annual-and-sustainability-reports/2026/annual-report-2026.pdf#page=121"
+      },
+      {
+        "label": "Qstar · DCC ownership and consumer retail",
+        "url": "https://qstar.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Qstar",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Qstar"
+        ],
+        "url": "https://qstar.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Riddermark Bil",
+    "id": "riddermark-bil",
+    "cat": "auto",
+    "scope": "Riddermark Bil AB · Swedish automotive retail",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Svensk handel med begagnade bilar. Årsredovisning och hållbarhetsinformation lokaliserade, men ingen jämförbar mediankvot verifierad. Fullständig rapportkontroll återstår.",
+      "Swedish used-car retail. Annual accounts and sustainability information located, but no comparable median ratio verified. Full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Riddermark · sustainability",
+        "url": "https://www.riddermarkbil.se/hallbar-verksamhet/"
+      },
+      {
+        "label": "Riddermark · direct consumer sales",
+        "url": "https://www.riddermarkbil.se/om-oss/"
+      },
+      {
+        "label": "2025 financial accounts lead",
+        "url": "https://www.allabolag.se/foretag/riddermark-bil-ab/bromma/bilar/2K2R0FHI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Fazer Group",
+    "id": "fazer-group",
+    "cat": "food",
+    "scope": "Oy Karl Fazer Ab · manufacturing and retail group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen bedriver direkt konsumenthandel i Sverige genom Gateau. Årsrapport 2025 lokaliserad men fullständig PDF kunde inte läsas i denna granskning. Ingen jämförbar mediankvot verifierad.",
+      "The group conducts Swedish direct consumer retail through Gateau. The 2025 annual report was located, but the complete PDF could not be accessed in this review. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Fazer · annual reports and financial statements",
+        "url": "https://www.fazergroup.com/financials/annual-reports-and-financial-statements/"
+      },
+      {
+        "label": "Fazer · Gateau retail operations",
+        "url": "https://www.fazergroup.com/about-us/business-areas/fazer-confectionery/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Gateau",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Gateau"
+        ],
+        "url": "https://www.fazergroup.com/about-us/business-areas/fazer-confectionery/"
+      }
+    ]
+  },
+  {
+    "name": "Coop Östra",
+    "id": "coop-ostra",
+    "cat": "food",
+    "scope": "Coop Östra · regional consumer cooperative group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Separat konsumentförening och arbetsgivarkoncern inom Coop. Coop Syd införlivades den 1 maj 2026, efter rapportperioden. Årsrapport 2025 lokaliserad men PDF kunde inte läsas i denna granskning. Ingen jämförbar mediankvot verifierad.",
+      "Separate consumer cooperative and employer group within Coop. Coop Syd merged into Coop Östra on 1 May 2026, after the reporting period. The 2025 annual report was located but PDF could not be accessed in this review. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Coop Östra · annual reports and cooperative scope",
+        "url": "https://coopostra.se/om-oss/"
+      },
+      {
+        "label": "Coop Syd merger, 1 May 2026",
+        "url": "https://coopostra.se/valkommen/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Coop Syd",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Coop Syd"
+        ],
+        "url": "https://coopostra.se/valkommen/"
+      }
+    ]
+  },
+  {
+    "name": "Coop Väst",
+    "id": "coop-vast",
+    "cat": "food",
+    "scope": "Coop Väst ekonomisk förening · regional cooperative group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Separat konsumentförening och arbetsgivarkoncern inom Coop. Årsredovisning 2025 lokaliserad. Ingen jämförbar mediankvot verifierad; fullständig rapportkontroll återstår.",
+      "Separate consumer cooperative and employer group within Coop. The 2025 annual accounts were located. No comparable median ratio verified; full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Coop Väst · annual reports",
+        "url": "https://www.coop.se/Globala-sidor/OmKF/Konsumentforeningar/Coop-Vast/Om-Coop-Vast/Verksamhetsberattelse--stadgar/"
+      },
+      {
+        "label": "Annual report 2025",
+        "url": "https://www.coop.se/contentassets/ce5f3d2799e74b7d8f6aae19345aace5/coop-vast-arsredovisning-2025.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Coop Mitt",
+    "id": "coop-mitt",
+    "cat": "food",
+    "scope": "Coop Mitt · regional consumer cooperative group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Separat konsumentförening och arbetsgivarkoncern inom Coop. Årsrapport 2025 lokaliserad. Ingen jämförbar mediankvot verifierad; fullständig rapportkontroll återstår.",
+      "Separate consumer cooperative and employer group within Coop. The 2025 annual report was located. No comparable median ratio verified; full report review pending."
+    ],
+    "sources": [
+      {
+        "label": "Coop Mitt · annual report 2025",
+        "url": "https://www.coop.se/Globala-sidor/OmKF/Konsumentforeningar/coop-mitt/start/"
+      },
+      {
+        "label": "Annual report 2025 (PDF)",
+        "url": "https://www.coop.se/contentassets/462d8eb3b5a04f4791ef8ce8a5cf49ea/arsrapport-2025...pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
