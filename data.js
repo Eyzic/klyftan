@@ -9498,3 +9498,872 @@ data.push(...[
     ]
   }
 ]);
+
+// Coverage-only registrations — 2026-12-19.
+data.push(...[
+  {
+    "name": "Storbutiken i Liljeholmen",
+    "id": "storbutiken-i-liljeholmen",
+    "cat": "food",
+    "scope": "Scheibler Aktiebolag · Storbutiken i Liljeholmen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-liljeholmen-ab/stockholm/livsmedel/2K2TPAQI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stormarknaden i Norrköping",
+    "id": "stormarknaden-i-norrkoping",
+    "cat": "food",
+    "scope": "Odin Andersson En God idé AB · Stormarknaden i Norrköping AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-norrk%C3%B6ping-ab/norrk%C3%B6ping/livsmedel/2KIJ7X7I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stormarknaden på Tybble",
+    "id": "stormarknaden-pa-tybble",
+    "cat": "food",
+    "scope": "ZANDIA AB · Stormarknaden på Tybble AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-p%C3%A5-tybble-ab/%C3%B6rebro/livsmedel/2K3T48PI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Torslanda Stormarknad",
+    "id": "torslanda-stormarknad",
+    "cat": "food",
+    "scope": "Stika AB · Torslanda Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/torslanda-stormarknad-ab/torslanda/livsmedel/2JZE4GTI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Traktören i Umeå",
+    "id": "traktoren-i-umea",
+    "cat": "food",
+    "scope": "Liac Invest AB · Traktören i Umeå AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/trakt%C3%B6ren-i-ume%C3%A5-ab/ume%C3%A5/livsmedel/2JYU2MUI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Toftanäs Stormarknad",
+    "id": "toftanas-stormarknad",
+    "cat": "food",
+    "scope": "Havefun Toftanäs AB · Toftanäs Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/toftan%C3%A4s-stormarknad-ab/malm%C3%B6/butikshandel/2K2D3WKI63ILL"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vicmand",
+    "id": "vicmand",
+    "cat": "food",
+    "scope": "Hajtum AB · Vicmand AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vicmand-aktiebolag/varberg/livsmedel/2K186T4I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Växjö Stormarknad",
+    "id": "vaxjo-stormarknad",
+    "cat": "food",
+    "scope": "Alpgatans Förvaltning AB · Växjö Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4xj%C3%B6-stormarknad-ab/v%C3%A4xj%C3%B6/detaljhandel/2K0NF4UI63ILU"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Västerviks Stormarknad",
+    "id": "vasterviks-stormarknad",
+    "cat": "food",
+    "scope": "Fast Walk Förvaltning AB · Västerviks Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4sterviks-stormarknad-ab/v%C3%A4stervik/livsmedel/2K34RKKI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Västra Varvsgatans Stormarknad",
+    "id": "vastra-varvsgatans-stormarknad",
+    "cat": "food",
+    "scope": "Västra Varvsgatans Stormarknad Holding AB · Västra Varvsgatans Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4stra-varvsgatans-stormarknad-ab/malm%C3%B6/butikshandel/2K29HUII63ILL"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ängelholms Stormarknad",
+    "id": "angelholms-stormarknad",
+    "cat": "food",
+    "scope": "MIDAM i Bjuv AB · Ängelholms Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%A4ngelholms-stormarknad-ab/%C3%A4ngelholm/butikshandel/2K1YQV1I63ILL"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Överby Stormarknad",
+    "id": "overby-stormarknad",
+    "cat": "food",
+    "scope": "Direkt Förvaltning i Trollhättan AB · Överby Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%B6verby-stormarknad-ab/trollh%C3%A4ttan/livsmedel/2K270P2I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bilbörsen",
+    "id": "bilborsen",
+    "cat": "auto",
+    "scope": "Max Hansson AB · Bilbörsen i Linköping AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilb%C3%B6rsen-i-link%C3%B6ping-ab/link%C3%B6ping/bilar/2K1GLLFI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bilkompani Kalmar",
+    "id": "bilkompani-kalmar",
+    "cat": "auto",
+    "scope": "TheTeKa Automotive i Kalmar AB · Bilkompani Kalmar AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilkompani-kalmar-ab/kalmar/bilar/2K23R7II5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "NordicFeel Group",
+    "id": "nordicfeel-group",
+    "cat": "beauty",
+    "scope": "Nordicfeel Group Holding AB · Nordic Feel Group AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/nordic%2Bfeel%20group%20ab/5567468904"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://eleven.se/om-eleven"
+      },
+      {
+        "label": "Additional eligibility or ownership evidence",
+        "url": "https://www.hitta.se/verksamhet/nordic-feel-group-ab-ccptdiacr"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "NordicFeel · Eleven · Blush",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "NordicFeel",
+          "Eleven",
+          "Blush"
+        ],
+        "url": "https://eleven.se/om-eleven"
+      }
+    ]
+  },
+  {
+    "name": "Ridestore",
+    "id": "ridestore",
+    "cat": "fashion",
+    "scope": "Ridestore Holding AB · Ridestore AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ridestore-ab/g%C3%B6teborg/postordere-handel/2K2HFXYI5YFIB"
+      },
+      {
+        "label": "Additional eligibility or ownership evidence",
+        "url": "https://www.allabolag.se/foretag/ridestore-ab/g%C3%B6teborg/kl%C3%A4der-skor/2K2HFXYI63II2"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ur & Penn",
+    "id": "ur-penn",
+    "cat": "fashion",
+    "scope": "Osama S AB · Ur & Penn AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ur-penn-ab/stockholm/urmakare/2K0W4G6I63IL5"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "PWT Group",
+    "id": "pwt-group",
+    "cat": "fashion",
+    "scope": "PWT Group A/S · Brothers AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/brothers-ab-brothers-kopxapbbx"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://pwt-group.com/2026/01/13/press-release-pwt-group-acquires-full-ownership-of-brothers-in-sweden/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Brothers",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Brothers"
+        ],
+        "url": "https://pwt-group.com/2026/01/13/press-release-pwt-group-acquires-full-ownership-of-brothers-in-sweden/"
+      }
+    ]
+  },
+  {
+    "name": "Hemmakväll",
+    "id": "hemmakvall",
+    "cat": "food",
+    "scope": "Strandsundbo AB · Hemmakväll AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hemmakv%C3%A4ll-ab/landskrona/livsmedel/2K0BXL1I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Indiska",
+    "id": "indiska",
+    "cat": "fashion",
+    "scope": "Färna Invest AB · Indiska 1901 AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/indiska-1901-ab/stockholm/m%C3%B6bler-inredning-k%C3%B6k-och-belysningsutrustning/2KIHTI9I63IJH"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lagerhaus",
+    "id": "lagerhaus",
+    "cat": "home",
+    "scope": "Goodfellows Group AB · Goodjeran AB · Lagerhaus AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/lagerhaus%2Bab/5566628730"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.lagerhaus.se/lagerhaus/om-lagerhaus//"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Lagerhaus",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Lagerhaus"
+        ],
+        "url": "https://www.lagerhaus.se/lagerhaus/om-lagerhaus//"
+      }
+    ]
+  },
+  {
+    "name": "Broman Group",
+    "id": "broman-group",
+    "cat": "auto",
+    "scope": "Broman Group Oy · Motonet AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/motonet%2Bab/5568019284"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.motonet.se/om-motonet"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Motonet",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Motonet"
+        ],
+        "url": "https://www.motonet.se/om-motonet"
+      }
+    ]
+  },
+  {
+    "name": "NA-KD",
+    "id": "na-kd",
+    "cat": "fashion",
+    "scope": "Nakdcom One World AB · operating group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/nakdcom%2Bone%20world%20ab/5569712002"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.na-kd.com/en/corporate-info"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "NA-KD",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "NA-KD"
+        ],
+        "url": "https://www.na-kd.com/en/corporate-info"
+      }
+    ]
+  },
+  {
+    "name": "T. Hansen Gruppen",
+    "id": "t-hansen-gruppen",
+    "cat": "auto",
+    "scope": "T. Hansen Gruppen A/S · Swedish and international retail",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen uppger drygt 1 800 anställda och driver butiker i Sverige. Ersättningsgranskning återstår.",
+      "The group states it has more than 1,800 employees and operates Swedish shops. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://jobb.thansen.se/om-thansen/"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://jobb.thansen.se/om-thansen/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "thansen",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "thansen"
+        ],
+        "url": "https://jobb.thansen.se/om-thansen/"
+      }
+    ]
+  },
+  {
+    "name": "Cheffelo",
+    "id": "cheffelo",
+    "cat": "food",
+    "scope": "Cheffelo AB (publ) · Cheffelo NewCo AB · Cheffelo Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cheffelo-sweden-ab/sundbyberg/livsmedel/2K2W4DXI5YFWD"
+      },
+      {
+        "label": "Additional eligibility or ownership evidence",
+        "url": "https://www.allabolag.se/foretag/cheffelo-newco-ab/sundbyberg/kontorstj%C3%A4nster/2KG9FVSI63II9"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Dogman",
+    "id": "dogman",
+    "cat": "other",
+    "scope": "BrA Invest CKS AB · AB Dogman · Dogman Butiker AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/dogman-butiker-ab/%C3%A5storp/levande-djur/2KGXEHHI63IIL"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.allabolag.se/foretag/ab-dogman/%C3%A5storp/kl%C3%A4der/2K17YTBI5YEZD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Dogman",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Dogman"
+        ],
+        "url": "https://www.allabolag.se/foretag/ab-dogman/%C3%A5storp/kl%C3%A4der/2K17YTBI5YEZD"
+      }
+    ]
+  },
+  {
+    "name": "Edblad",
+    "id": "edblad",
+    "cat": "fashion",
+    "scope": "Edblad Intressenter AB · Edblad & Co AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/edblad-co-ab/stockholm/klockor-ur/2K2AWNPI5YEZ0"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hatstore",
+    "id": "hatstore",
+    "cat": "fashion",
+    "scope": "KIKKO AB · Hatstore World AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hatstore-world-ab/kalmar/konfektion/2K3PWEKI63II4"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Oscar Jacobson",
+    "id": "oscar-jacobson",
+    "cat": "fashion",
+    "scope": "Scandinavian Heritage AB · Oscar Jacobson AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/oscar-jacobson-aktiebolag/bor%C3%A5s/kl%C3%A4der/2JYOEYGI5YEZD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Rugvista Group",
+    "id": "rugvista-group",
+    "cat": "home",
+    "scope": "Rugvista Group AB (publ) · Rugvista AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/rugvista-ab/malm%C3%B6/detaljhandel/2K10GIFI63ILU"
+      },
+      {
+        "label": "Brand and group relationship",
+        "url": "https://www.allabolag.se/organisation/rugvista-ab/malm%C3%B6/detaljhandel/2K10GIFI63ILU"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Rugvista",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Rugvista"
+        ],
+        "url": "https://www.allabolag.se/organisation/rugvista-ab/malm%C3%B6/detaljhandel/2K10GIFI63ILU"
+      }
+    ]
+  },
+  {
+    "name": "Svenskt Tenn",
+    "id": "svenskt-tenn",
+    "cat": "home",
+    "scope": "Kjell och Märta Beijer AB · Svenskt Tenn AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolaget har minst 50 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Public company records show at least 50 employees in the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/svenskt-tenn-aktiebolag/stockholm/m%C3%B6bler/2JYGYNRI5YGJV"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==='Bergendahls');r.alias=[r.alias,'Glitter','Safira'].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Glitter"],"url":"https://bergendahls.se/"},{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Safira"],"url":"https://www.mannheimerswartling.se/uppdrag/glitter-international-ab-forvarvar-safira-group-ab/"}];}
