@@ -5932,3 +5932,297 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Seven additional consumer retail groups; no unapproved numeric ratios.
+data.push(...[
+  {
+    "name": "Villeroy & Boch",
+    "id": "villeroy-boch",
+    "cat": "home",
+    "scope": "Villeroy & Boch AG · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hållbarhetsrapporten redovisar en koncernkvot enligt ESRS S1-16 och AR 101c, baserad på avtalsenliga ersättningskomponenter. Manuell kontroll av siffran återstår. Direktförsäljning i Sverige via bolagets webbshop.",
+      "Sustainability report discloses a group ratio under ESRS S1-16 and AR 101c, based on contractually agreed compensation components. Human verification of the figure pending. Direct Swedish consumer sales through its webshop."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · S1-16, p. 99",
+        "url": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy___Boch_Sustainability_Report_2025__sec_.pdf#page=99"
+      },
+      {
+        "label": "Official sustainability report archive",
+        "url": "https://www.villeroyboch-group.com/en/investor-relations/publications/sustainability-reports.html"
+      },
+      {
+        "label": "Swedish consumer sales terms",
+        "url": "https://www.villeroy-boch.se/koepvillkor/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nobia",
+    "id": "nobia",
+    "cat": "home",
+    "scope": "Nobia AB (publ) · Nordic kitchen group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Årsrapporten s. 75 redovisar en kvot baserad på heltidsanställdas grundlöner och utesluter övrig ersättning. Manuell kontroll återstår. Franchisetagare kan vara separata arbetsgivare. Brittiska verksamheten avyttrades efter räkenskapsåret.",
+      "Annual report p. 75 discloses a ratio based on full-time employees' base salaries, excluding other remuneration. Human verification pending. Franchisees may be separate employers. UK operations were divested after the financial year."
+    ],
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · p. 75",
+        "url": "https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=75"
+      },
+      {
+        "label": "Annual report · own stores, franchise stores and brands",
+        "url": "https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=4"
+      },
+      {
+        "label": "Nobia AGM 2026 · group brands",
+        "url": "https://news.cision.com/se/nobia-ab/r/kommunike-fran-nobias-arsstamma-2026%2Cc4342279"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Marbodal · HTH · Superfront",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Marbodal",
+          "HTH",
+          "Superfront"
+        ],
+        "url": "https://news.cision.com/se/nobia-ab/r/kommunike-fran-nobias-arsstamma-2026%2Cc4342279"
+      }
+    ]
+  },
+  {
+    "name": "Elon Group",
+    "id": "elon-group",
+    "cat": "electronics",
+    "scope": "Elon AB (publ) · Nordic electronics group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Elon förvärvade den svenska Euronics-kedjan 2024. Handlarägda butiker är separata arbetsgivare. Sökning i årsrapporten 2025 gav ingen träff på median; ingen jämförbar kvot verifierad.",
+      "Elon acquired the Swedish Euronics chain in 2024. Independently owned stores are separate employers. Searching the 2025 annual report for median yielded no matches; no comparable ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025",
+        "url": "https://www.elongroup.se/media/5zjbk4hp/elon_ar2025_linked.pdf"
+      },
+      {
+        "label": "Annual report 2024 · Euronics acquisition",
+        "url": "https://www.elongroup.se/media/l4cpf1tf/elon_ar2024_linked_250326.pdf#page=22"
+      },
+      {
+        "label": "Elon · company history",
+        "url": "https://www.elongroup.se/om-elon-group/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Elon · Euronics Sverige",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Elon",
+          "Euronics Sverige"
+        ],
+        "url": "https://www.elongroup.se/om-elon-group/"
+      }
+    ]
+  },
+  {
+    "name": "Samsung Electronics",
+    "id": "samsung-electronics",
+    "cat": "electronics",
+    "scope": "Samsung Electronics Co., Ltd. · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notDisclosed",
+    "note": [
+      "Koncernens hållbarhetsrapport 2026, s. 82, anger uttryckligen att GRI 2-21 (årlig totalersättningskvot) inte offentliggörs av ledningsskäl. Svenska direktköp sker via Samsung Electronics Nordic AB. Ingen jämförbar mediankvot verifierad.",
+      "Group sustainability report 2026, p. 82, explicitly states that GRI 2-21 (annual total compensation ratio) is not disclosed for management purposes. Swedish direct sales are through Samsung Electronics Nordic AB. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report 2026 · GRI 2-21, p. 82",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/Samsung_Electronics_Sustainability_Report_2026_ENG.pdf#page=82"
+      },
+      {
+        "label": "Swedish consumer sales terms",
+        "url": "https://www.samsung.com/se/estore/static/link_terms_and_conditions_of_sale_p/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Saint-Gobain",
+    "id": "saint-gobain",
+    "cat": "home",
+    "scope": "Compagnie de Saint-Gobain SA · global group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "notDisclosed",
+    "note": [
+      "Koncernen anger på s. 104 i årsrapporten att global mediankvot inte publiceras på grund av bristande jämförbarhet och datakvalitet. Optimera säljer även till privatpersoner i vissa butiker. Avtal om försäljning av Optimera-verksamheten till Mestergruppen offentliggjordes 10 december 2026; slutförande ej bekräftat.",
+      "The group states on p. 104 of its annual report that the global median ratio is not published due to data quality and alignment issues. Some Optimera stores sell to consumers. Agreement to sell the Optimera distribution business to Mestergruppen announced 10 December 2026; completion not confirmed."
+    ],
+    "sources": [
+      {
+        "label": "Universal registration document 2025 · p. 104 (public register copy)",
+        "url": "https://www.lobbyregister.bundestag.de/media/4f/f5/707165/Geschaeftsbericht-Saint-Gobain_2025_DEU_VA.pdf#page=106"
+      },
+      {
+        "label": "Official report archive",
+        "url": "https://www.saint-gobain.com/en/corporate-publication-archives"
+      },
+      {
+        "label": "Optimera · consumer sales and ownership",
+        "url": "https://www.optimera.se/kund-hos-oss/faqfragor"
+      },
+      {
+        "label": "Disposal agreement · 10 December 2026",
+        "url": "https://www.saint-gobain.com/sites/saint-gobain.com/files/media/document/20261210_Cession_Optimera_VA.pdf"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Optimera",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Optimera"
+        ],
+        "url": "https://www.optimera.se/kund-hos-oss/faqfragor"
+      }
+    ]
+  },
+  {
+    "name": "Ballingslöv International",
+    "id": "ballingslov-international",
+    "cat": "home",
+    "scope": "Ballingslöv International AB · kitchen and furniture group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen omfattar Ballingslöv och Kvik. Ballingslöv bedriver egen e-handel; Kvik har franchisetagare som kan vara separata arbetsgivare. Sökning i hållbarhetsrapportens text gav ingen träff på median eller remuneration. Ingen jämförbar mediankvot verifierad.",
+      "Group includes Ballingslöv and Kvik. Ballingslöv operates its own webshop; Kvik franchisees may be separate employers. Sustainability report text searches for median and remuneration yielded no matches. No comparable median ratio verified."
+    ],
+    "sources": [
+      {
+        "label": "Sustainability report",
+        "url": "https://ballingslovinternational.se/app/uploads/sites/4/2026/05/Sustainability_Report.pdf"
+      },
+      {
+        "label": "Group businesses and size",
+        "url": "https://ballingslovinternational.se/en/"
+      },
+      {
+        "label": "Ballingslöv consumer sales terms",
+        "url": "https://www.ballingslov.se/om-oss/support-e-handel/kopvillkor"
+      },
+      {
+        "label": "Kvik franchise network",
+        "url": "https://ballingslovinternational.se/en/businesses/kvik-a-s/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Ballingslöv · Kvik",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Ballingslöv",
+          "Kvik"
+        ],
+        "url": "https://ballingslovinternational.se/en/"
+      }
+    ]
+  },
+  {
+    "name": "MF Brands Group",
+    "id": "mf-brands-group",
+    "cat": "fashion",
+    "scope": "MF Brands Group SA · international fashion group",
+    "year": "2025",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "GANT ingår i MF Brands Group och säljer direkt till svenska konsumenter genom Gant Sweden AB. Ingen jämförbar koncernmediankvot verifierad; ytterligare rapportkontroll återstår.",
+      "GANT belongs to MF Brands Group and sells directly to Swedish consumers through Gant Sweden AB. No comparable group median ratio verified; further report review pending."
+    ],
+    "sources": [
+      {
+        "label": "GANT · group ownership",
+        "url": "https://career.gant.com/en"
+      },
+      {
+        "label": "GANT · Swedish consumer sales terms",
+        "url": "https://www.gant.se/support/kopvillkor"
+      },
+      {
+        "label": "Gant Sweden AB · annual accounts lead",
+        "url": "https://www.allabolag.se/bokslut/gant-sweden-aktiebolag/stockholm/kl%C3%A4der-skor/2K01X3BI63II2"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "GANT",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "GANT"
+        ],
+        "url": "https://career.gant.com/en"
+      }
+    ]
+  }
+]);

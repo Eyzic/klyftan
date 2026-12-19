@@ -2673,5 +2673,169 @@
         "url": "https://www.allabolag.se/foretag/lindstr%C3%B6ms-bil-aktiebolag/sk%C3%B6vde/bilreparationer/2JYLYL5I5YD2A"
       }
     ]
+  },
+  {
+    "name": "Villeroy & Boch",
+    "scope": "Villeroy & Boch AG · global group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Sustainability report 2025 · S1-16, p. 99",
+        "url": "https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy___Boch_Sustainability_Report_2025__sec_.pdf#page=99"
+      },
+      {
+        "label": "Official sustainability report archive",
+        "url": "https://www.villeroyboch-group.com/en/investor-relations/publications/sustainability-reports.html"
+      },
+      {
+        "label": "Swedish consumer sales terms",
+        "url": "https://www.villeroy-boch.se/koepvillkor/"
+      }
+    ]
+  },
+  {
+    "name": "Nobia",
+    "scope": "Nobia AB (publ) · Nordic kitchen group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025 · p. 75",
+        "url": "https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=75"
+      },
+      {
+        "label": "Annual report · own stores, franchise stores and brands",
+        "url": "https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=4"
+      },
+      {
+        "label": "Nobia AGM 2026 · group brands",
+        "url": "https://news.cision.com/se/nobia-ab/r/kommunike-fran-nobias-arsstamma-2026%2Cc4342279"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://news.cision.com/se/nobia-ab/r/kommunike-fran-nobias-arsstamma-2026%2Cc4342279"
+      }
+    ]
+  },
+  {
+    "name": "Elon Group",
+    "scope": "Elon AB (publ) · Nordic electronics group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual and sustainability report 2025",
+        "url": "https://www.elongroup.se/media/5zjbk4hp/elon_ar2025_linked.pdf"
+      },
+      {
+        "label": "Annual report 2024 · Euronics acquisition",
+        "url": "https://www.elongroup.se/media/l4cpf1tf/elon_ar2024_linked_250326.pdf#page=22"
+      },
+      {
+        "label": "Elon · company history",
+        "url": "https://www.elongroup.se/om-elon-group/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.elongroup.se/om-elon-group/"
+      }
+    ]
+  },
+  {
+    "name": "Samsung Electronics",
+    "scope": "Samsung Electronics Co., Ltd. · global group",
+    "year": "2025",
+    "status": "notDisclosed",
+    "sources": [
+      {
+        "label": "Sustainability report 2026 · GRI 2-21, p. 82",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/Samsung_Electronics_Sustainability_Report_2026_ENG.pdf#page=82"
+      },
+      {
+        "label": "Swedish consumer sales terms",
+        "url": "https://www.samsung.com/se/estore/static/link_terms_and_conditions_of_sale_p/"
+      }
+    ]
+  },
+  {
+    "name": "Saint-Gobain",
+    "scope": "Compagnie de Saint-Gobain SA · global group",
+    "year": "2025",
+    "status": "notDisclosed",
+    "sources": [
+      {
+        "label": "Universal registration document 2025 · p. 104 (public register copy)",
+        "url": "https://www.lobbyregister.bundestag.de/media/4f/f5/707165/Geschaeftsbericht-Saint-Gobain_2025_DEU_VA.pdf#page=106"
+      },
+      {
+        "label": "Official report archive",
+        "url": "https://www.saint-gobain.com/en/corporate-publication-archives"
+      },
+      {
+        "label": "Optimera · consumer sales and ownership",
+        "url": "https://www.optimera.se/kund-hos-oss/faqfragor"
+      },
+      {
+        "label": "Disposal agreement · 10 December 2026",
+        "url": "https://www.saint-gobain.com/sites/saint-gobain.com/files/media/document/20261210_Cession_Optimera_VA.pdf"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.optimera.se/kund-hos-oss/faqfragor"
+      }
+    ]
+  },
+  {
+    "name": "Ballingslöv International",
+    "scope": "Ballingslöv International AB · kitchen and furniture group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Sustainability report",
+        "url": "https://ballingslovinternational.se/app/uploads/sites/4/2026/05/Sustainability_Report.pdf"
+      },
+      {
+        "label": "Group businesses and size",
+        "url": "https://ballingslovinternational.se/en/"
+      },
+      {
+        "label": "Ballingslöv consumer sales terms",
+        "url": "https://www.ballingslov.se/om-oss/support-e-handel/kopvillkor"
+      },
+      {
+        "label": "Kvik franchise network",
+        "url": "https://ballingslovinternational.se/en/businesses/kvik-a-s/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://ballingslovinternational.se/en/"
+      }
+    ]
+  },
+  {
+    "name": "MF Brands Group",
+    "scope": "MF Brands Group SA · international fashion group",
+    "year": "2025",
+    "status": "review",
+    "sources": [
+      {
+        "label": "GANT · group ownership",
+        "url": "https://career.gant.com/en"
+      },
+      {
+        "label": "GANT · Swedish consumer sales terms",
+        "url": "https://www.gant.se/support/kopvillkor"
+      },
+      {
+        "label": "Gant Sweden AB · annual accounts lead",
+        "url": "https://www.allabolag.se/bokslut/gant-sweden-aktiebolag/stockholm/kl%C3%A4der-skor/2K01X3BI63II2"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://career.gant.com/en"
+      }
+    ]
   }
 ]
