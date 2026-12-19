@@ -144,3 +144,8 @@ The maintainer explicitly verified Fiskars 33.4 and PPG 352 for 2025. [Fiskars p
 ## Villeroy & Boch and Nobia approvals — 2026-12-19
 
 The maintainer explicitly verified [Villeroy & Boch's German sustainability report, p. 95](https://www.villeroyboch-group.com/fileadmin/user_upload/images/Investor_Relations/Publikationen/Nachhaltigkeitsbericht/Villeroy_Boch_Nachhaltigkeitsbericht_2025_final__sec_.pdf#page=95), quoting the original S1-16 paragraph reporting 64.0 (2025) and 66.4 (2024). Group-level ratio under AR 101c, classified extreme under the existing scale; contractually agreed remuneration components and six-month data collection noted. Separate historical methodology review remains pending. Official German report text independently located; screenshot retrieval failed. The maintainer also approved [Nobia 2025, p. 75](https://mb.cision.com/Public/5927/4330281/a01e609e5763afab.pdf#page=75): 15.46 based on base salaries of full-time employees, kept grey consistently with Fiskars. No other classifications changed. No SCB records included.
+
+
+## SCB coverage-first review — 2026-12-19
+
+Wismo Automotive identified as a candidate; [Wismo Group](https://wismogroup.com/en/about-wismo/) confirms its own Swedish dealerships, and [Global Auto Holdings](https://www.globalautoholdings.com/news/news-kw-bruun/) confirms ownership. Registered at group level without a ratio. Apotea, Mio, Kappahl and Kjell & Company already have generated entries; EKO is part of Bergendahls and Sellhelp/Sellpy part of H&M. Coop Syd was incorporated into Coop Östra after FY2025, already documented in the registry. This is a partial queue review; no raw SCB records published. No remuneration figure approved.
