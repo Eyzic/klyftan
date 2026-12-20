@@ -14463,3 +14463,457 @@ data.push(...[
 {const r=data.find(x=>x.name==="BHG Group");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Vitvaruexperten"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Vitvaruexperten"],"url":"https://vitvaruexperten.com/om-oss"}];}
 
 {const r=data.find(x=>x.name==="Bilia");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Bilia Center City"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Bilia Center City"],"url":"https://www.allabolag.se/foretag/bilia-center-city-ab/danderyd/bilar/2JZNJYXI5YCZW"}];}
+
+// Coverage-only additions — 2026-12-20.
+data.push(...[
+  {
+    "name": "Illum Bolighus",
+    "id": "illum-bolighus",
+    "cat": "home",
+    "scope": "Illum Bolighus A/S · Illums Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Svenska bolaget omsatte 112,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Swedish subsidiary reported SEK 112.8m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/illums-sverige-ab/malm%C3%B6/m%C3%B6bler/2K34GRFI5YGJV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/illums%2Bsverige%2Bab/5568135387"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kontorab",
+    "id": "kontorab",
+    "cat": "other",
+    "scope": "Kontorab AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 220,3 mkr 2024; säljer till privatpersoner och företag. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 220.3m in 2024; sells to consumers and businesses. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kontorab-ab/norrk%C3%B6ping/butikshandel-%C3%B6vrigt/2K1I8QFI63ILM"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.kontorab.se/foretaget/foretagsuppgifter"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565418935-Kontorab_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "SF-Bokhandeln",
+    "id": "sf-bokhandeln",
+    "cat": "books",
+    "scope": "SF-Bokhandeln AB (publ) · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "70 anställda 2025; ingår ej i koncern enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "70 employees in 2025; public company records indicate no corporate group. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/sf-bokhandeln-ab-publ-lqzzkggbx"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563897478-SF_Bokhandeln_AB_publ"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Slöjd-Detaljer",
+    "id": "slojd-detaljer",
+    "cat": "other",
+    "scope": "Mapeca AB · Slöjd-Detaljer i Skara AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 123,2 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 123.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sl%C3%B6jd-detaljer-i-skara-aktiebolag/skara/postordere-handel/2JYUAKUI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560942350-Slojd_Detaljer_i_Skara_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Tiger of Sweden",
+    "id": "tiger-of-sweden",
+    "cat": "fashion",
+    "scope": "IC Group A/S · Tiger of Sweden AB · Vingåkers Factory Outlet AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Vingåkers Factory Outlet hade 55 anställda 2025 och ingår i Tiger of Sweden. Ersättningsgranskning återstår.",
+      "Vingåkers Factory Outlet had 55 employees in 2025 and belongs to Tiger of Sweden. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ving%C3%A5kers-factory-outlet-ab/ving%C3%A5ker/butikshandel/2K11QJQI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ving%C3%A5kers%2Bfactory%2Boutlet%2Bab/5564648870"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Vingåkers Factory Outlet",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Vingåkers Factory Outlet"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ving%C3%A5kers%2Bfactory%2Boutlet%2Bab/5564648870"
+      }
+    ]
+  },
+  {
+    "name": "Bilgruppen i Norr",
+    "id": "bilgruppen-i-norr",
+    "cat": "auto",
+    "scope": "F & K Bergners Bil Holding AB · Bilgruppen i Norr AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Branschkälla uppger koncernomsättning över 900 mkr och nära 70 anställda 2023; koncernen driver bilhandel på flera orter. Ersättningsgranskning återstår.",
+      "Trade press reported group revenue above SEK 900m and nearly 70 employees in 2023; the group operates car dealerships in multiple towns. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://motorbranschen.mrf.se/pa-ny-tjanst-111/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593154627-Bilgruppen_i_Norr_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bilgruppeninorr.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Bilgruppen i Norr Kramfors · Bilgruppen i Norr Sundsvall · Bilgruppen i Norr Umeå",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bilgruppen i Norr Kramfors",
+          "Bilgruppen i Norr Sundsvall",
+          "Bilgruppen i Norr Umeå"
+        ],
+        "url": "https://bilgruppeninorr.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "CHIMI",
+    "id": "chimi",
+    "cat": "fashion",
+    "scope": "CHIMI AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 162,1 mkr 2025; optikhandel. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 162.1m in 2025; eyewear retail. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/chimi-ab/stockholm/optik-och-optisk-utrustning/2KGFVNRI63IJR"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590502919-CHIMI_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "CyberPhoto",
+    "id": "cyberphoto",
+    "cat": "electronics",
+    "scope": "Tuismitheoir AB · CyberPhoto AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning över 200 mkr enligt senaste offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue above SEK 200m in latest public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cyberphoto-aktiebolag/ume%C3%A5/postordere-handel/2K1L5JEI5YFIB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ginza",
+    "id": "ginza",
+    "cat": "books",
+    "scope": "Hans Haraldsson AB · Ginza AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 120,9 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 120.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ginza-ab/nossebro/postordere-handel/2JZQALVI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562435379-Ginza_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Houdini Sportswear",
+    "id": "houdini-sportswear",
+    "cat": "sport",
+    "scope": "Houdini AB · Houdini Sportswear AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 234,5 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 234.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/houdini-sportswear-ab/nacka/kl%C3%A4der-skor/2K1ZQYCI63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/houdini%2Bsportswear%20ab/5566235700"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Newport",
+    "id": "newport",
+    "cat": "home",
+    "scope": "Utopia Invest AB · Newport Collection AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 241,6 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 241.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/newport-collection-ab/norrk%C3%B6ping/kl%C3%A4der-skor/2K2SZQUI63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567600118-Newport_Collection_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Sweden BuyersClub",
+    "id": "sweden-buyersclub",
+    "cat": "other",
+    "scope": "Sweden BuyersClub AB (publ) · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Nettoomsättning 103,4 mkr 2025. Babyland övertogs hösten 2026; tidigare operatör har stängt nätbutiken. Ersättningsgranskning återstår.",
+      "Net revenue SEK 103.4m in 2025. Babyland was acquired in autumn 2026; former operator closed its online shop. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/sweden-buyersclub-ab/skog%C3%A5s/detaljhandel-annat/2KG8P3YI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://babyland.se/om-babyland"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Babyland",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Babyland"
+        ],
+        "url": "https://babyland.se/om-babyland"
+      }
+    ]
+  },
+  {
+    "name": "Sweef",
+    "id": "sweef",
+    "cat": "home",
+    "scope": "Sweef AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 358,0 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 358.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sweef-ab/stockholm/m%C3%B6bler-inredning-k%C3%B6k-och-belysningsutrustning/2K3CDPLI63IJH"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "iDeal of Sweden",
+    "id": "ideal-of-sweden",
+    "cat": "electronics",
+    "scope": "Laedi BidCo AB · iDeal of Sweden AB (Altor-controlled)",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 386,4 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 386.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ideal-of-sweden-ab/stockholm/elektronik-och-telekommunikationsutrustning/2K3KT6YI63IFR"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ideal%2Bof%2Bsweden%2Bab/5568897994"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Djerf Avenue",
+    "id": "djerf-avenue",
+    "cat": "fashion",
+    "scope": "Angel Avenue AB · Djerf Avenue AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 152,0 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 152.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/djerf-avenue-ab/stockholm/postordere-handel/2KHB5OLI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/djerf%2Bavenue%20ab/5591962245"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==="BHG Group");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Sleepo"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Sleepo"],"url":"https://www.ratsit.se/5568570146-Sleepo_AB"}];}
+
+{const r=data.find(x=>x.name==="KGK Holding");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["KGK Motor"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["KGK Motor"],"url":"https://kgk.com/company/kgk-motor-ab/"}];}
