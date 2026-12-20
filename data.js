@@ -13879,3 +13879,587 @@ data.push(...[
 {const r=data.find(x=>x.name==="Hedin Mobility Group");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Hedin MG Sweden"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Hedin MG Sweden"],"url":"https://career.hedinmobilitygroup.com/departments/hedin-mg-sweden"}];}
 
 {const r=data.find(x=>x.name==="Carla");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Carla Cars AB"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Carla Cars AB"],"url":"https://www.allabolag.se/foretag/carla-cars-ab/stockholm/bilar/2KIPYQDI5YCZW"}];}
+
+// Coverage-only additions — 2026-12-20.
+data.push(...[
+  {
+    "name": "Office Depot Sweden",
+    "id": "office-depot-sweden",
+    "cat": "other",
+    "scope": "Office Depot Sweden (Holding) AB · Office Depot Svenska AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "154 anställda 2025; försäljning till privatpersoner via e-handel. Ersättningsgranskning återstår.",
+      "154 employees in 2025; sells to private consumers online. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/office%2Bdepot%20svenska%20ab/5560249558"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.officedepot.se/om-oss/forsaljningsvillkor/forsaljningsvillkor-privatperson"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Åkrahallen",
+    "id": "akrahallen",
+    "cat": "food",
+    "scope": "Åkrahallen AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "78 anställda 2025. Ersättningsgranskning återstår.",
+      "78 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5565001608-Akrahallen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Norrbil",
+    "id": "norrbil",
+    "cat": "auto",
+    "scope": "LAL Invest AB · AB Norrbil",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "64 anställda 2025. Ersättningsgranskning återstår.",
+      "64 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ab-norrbil/norrt%C3%A4lje/bilar/2K3CVASI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://norrbil.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kronobergs Bilaffär",
+    "id": "kronobergs-bilaffar",
+    "cat": "auto",
+    "scope": "AB Växjö Bilaffär · AB Kronobergs Bilaffär",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "63 anställda 2025. Ersättningsgranskning återstår.",
+      "63 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aktiebolaget-kronobergs-bilaff%C3%A4r/v%C3%A4xj%C3%B6/bilar/2JYLZ0AI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bilkompaniet Sigoro",
+    "id": "bilkompaniet-sigoro",
+    "cat": "auto",
+    "scope": "Sigoro AB · Bilkompaniet Sigoro AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "56 anställda 2024. Skilt från Bilkompaniet Dalarna. Ersättningsgranskning återstår.",
+      "56 employees in 2024. Separate from Bilkompaniet Dalarna. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilkompaniet-sigoro-ab/lule%C3%A5/bilar/2JYL34VI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bilab Kungälv",
+    "id": "bilab-kungalv",
+    "cat": "auto",
+    "scope": "Bilab Kungälv AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "57 anställda 2025. Ersättningsgranskning återstår.",
+      "57 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilab-kung%C3%A4lv-ab/kung%C3%A4lv/bilar/2JZH029I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/BILAB%2BKUNG%C3%84LV%20AB/5562001809"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Billdals Stormarknad",
+    "id": "billdals-stormarknad",
+    "cat": "food",
+    "scope": "Andaqu AB · Billdals Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 202,5 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 202.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/billdals-stormarknad-ab/billdal/livsmedel/2K408CII5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "C G Livs i Hallstahammar",
+    "id": "c-g-livs-i-hallstahammar",
+    "cat": "food",
+    "scope": "Enars AB · C G Livs i Hallstahammar AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 193,8 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 193.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/c-g-livs-i-hallstahammar-aktiebolag/hallstahammar/livsmedel/2JZVQW9I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562689769-C_G_Livs_i_Hallstahammar_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "C Holmström Livs",
+    "id": "c-holmstrom-livs",
+    "cat": "food",
+    "scope": "C Holmström Livs AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 188,6 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 188.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/c-holmstr%C3%B6m-livs-aktiebolag/nyk%C3%B6ping/livsmedel/2K1PLEAI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565761938-C_Holmstrom_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Centrum Livs i Svenljunga",
+    "id": "centrum-livs-i-svenljunga",
+    "cat": "food",
+    "scope": "Centrum Livs i Svenljunga AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Moderbolaget omsatte 209,2 mkr 2025. Centrum i Tranemo ingår i koncernen. Ersättningsgranskning återstår.",
+      "Parent reported SEK 209.2m revenue in 2025. Centrum i Tranemo belongs to the group. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/centrum-livs-i-svenljunga-aktiebolag/svenljunga/livsmedel/2K06JMRI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566268081-Centrum_i_Tranemo_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Centrum i Tranemo",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Centrum i Tranemo"
+        ],
+        "url": "https://www.ratsit.se/5566268081-Centrum_i_Tranemo_AB"
+      }
+    ]
+  },
+  {
+    "name": "Centralhallen i Sveg",
+    "id": "centralhallen-i-sveg",
+    "cat": "food",
+    "scope": "Centralhallen i Sveg AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 142,2 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 142.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/centralhallen-i-sveg-ab/sveg/livsmedel/2K1J0DHI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565454757-Centralhallen_i_Sveg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Exclusive Cars",
+    "id": "exclusive-cars",
+    "cat": "auto",
+    "scope": "ExSenses AB · Exclusive Cars i Stockholm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "55 anställda 2025. Ersättningsgranskning återstår.",
+      "55 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/exclusive-cars-i-stockholm-ab/h%C3%A4gersten/bilar/2K0P2UUI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Fix My Phone",
+    "id": "fix-my-phone",
+    "cat": "electronics",
+    "scope": "Morad Koncern AB · Fix My Phone Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "58 anställda 2025; detaljhandel med telekommunikationsutrustning. Ersättningsgranskning återstår.",
+      "58 employees in 2025; telecommunications equipment retail. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fix-my-phone-sverige-ab/g%C3%B6teborg/elektronik-och-telekommunikationsutrustning/2K40N6YI63IFR"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://salja.fixmyphone.se/terms-conditions/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "iPiccolo",
+    "id": "ipiccolo",
+    "cat": "electronics",
+    "scope": "madHat AB · iPiccolo AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "65 anställda och nettoomsättning 597,3 mkr 2025. Ersättningsgranskning återstår.",
+      "65 employees and SEK 597.3m net revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ipiccolo-ab/uppsala/detaljhandel/2K2ITQPI63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/bokslut/ipiccolo-ab/uppsala/detaljhandel/2K2ITQPI63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/-/5567125777"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "inkClub",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "inkClub"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/-/5567125777"
+      }
+    ]
+  },
+  {
+    "name": "MatDax Hagsätra och Hökarängen",
+    "id": "matdax-hagsatra-och-hokarangen",
+    "cat": "food",
+    "scope": "MatDax i Sverige AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "MatDax i Hökarängen omsatte 290,7 mkr 2025. Hagsätra ingår i samma koncern. Högdalen har annan ägare. Ersättningsgranskning återstår.",
+      "MatDax Hökarängen reported SEK 290.7m revenue in 2025. Hagsätra belongs to the same group; Högdalen has a different owner. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5565894317-MatDax_i_Hokarangen_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/matdax%2Bi%2Bsverige%2Bab/5565953295"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "MatDax Hagsätra · MatDax Hökarängen",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "MatDax Hagsätra",
+          "MatDax Hökarängen"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/matdax%2Bi%2Bsverige%2Bab/5565953295"
+      }
+    ]
+  },
+  {
+    "name": "MatDax Högdalen",
+    "id": "matdax-hogdalen",
+    "cat": "food",
+    "scope": "EriNik Livs AB · MatDax i Högdalen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 158,2 mkr 2025. Separat koncern från Hagsätra och Hökarängen. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 158.2m in 2025. Separate corporate group from Hagsätra and Hökarängen. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matdax-i-h%C3%B6gdalen-aktiebolag/bandhagen/livsmedel/2K1NS3GI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565677308-MatDax_i_Hogdalen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matvärlden",
+    "id": "matvarlden",
+    "cat": "food",
+    "scope": "Tayli-invest AB · Matvärlden Holding Sverige AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Veddesta omsatte 334,6 mkr 2025; Tensta och Kungens Kurva ingår i samma koncern. Ersättningsgranskning återstår.",
+      "Veddesta reported SEK 334.6m revenue in 2025; Tensta and Kungens Kurva belong to the same group. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matv%C3%A4rlden-veddesta-ab/j%C3%A4rf%C3%A4lla/livsmedel/2K41VZ6I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569694754-Matvarlden_Veddesta_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565320024-Matvarlden_Tensta_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593487126-Matvarlden_Kungens_Kurva_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Matvärlden Veddesta · Matvärlden Tensta · Matvärlden Kungens Kurva",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Matvärlden Veddesta"
+        ],
+        "url": "https://www.ratsit.se/5569694754-Matvarlden_Veddesta_AB"
+      },
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Matvärlden Tensta"
+        ],
+        "url": "https://www.ratsit.se/5565320024-Matvarlden_Tensta_AB"
+      },
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Matvärlden Kungens Kurva"
+        ],
+        "url": "https://www.ratsit.se/5593487126-Matvarlden_Kungens_Kurva_AB"
+      }
+    ]
+  },
+  {
+    "name": "Michelsens Bil",
+    "id": "michelsens-bil",
+    "cat": "auto",
+    "scope": "Svedulf Holding AB · Michelsens Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "60 anställda 2025. Ersättningsgranskning återstår.",
+      "60 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5562259142-Michelsens_Bil_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562259142-Michelsens_Bil_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nordemans Bil",
+    "id": "nordemans-bil",
+    "cat": "auto",
+    "scope": "Mantåget AB · Nordemans Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 406,3 mkr 2025 enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 406.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordemans-bil-aktiebolag/%C3%B6rnsk%C3%B6ldsvik/bilar/2JYYHRTI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==="Göinge Bil");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Bilhallen Sydost"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Bilhallen Sydost"],"url":"https://www.hitta.se/f%C3%B6retagsinformation/bilhallen%2Bsydost%2Bab/5569257842"}];}
+
+{const r=data.find(x=>x.name==="BHG Group");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Vitvaruexperten"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Vitvaruexperten"],"url":"https://vitvaruexperten.com/om-oss"}];}
+
+{const r=data.find(x=>x.name==="Bilia");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Bilia Center City"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Bilia Center City"],"url":"https://www.allabolag.se/foretag/bilia-center-city-ab/danderyd/bilar/2JZNJYXI5YCZW"}];}
