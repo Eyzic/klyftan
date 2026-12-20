@@ -27770,3 +27770,460 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Kuni Holding",
+    "id": "kuni-holding",
+    "cat": "electronics",
+    "scope": "Kuni Holding AB · Kuni Kungsbacka AB · Kuni i Lidköping AB · independent Elgiganten franchises",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 108,5 mkr i omsättning 2025 i Kuni Kungsbacka AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 108.5m turnover in 2025 at Kuni Kungsbacka AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kuni-kungsbacka-ab/kungsbacka/butikshandel/2KHD1P8I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/kuni-i-lidk%C3%B6ping-ab/lidk%C3%B6ping/radio-tv-video/2K2FCEFI5YH3M"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/kuni-kungsbacka-ab-elgiganten-kungsbacka-kotddfaqr"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566963335-Kuni_i_Lidkoping_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Projekt-1",
+    "id": "projekt-1",
+    "cat": "home",
+    "scope": "NOC Development AB · Köket Projekt 1 AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 113,1 mkr i omsättning enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 113.1m turnover according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/k%C3%B6ket%2Bprojekt%2B1%2Bab/5592364268"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5592364268-Koket_Projekt_1_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://projekt-1.se/om-oss/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://projekt-1.se/kontakt/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lars Thelin",
+    "id": "lars-thelin",
+    "cat": "food",
+    "scope": "Lars Thelin Aktiebolag · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 211,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 211.0m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lars-thelin-aktiebolag/stockholm/butikshandel/2JZI309I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562052281-Lars_Thelin_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Stenby",
+    "id": "ica-supermarket-stenby",
+    "cat": "food",
+    "scope": "Hot Chilipepper Holding AB · Leanda Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 113,1 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 113.1m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/leanda%2Bab/5565144119"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://genomsyn.se/foretag/5565144119-leanda-aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Lysekil",
+    "id": "ica-supermarket-lysekil",
+    "cat": "food",
+    "scope": "Matforum i Lysekil AB · Lysica Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 136,5 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 136.5m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lysica-aktiebolag/lysekil/livsmedel/2K1Y0W6I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/lysica%2Bab/5566155270"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/lysica%2Bab%2Bica%2Bsupermarket/lysekil/kggortxe"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "VBG Group",
+    "id": "vbg-group",
+    "cat": "auto",
+    "scope": "VBG Group AB · Ledson Lights AB · Diodhuset",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 115,4 mkr i omsättning 2025 i Ledson Lights AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 115.4m turnover in 2025 at Ledson Lights AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ledson-lights-ab/%C3%A5storp/bilar/2K2OTJ7I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.vbggroup.com/en/media/press-releases/vbg-group-acquires-ledson-lights-ab"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.diodhuset.se/terms"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Nära Älvsjö",
+    "id": "ica-nara-alvsjo",
+    "cat": "food",
+    "scope": "C & C Dahls Holding AB · Livskvalitet Christer Dahl AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 119,4 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 119.4m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/livskvalitet-christer-dahl-ab/%C3%A4lvsj%C3%B6/livsmedel/2KGAWBFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590270491-Livskvalitet_Christer_Dahl_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/nara/stockholm/ica-nara-alvsjo-1004436/om-oss/var-historia/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lättviktsmotor",
+    "id": "lattviktsmotor",
+    "cat": "home",
+    "scope": "Arrow Invest AB · Lättviktsmotor N Hyr AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 110,6 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 110.6m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/l%C3%A4ttviktsmotor-n-hyr-ab/norrt%C3%A4lje/j%C3%A4rnvaror/2K006N6I5YEU5"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562896802-Lattviktsmotor_N_Hyr_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lattviktsmotor.se/page/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "M & M Caravane",
+    "id": "m-m-caravane",
+    "cat": "auto",
+    "scope": "M & M Caravane Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 238,4 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 238.4m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564071834-M_%26_M_Caravane_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/m-m-caravane-aktiebolag/v%C3%A4ster%C3%A5s/husvagnar-husbilar/2K0PDAYI5YF8H"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Klostergatan",
+    "id": "ica-supermarket-klostergatan",
+    "cat": "food",
+    "scope": "MA Invest AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 113,4 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 113.4m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5567680110-MA_Invest_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-supermarket-klostergatan-mmsxiijp"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Telefonplan",
+    "id": "ica-supermarket-telefonplan",
+    "cat": "food",
+    "scope": "Ludvika MatMarknad AB · Matbutiken Telefonplan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 104,8 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 104.8m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-telefonplan-ab/h%C3%A4gersten/livsmedel/2KGGPVBI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590693148-Ludvika_MatMarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "PlatinumCars",
+    "id": "platinumcars",
+    "cat": "auto",
+    "scope": "Huthe Holding AB · PLC Invest AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 790,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 790.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/plc-invest-ab/-/f%C3%B6retagsutveckling/2K29RZSI5YEHU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566703608-PLC_Invest_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://platinumcars.se/pages/contact"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "REF Stockholm",
+    "id": "ref-stockholm",
+    "cat": "beauty",
+    "scope": "Malmafladen Förvaltning AB · REF International AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 116,4 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 116.4m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ref-international-ab/stockholm/kosmetik-parfym-och-fris%C3%B6rartiklar/2K2S1TLI63IIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567556153-REF_International_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.refstockholm.com/en-se/pages/terms"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Grube / SKOGMA",
+    "id": "grube-skogma",
+    "cat": "other",
+    "scope": "GRUBE group · Skogsmateriel-Nordforest AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 153,5 mkr i omsättning 2025 i Skogsmateriel-Nordforest AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 153.5m turnover in 2025 at Skogsmateriel-Nordforest AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/skogsmateriel-nordforest-aktiebolag/hammerdal/postordere-handel/2K1Q839I5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://skogma.se/om-oss/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://skogma.se/koepvillkor/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ulf Törnestrand",
+    "id": "ulf-tornestrand",
+    "cat": "food",
+    "scope": "Ulf Törnestrand Aktiebolag · independent grocery retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 102,9 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 102.9m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5562353150-Ulf_Tornestrand_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bolagsfilter.se/bolag/5562353150"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.boolag.se/bolag/Ulf%20T%C3%B6rnestrand%20AB/5562353150/1dbe20d2-efa9-42fa-8920-626630b0a6e8"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
