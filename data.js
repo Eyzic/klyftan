@@ -29803,3 +29803,193 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Drönarbutiken",
+    "id": "dronarbutiken",
+    "cat": "electronics",
+    "scope": "AMKVO AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 119,1 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 119.1m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.alltombolag.se/foretag/amkvo-ab-556979-5551"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569795551-AMKVO_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://dronarbutiken.se/pages/kopevillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Frändefors Oljehall",
+    "id": "frandefors-oljehall",
+    "cat": "auto",
+    "scope": "Frändefors Oljehall AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 124,6 mkr i nettoomsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 124.6m net turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/fr%C3%A4ndefors-oljehall-ab/fr%C3%A4ndefors/butikshandel/2K0QL9SI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564128816-Frandefors_Oljehall_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/frandefors-oljehall-ab-cmrdhccgo"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Guldexperten Malmö",
+    "id": "guldexperten-malmo",
+    "cat": "fashion",
+    "scope": "Guldexperten Malmö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 183,4 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 183.4m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5594356247-Guldexperten_Malmo_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://guldexperten.se/smycken/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://guldexperten.se/villkor/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lundblads Bränsle",
+    "id": "lundblads-bransle",
+    "cat": "auto",
+    "scope": "Lundblads Bränsle AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 105,1 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 105.1m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/lundblads-br%C3%A4nsle-ab/alings%C3%A5s/butikshandel/2JZIMLOI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562077676-Lundblads_Bransle_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://lbolja.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Interfood Malmö",
+    "id": "interfood-malmo",
+    "cat": "food",
+    "scope": "RoCents Interfood AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 106,6 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 106.6m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/rocents-interfood-ab/malm%C3%B6/k%C3%B6ttprodukter-slakteriprodukter/2KHNUSCI5YFPW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5592554652-RoCents_Interfood_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://restaurang.malmo.se/OL2Webbforms/Shops/Show/604"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Tobacconist Store Malmö",
+    "id": "tobacconist-store-malmo",
+    "cat": "other",
+    "scope": "Novus Ordo Mundi AB · Tobacconist Store i Malmö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 157,4 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 157.4m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tobacconist-store-i-malm%C3%B6-ab/malm%C3%B6/tobak/2KH1VWNI5YIBJ"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591529671-Tobacconist_Store_i_Malmo_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://restaurang.malmo.se/OL2Webbforms/Shops/Show/1187"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
