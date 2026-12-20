@@ -7613,5 +7613,277 @@
         "url": "https://www.ratsit.se/5565193660-Anders_Gustafsson_Livs_Aktiebolag"
       }
     ]
+  },
+  {
+    "name": "Djurfarmacia",
+    "scope": "Djurfarmacia Sverige AB · independent pharmacy",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/djurfarmacia-sverige-ab/trollh%C3%A4ttan/butikshandel/2K2MZ2XI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567319321-Djurfarmacia_Sverige_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.djurfarmacia.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Handelshuset Åke Karlsson",
+    "scope": "CMK Livs AB · AB Handelshuset Åke Karlsson i Svedala",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ab-handelshuset-%C3%A5ke-karlsson-i-svedala/svedala/livsmedel/2JZKCQBI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562158195-AB_Handelshuset_Ake_Karlsson_i_Svedala"
+      }
+    ]
+  },
+  {
+    "name": "Göksäter",
+    "scope": "Aktiebolaget Arvid Eriksson · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aktiebolaget-arvid-eriksson/hen%C3%A5n/detaljhandel-annat/2JYZMVTI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561191577-Aktiebolaget_Arvid_Eriksson"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/arvid-eriksson-goksater-kcqvxdlst"
+      }
+    ]
+  },
+  {
+    "name": "Bengt i Örkelljunga",
+    "scope": "Bengt i Örkelljunga Aktiebolag · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bengt-i-%C3%B6rkelljunga-aktiebolag/%C3%B6rkelljunga/husvagnar-husbilar/2JZ6APDI5YF8H"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561502385-Bengt_i_Orkelljunga_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.fragus.com/se/om-oss/vara-partners-och-kunder/bengt-i-orkelljunga/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Gamleby",
+    "scope": "BF Livs Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bf-livs-aktiebolag/gamleby/livsmedel/2K1HBPHI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565376133-BF_Livs_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://vakanser.se/jobb/sommarjobba%2Bsom%2Bbutiksmedarbetare%2Bi%2Bgamleby%2B3/"
+      }
+    ]
+  },
+  {
+    "name": "BGF-butikerna",
+    "scope": "BGF Invest AB · BGF-butikerna i Linköping AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bgf-butikerna-i-link%C3%B6ping-ab/link%C3%B6ping/livsmedel/2K1GCGDI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565330445-BGF_butikerna_i_Linkoping_AB"
+      }
+    ]
+  },
+  {
+    "name": "Boströms",
+    "scope": "Nedobtam Livs AB · Boström Centrum Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bostr%C3%B6m-centrum-aktiebolag/lilla-edet/livsmedel/2JYRV1UI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/bostr%C3%B6m%2Bcentrum%2Bab/5560828914"
+      }
+    ]
+  },
+  {
+    "name": "Citybutikerna i Göteborg",
+    "scope": "S Cherif Holding AB · Citybutikerna Direkt i Göteborg AB · Citybutikerna i Göteborg AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/citybutikerna-direkt-i-g%C3%B6teborg-ab/g%C3%B6teborg/livsmedel/2K2CEN8I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566826276-Citybutikerna_Direkt_i_Goteborg_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/citybutikerna%2Bi%20g%C3%B6teborg%20aktiebolag/5565724506"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Södra Sandby",
+    "scope": "EAD Holding AB · EAD Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ead-livs-ab/s%C3%B6dra-sandby/livsmedel/2K2L66CI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567235204-EAD_Livs_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-kvantum-sodra-sandby-kcqudkmu"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Odengatan",
+    "scope": "Emelie Lindholm Livs AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/emelie-lindholm-livs-ab/stockholm/livsmedel/2K1YCIXI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566170345-Emelie_Lindholm_Livs_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/emelie%2Blindholm%2Blivs%2Bab/5566170345"
+      }
+    ]
+  },
+  {
+    "name": "Ess-Farin",
+    "scope": "Ess-Farin Aktiebolag · independent grocery retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ess-farin-aktiebolag/%C3%A5rsta/livsmedel/2JZFM8BI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561937227-Ess_Farin_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Einifer Livs",
+    "scope": "Einifer AB · Einifer Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/einifer-livs-ab/hemse/livsmedel/2KI6WOUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593443582-Einifer_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Olskroken",
+    "scope": "Ekenbergs Livs AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ekenbergs-livs-ab/g%C3%B6teborg/livsmedel/2JYSCNII5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560851726-Ekenbergs_Livs_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ekenbergs%2Blivs%2Bab/5560851726"
+      }
+    ]
+  },
+  {
+    "name": "Ekängens Matmarknad",
+    "scope": "Ekängens Matmarknad AB · independent grocery retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ek%C3%A4ngens-matmarknad-ab/eskilstuna/livsmedel/2K3ZBDYI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569574758-Ekangens_Matmarknad_AB"
+      }
+    ]
+  },
+  {
+    "name": "Eslövs Matmarknad",
+    "scope": "Eslövs Matmarknad AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/esl%C3%B6vs-matmarknad-ab/esl%C3%B6v/livsmedel/2K22HAZI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5566363163-Eslovs_Matmarknad_AB"
+      }
+    ]
   }
 ]
