@@ -29993,3 +29993,146 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Bilgrossen i Sverige",
+    "id": "bilgrossen-i-sverige",
+    "cat": "auto",
+    "scope": "Fugada Invest AB · Bilgrossen i Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 432,4 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 432.4m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilgrossen-i-sverige-ab/t%C3%A4by/bilar/2K3RP1AI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bilgrossen.nu/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Boxbollen",
+    "id": "boxbollen",
+    "cat": "sport",
+    "scope": "Eriksson Bros AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 334,7 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 334.7m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/eriksson%2Bbros%2Bab/5591793277"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://boxbollen.com/sv/pages/terms-and-conditions"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "H.S.N Tobakshandel i Malmö",
+    "id": "h-s-n-tobakshandel-i-malmo",
+    "cat": "other",
+    "scope": "H.S.N Tobakshandel i Malmö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 109,2 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 109.2m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5569007775-H.S.N_Tobakshandel_i_Malmo_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://restaurang.malmo.se/OL2Webbforms/Shops/Show/263"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Leancom Group",
+    "id": "leancom-group",
+    "cat": "other",
+    "scope": "QSR Holding AB · LeanCom AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 394,4 mkr i omsättning 2025 i LeanCom AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 394.4m turnover in 2025 at LeanCom AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/leancom-ab/%C3%B6stersund/tobak/2KI1YU4I5YIBJ"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://leancomgroup.com/companies"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://leancomgroup.com/legal"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nordic Empire",
+    "id": "nordic-empire",
+    "cat": "other",
+    "scope": "Nordic Empire AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 128,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 128.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordic-empire-ab/stockholm/detaljhandel-annat/2KHTKZJI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://ehandel.com/nordic-empire-increases-turnover-to-sek-128-million-in-2025/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

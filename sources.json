@@ -16469,5 +16469,89 @@
         "url": "https://restaurang.malmo.se/OL2Webbforms/Shops/Show/1187"
       }
     ]
+  },
+  {
+    "name": "Bilgrossen i Sverige",
+    "scope": "Fugada Invest AB · Bilgrossen i Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilgrossen-i-sverige-ab/t%C3%A4by/bilar/2K3RP1AI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bilgrossen.nu/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Boxbollen",
+    "scope": "Eriksson Bros AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/eriksson%2Bbros%2Bab/5591793277"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://boxbollen.com/sv/pages/terms-and-conditions"
+      }
+    ]
+  },
+  {
+    "name": "H.S.N Tobakshandel i Malmö",
+    "scope": "H.S.N Tobakshandel i Malmö AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5569007775-H.S.N_Tobakshandel_i_Malmo_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://restaurang.malmo.se/OL2Webbforms/Shops/Show/263"
+      }
+    ]
+  },
+  {
+    "name": "Leancom Group",
+    "scope": "QSR Holding AB · LeanCom AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/leancom-ab/%C3%B6stersund/tobak/2KI1YU4I5YIBJ"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://leancomgroup.com/companies"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://leancomgroup.com/legal"
+      }
+    ]
+  },
+  {
+    "name": "Nordic Empire",
+    "scope": "Nordic Empire AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordic-empire-ab/stockholm/detaljhandel-annat/2KHTKZJI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://ehandel.com/nordic-empire-increases-turnover-to-sek-128-million-in-2025/"
+      }
+    ]
   }
 ]
