@@ -25668,3 +25668,528 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Polargrossen",
+    "id": "polargrossen",
+    "cat": "other",
+    "scope": "Polargrossen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 547,99 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 547.99m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/polargrossen-ab/haparanda/butikshandel/2K1PNKNI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565764759-Polargrossen_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Paroy",
+    "id": "paroy",
+    "cat": "auto",
+    "scope": "Hw Energi AB · Paroy AB · Svenska Oljebolaget Energi AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 550,06 mkr i omsättning 2025 i Svenska Oljebolaget Energi AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 550.06m turnover in 2025 at Svenska Oljebolaget Energi AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/svenska-oljebolaget-energi-ab/anderstorp/butikshandel/2K2HYMII63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/svenska%2Boljebolaget%2Benergi%2Bab/5567085450"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://paroy.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "AoS",
+    "id": "aos",
+    "cat": "food",
+    "scope": "EkLin Holding AB · ASoP Invest AB · AoS AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 73 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 73 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aos-ab/sollentuna/butikshandel/2K2FIX3I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/aos%2Bab/5566971783"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Fantastica",
+    "id": "fantastica",
+    "cat": "food",
+    "scope": "EMALG Invest AB · Fantastica AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 67 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 67 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fantastica-ab/bolln%C3%A4s/livsmedel/2KICJSUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/fantastica%2Bab/5593706814"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kjell Gunnarsson",
+    "id": "kjell-gunnarsson",
+    "cat": "food",
+    "scope": "Kjell Gunnarsson AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 61 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 61 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5565149530-Kjell_Gunnarsson_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565149530-Kjell_Gunnarsson_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "World of Toys",
+    "id": "world-of-toys",
+    "cat": "other",
+    "scope": "Motiv Stockholm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 75 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 75 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/motiv-stockholm-ab/stockholm/butikshandel/2K2AJFOI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://news.cision.com/se/world-of-toys/r/leksaksaffaren-trotsar-butiksdoden---oppnar-jattebutik-i-gallerian%2Cc2973049"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Målericentralen Väst",
+    "id": "malericentralen-vast",
+    "cat": "home",
+    "scope": "Limhamnshus Vessinge AB · Limhamnshus Industri AB · Målericentralen Väst AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 117 anställda i Målericentralen Väst AB enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 117 employees at Målericentralen Väst AB according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/m%C3%A5lericentralen-v%C3%A4st-ab/partille/butikshandel/2JYUBABI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560943267-Malericentralen_Vast_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kids Brand Store",
+    "id": "kids-brand-store",
+    "cat": "fashion",
+    "scope": "Original Brands Sweden AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 71 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 71 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/original-brands-sweden-ab/v%C3%A4ster%C3%A5s/konfektion/2K3924JI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://kidsbrandstore.se/page/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Peter Danielsson Förvaltning",
+    "id": "peter-danielsson-forvaltning",
+    "cat": "food",
+    "scope": "Peter Danielsson Förvaltning Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 66 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 66 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/peter-danielsson-f%C3%B6rvaltning-aktiebolag/k%C3%B6ping/livsmedel/2K19FBNI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Pelle P",
+    "id": "pelle-p",
+    "cat": "fashion",
+    "scope": "Saelma & Co AB · PPY Production AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 63 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 63 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ppy-production-ab/billdal/konfektion/2K2DX3TI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.pellepetterson.com/sv-se/integritetpolicy/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ppy%2Bproduction%2Bab/5566896857"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Selmtec",
+    "id": "selmtec",
+    "cat": "food",
+    "scope": "Dennerlöv Invest AB · Selmtec AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 63 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 63 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/selmtec-ab/ronneby/livsmedel/2K16CXHI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/selmtec%2Bab/5564864501"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Kvantum Höganäs",
+    "id": "ica-kvantum-hoganas",
+    "cat": "food",
+    "scope": "Carambola AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 254,0 mkr i omsättning räkenskapsåret 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 254.0m turnover FY2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/carambola%2Bab/5591566103"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Ålidhem",
+    "id": "ica-supermarket-alidhem",
+    "cat": "food",
+    "scope": "Guldstaden Saluhall AB · Cum tempore AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 129,6 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 129.6m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5591720346-Cum_tempore_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/cum%2Btempore%20ab/5591720346"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ducorp",
+    "id": "ducorp",
+    "cat": "food",
+    "scope": "Ducorp AB · Ducorp Invest AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 235,7 mkr i nettoomsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 235.7m net turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/ducorp-invest-ab/stockholm/livsmedel/2JZ3HQUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/ducorp-invest-ab/stockholm/livsmedel/2JZ3HQUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ducorp%2Binvest%2Bab/5561371542"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Esplanadia Food & Beverage",
+    "id": "esplanadia-food-beverage",
+    "cat": "food",
+    "scope": "Esplanadia Food & Beverage Förvaltnings AB · Esplanadia Food & Beverage AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 72 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 72 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/esplanadia-food-beverage-aktiebolag/stockholm/livsmedel/2K18C48I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/esplanadia%2Bfood%2Boch%2Bbeverage%2Bab/5564956760"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ecino Invest",
+    "id": "ecino-invest",
+    "cat": "food",
+    "scope": "Luleå Lågprishandel AB · Ecino Invest AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 50 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 50 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5569484321-Ecino_Invest_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/ecino-invest-ab/boden/livsmedel/2K3XDLTI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Engelmanns Sweden",
+    "id": "engelmanns-sweden",
+    "cat": "food",
+    "scope": "Engelmanns Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 232,4 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 232.4m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://foretagskoll.se/bolag/engelmanns-sweden-ab-5567507511"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/engelmanns-sweden-ab/kungs%C3%A4ngen/butikshandel/2K2R0AFI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567507511-Engelmanns_Sweden_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Favoriten",
+    "id": "ica-favoriten",
+    "cat": "food",
+    "scope": "Favoritens Förvaltning AB · Favvan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 149,0 mkr i omsättning räkenskapsåret 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 149.0m turnover FY2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/favvan%2Bab/5562986603"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/favvan-aktiebolag/%C3%A5kersberga/livsmedel/2K023XNI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Food Market",
+    "id": "food-market",
+    "cat": "food",
+    "scope": "Food Market AB · Food Market i Stockholm AB · independent grocery group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 180,4 mkr i omsättning 2025 i Food Market i Stockholm AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 180.4m turnover in 2025 at Food Market i Stockholm AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/food%2Bmarket%20i%20stockholm%20aktiebolag/5562619998"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/hemkop-huddinge-louddjlgo"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

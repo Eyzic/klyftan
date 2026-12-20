@@ -13813,5 +13813,317 @@
         "url": "https://www.lindroths.se/"
       }
     ]
+  },
+  {
+    "name": "Polargrossen",
+    "scope": "Polargrossen AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/polargrossen-ab/haparanda/butikshandel/2K1PNKNI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565764759-Polargrossen_AB"
+      }
+    ]
+  },
+  {
+    "name": "Paroy",
+    "scope": "Hw Energi AB · Paroy AB · Svenska Oljebolaget Energi AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/svenska-oljebolaget-energi-ab/anderstorp/butikshandel/2K2HYMII63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/svenska%2Boljebolaget%2Benergi%2Bab/5567085450"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://paroy.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "AoS",
+    "scope": "EkLin Holding AB · ASoP Invest AB · AoS AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aos-ab/sollentuna/butikshandel/2K2FIX3I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/aos%2Bab/5566971783"
+      }
+    ]
+  },
+  {
+    "name": "Fantastica",
+    "scope": "EMALG Invest AB · Fantastica AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fantastica-ab/bolln%C3%A4s/livsmedel/2KICJSUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/fantastica%2Bab/5593706814"
+      }
+    ]
+  },
+  {
+    "name": "Kjell Gunnarsson",
+    "scope": "Kjell Gunnarsson AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5565149530-Kjell_Gunnarsson_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565149530-Kjell_Gunnarsson_AB"
+      }
+    ]
+  },
+  {
+    "name": "World of Toys",
+    "scope": "Motiv Stockholm AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/motiv-stockholm-ab/stockholm/butikshandel/2K2AJFOI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://news.cision.com/se/world-of-toys/r/leksaksaffaren-trotsar-butiksdoden---oppnar-jattebutik-i-gallerian%2Cc2973049"
+      }
+    ]
+  },
+  {
+    "name": "Målericentralen Väst",
+    "scope": "Limhamnshus Vessinge AB · Limhamnshus Industri AB · Målericentralen Väst AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/m%C3%A5lericentralen-v%C3%A4st-ab/partille/butikshandel/2JYUBABI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560943267-Malericentralen_Vast_AB"
+      }
+    ]
+  },
+  {
+    "name": "Kids Brand Store",
+    "scope": "Original Brands Sweden AB · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/original-brands-sweden-ab/v%C3%A4ster%C3%A5s/konfektion/2K3924JI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://kidsbrandstore.se/page/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Peter Danielsson Förvaltning",
+    "scope": "Peter Danielsson Förvaltning Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/peter-danielsson-f%C3%B6rvaltning-aktiebolag/k%C3%B6ping/livsmedel/2K19FBNI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Pelle P",
+    "scope": "Saelma & Co AB · PPY Production AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ppy-production-ab/billdal/konfektion/2K2DX3TI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.pellepetterson.com/sv-se/integritetpolicy/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ppy%2Bproduction%2Bab/5566896857"
+      }
+    ]
+  },
+  {
+    "name": "Selmtec",
+    "scope": "Dennerlöv Invest AB · Selmtec AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/selmtec-ab/ronneby/livsmedel/2K16CXHI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/selmtec%2Bab/5564864501"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Höganäs",
+    "scope": "Carambola AB · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/carambola%2Bab/5591566103"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Ålidhem",
+    "scope": "Guldstaden Saluhall AB · Cum tempore AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5591720346-Cum_tempore_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/cum%2Btempore%20ab/5591720346"
+      }
+    ]
+  },
+  {
+    "name": "Ducorp",
+    "scope": "Ducorp AB · Ducorp Invest AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/ducorp-invest-ab/stockholm/livsmedel/2JZ3HQUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/ducorp-invest-ab/stockholm/livsmedel/2JZ3HQUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ducorp%2Binvest%2Bab/5561371542"
+      }
+    ]
+  },
+  {
+    "name": "Esplanadia Food & Beverage",
+    "scope": "Esplanadia Food & Beverage Förvaltnings AB · Esplanadia Food & Beverage AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/esplanadia-food-beverage-aktiebolag/stockholm/livsmedel/2K18C48I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/esplanadia%2Bfood%2Boch%2Bbeverage%2Bab/5564956760"
+      }
+    ]
+  },
+  {
+    "name": "Ecino Invest",
+    "scope": "Luleå Lågprishandel AB · Ecino Invest AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5569484321-Ecino_Invest_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/ecino-invest-ab/boden/livsmedel/2K3XDLTI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Engelmanns Sweden",
+    "scope": "Engelmanns Sweden AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://foretagskoll.se/bolag/engelmanns-sweden-ab-5567507511"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/engelmanns-sweden-ab/kungs%C3%A4ngen/butikshandel/2K2R0AFI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567507511-Engelmanns_Sweden_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Favoriten",
+    "scope": "Favoritens Förvaltning AB · Favvan AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/favvan%2Bab/5562986603"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/favvan-aktiebolag/%C3%A5kersberga/livsmedel/2K023XNI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Food Market",
+    "scope": "Food Market AB · Food Market i Stockholm AB · independent grocery group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/food%2Bmarket%20i%20stockholm%20aktiebolag/5562619998"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/hemkop-huddinge-louddjlgo"
+      }
+    ]
   }
 ]
