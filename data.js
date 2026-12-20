@@ -22489,3 +22489,816 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Otto Olssons Bil",
+    "id": "otto-olssons-bil",
+    "cat": "auto",
+    "scope": "Otto Olssons Holding AB · Otto Olssons Bil Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 266,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 266.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/otto-olssons-bil-aktiebolag/tomelilla/bilar/2JYOUSFI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ocklinds Livs",
+    "id": "ocklinds-livs",
+    "cat": "food",
+    "scope": "YCNDBSOYA AB · Ocklinds Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 210,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 210.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ocklinds-livs-ab/%C3%A5re/livsmedel/2K2X12JI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567788459-Ocklinds_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Orient Food i Malmö",
+    "id": "orient-food-i-malmo",
+    "cat": "food",
+    "scope": "Orient Food i Skåne Holding AB · Orient Food i Malmö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 147,5 mkr 2024. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 147.5m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/orient-food-i-malm%C3%B6-ab/malm%C3%B6/livsmedel/2KHBI1EI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591978258-Orient_Food_i_malmo_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "P Å Lågprishandel",
+    "id": "p-a-lagprishandel",
+    "cat": "food",
+    "scope": "P Å Lågprishandel AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 114,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 114.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5566120837-P_A_Lagprishandel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "PA & PE i Piteå",
+    "id": "pa-pe-i-pitea",
+    "cat": "electronics",
+    "scope": "PA & PE i Piteå AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 122,5 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 122.5m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5567242333-PA_%26_PE_i_Pitea_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567242333-PA_%26_PE_i_Pitea_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "PAJO Livs i Visby",
+    "id": "pajo-livs-i-visby",
+    "cat": "food",
+    "scope": "PAVE Livs i Visby AB · PAJO Livs i Visby AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 116,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 116.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/pajo-livs-i-visby-ab/visby/butikshandel/2KGDWP1I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590410949-PAJO_Livs_i_Visby_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Per Sjögren Livs",
+    "id": "per-sjogren-livs",
+    "cat": "food",
+    "scope": "Per Sjögren Livs AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 113,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 113.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/per-sj%C3%B6gren-livs-ab/saltsj%C3%B6baden/livsmedel/2K1G2YUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565318150-Per_Sjogren_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bylunds Bil",
+    "id": "bylunds-bil",
+    "cat": "auto",
+    "scope": "PHOG Bylunds Bil AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 159,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 159.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/phog-bylunds-bil-ab/asarum/bilar/2K00ILII5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562912294-PHOG_Bylunds_Bil_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "PR Husbilar",
+    "id": "pr-husbilar",
+    "cat": "auto",
+    "scope": "PR Husbilar AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 275,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 275.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/pr-husbilar-ab/sollebrunn/husvagnar-husbilar/2K0B5XOI5YF8H"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563409100-PR_Husbilar_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://prhusbilar.com/om-pr-husbilar/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Prima Livs i Sävedalen",
+    "id": "prima-livs-i-savedalen",
+    "cat": "food",
+    "scope": "Prima Livs i Sävedalen Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 102,2 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 102.2m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/prima-livs-i-s%C3%A4vedalen-aktiebolag/s%C3%A4vedalen/livsmedel/2K1ZVY9I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566242177-Prima_Livs_i_Savedalen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Prästgatans Livs",
+    "id": "prastgatans-livs",
+    "cat": "food",
+    "scope": "Strandlivs AB · Prästgatans Livs Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 101,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 101.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/pr%C3%A4stgatans-livs-aktiebolag/eksj%C3%B6/livsmedel/2K108QLI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564579133-Prastgatans_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Pool Store",
+    "id": "pool-store",
+    "cat": "home",
+    "scope": "Regnér Zetterlund Holding AB · Pool Store Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 137,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 137.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/pool-store-sverige-ab/t%C3%A4by/j%C3%A4rnvaror/2K2IQC2I5YEU5"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567121362-Pool_Store_Sverige_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ProBike",
+    "id": "probike",
+    "cat": "auto",
+    "scope": "Ingenjörsfirma Strauch AB · ProBike Scandinavia AB · ProBike Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 151,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 151.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/probike-sverige-ab/t%C3%A4by/detaljhandel/2K009UWI63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/probike%2Bsverige%20ab/5562900968"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.probikebutiken.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Övertorneå",
+    "id": "ica-supermarket-overtornea",
+    "cat": "food",
+    "scope": "Proffsmat i Övertorneå Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 100,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 100.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5565798302-Proffsmat_i_Overtornea_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.eniro.se/ica%2Bsupermarket%2B%C3%B6vertorne%C3%A5%2B%C3%B6vertorne%C3%A5/4199163/firma"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Protein.se",
+    "id": "protein-se",
+    "cat": "health",
+    "scope": "Protein Com AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 166,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 166.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/protein-com-ab/malm%C3%B6/livsmedel/2KGOA9VI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590895107-Protein_Com_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://protein.se/betalningsvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ProteinBolaget",
+    "id": "proteinbolaget",
+    "cat": "health",
+    "scope": "e-Business Partner Norden AB · ProteinBolaget i Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 244,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 244.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/proteinbolaget-i-sverige-ab/karlskoga/postordere-handel/2K3JP6CI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://insajts.se/bolag/5568846132-proteinbolaget-i-sverige-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "RA Motor",
+    "id": "ra-motor",
+    "cat": "auto",
+    "scope": "Spash Holding AB · R A Motor AB · R A Motor Stockholm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 545,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 545.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/r-a-motor-ab/uppsala/bilar/2K1K7FYI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565510574-R_A_Motor_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590241518-R_A_Motor_Stockholm_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://ramotor.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "RA Motor Stockholm · Knivsta Motor",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "RA Motor Stockholm",
+          "Knivsta Motor"
+        ],
+        "url": "https://ramotor.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Rapsbaggens Livs",
+    "id": "rapsbaggens-livs",
+    "cat": "food",
+    "scope": "Mat är livet Norrköping Aktiebolag · Rapsbaggens Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 117,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 117.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/rapsbaggens-livs-ab/norrk%C3%B6ping/butikshandel/2K1ODQDI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565705349-Rapsbaggens_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Reer Livsmedel",
+    "id": "reer-livsmedel",
+    "cat": "food",
+    "scope": "Reer Livsmedel AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 105,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 105.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/reer-livsmedel-ab/simrishamn/livsmedel/2K1XCWHI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566124177-Reer_Livsmedel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Renmarkstorgets Varuhall",
+    "id": "renmarkstorgets-varuhall",
+    "cat": "food",
+    "scope": "Renmarkstorgets Varuhall i Umeå AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 102,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 102.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/renmarkstorgets-varuhall-i-ume%C3%A5-ab/ume%C3%A5/livsmedel/2JZLXPCI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562232032-Renmarkstorgets_Varuhall_i_Umea_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "RW Motor",
+    "id": "rw-motor",
+    "cat": "auto",
+    "scope": "RW Motor AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 322,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 322.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5593652612-RW_Motor_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/rw-motor-ab/knivsta/bilar/2KIBDZ8I5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Riksgränsen Livs",
+    "id": "riksgransen-livs",
+    "cat": "food",
+    "scope": "Första Butiken i Riksgränsen AB · Riksgränsen Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 164,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 164.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/riksgr%C3%A4nsen-livs-ab/riksgr%C3%A4nsen/livsmedel/2K3T4YUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569286502-Riksgransen_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Rosens Handel",
+    "id": "rosens-handel",
+    "cat": "food",
+    "scope": "Rosens Handel AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 132,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 132.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5569622680-Rosens_Handel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/rosens-handel-ab/huskvarna/butikshandel/2K40CD4I63ILL"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Roslagstull",
+    "id": "ica-roslagstull",
+    "cat": "food",
+    "scope": "Rootstone Holding AB · Roslagstull Mat AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 104,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 104.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/roslagstull-mat-ab/stockholm/livsmedel/2K18C4QI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564956778-Roslagstull_Mat_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "S U Livs",
+    "id": "s-u-livs",
+    "cat": "food",
+    "scope": "S U Livs AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 108,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 108.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/s-u-livs-ab/malm%C3%B6/livsmedel/2K236FSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566395736-S_U_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Snötorgets Matbutik",
+    "id": "snotorgets-matbutik",
+    "cat": "food",
+    "scope": "Snötorgets Matbutik AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 196,1 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 196.1m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sn%C3%B6torgets-matbutik-ab/s%C3%A4len/livsmedel/2K29HXPI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://kollaforetaget.se/foretag/snotorgets-matbutik-ab-5566690573/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stocken Livs i Mjölby",
+    "id": "stocken-livs-i-mjolby",
+    "cat": "food",
+    "scope": "Stocken Livs i Mjölby AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 150,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 150.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stocken-livs-i-mj%C3%B6lby-ab/mj%C3%B6lby/livsmedel/2K1YUFDI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566193545-Stocken_Livs_i_Mjolby_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Strömbergs Bil",
+    "id": "strombergs-bil",
+    "cat": "auto",
+    "scope": "L I R Holding AB · Strömbergs Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 186,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 186.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/str%C3%B6mbergs-bil-ab/kalix/bilar/2K03YFRI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563072791-Strombergs_Bil_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Sture Nilssons Bil",
+    "id": "sture-nilssons-bil",
+    "cat": "auto",
+    "scope": "Essen Hammenhög Holding AB · Sture Nilssons Bil Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 145,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 145.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sture-nilssons-bil-aktiebolag/hammenh%C3%B6g/bilar/2JYX9MBI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561081075-Sture_Nilssons_Bil_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
