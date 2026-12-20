@@ -28227,3 +28227,398 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "ICA Supermarket Vårberg C",
+    "id": "ica-supermarket-varberg-c",
+    "cat": "food",
+    "scope": "Välfrontat AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 110,7 mkr i nettoomsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 110.7m net turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5567900641-Valfrontat_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/stockholm/ica-supermarket-varberg-c-1003564/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Elgiganten Visby",
+    "id": "elgiganten-visby",
+    "cat": "electronics",
+    "scope": "Deltea AB · Wisby Consulting AB · independent Elgiganten franchise",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 111,9 mkr i nettoomsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 111.9m net turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://genomsyn.se/foretag/5566658232-wisby-consulting-ab"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.elgiganten.se/foretag/kundtjanst/gdpr-personuppgiftspolicy/personuppgiftspolicy-franchise"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Wowto",
+    "id": "wowto",
+    "cat": "auto",
+    "scope": "Wowto Holding AB · Wowto Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 735,8 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 735.8m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5566441068-Wowto_Sweden_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://wowto.com/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "AMCAP",
+    "id": "amcap",
+    "cat": "auto",
+    "scope": "AMCAP AB · car retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 350 mkr i nettoomsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 350m net turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.starkabolag.se/foretag/amcap-ab-556782-0971"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567820971-AMCAP_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.amcapgarage.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "AutoRemarketing Nordics",
+    "id": "autoremarketing-nordics",
+    "cat": "auto",
+    "scope": "AutoRemarketing Nordics AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 210,6 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 210.6m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/autoremarketing-nordics-ab/h%C3%B6rby/bilar/2K3SGD5I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569254617-AutoRemarketing_Nordics_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.blocket.se/mobility/dealer/172791/autoremarketing-nordics-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "BEWA",
+    "id": "bewa",
+    "cat": "other",
+    "scope": "BEWA Holding AB · BEWA Stockholm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 156,2 mkr i omsättning 2025 i BEWA Stockholm AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 156.2m turnover in 2025 at BEWA Stockholm AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bewa-stockholm-ab/%C3%B6sterhaninge/fritidsb%C3%A5tar-och-utrustning/2K40MAVI63IGA"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/organisation/bewa-stockholm-ab/%C3%B6sterhaninge/fritidsb%C3%A5tar-och-utrustning/2K40MAVI63IGA"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.jeanneau.com/agencies/1098-bewa-stockholm-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Sweed Beauty",
+    "id": "sweed-beauty",
+    "cat": "beauty",
+    "scope": "Beauty Pro AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 164,2 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 164.2m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5569606410-Beauty_Pro_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569606410-Beauty_Pro_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://sweedbeauty.se/pages/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ER Bil",
+    "id": "er-bil",
+    "cat": "auto",
+    "scope": "E.R. Bil i Nässjö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 229,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 229.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/e.r.-bil-i-n%C3%A4ssj%C3%B6-ab/n%C3%A4ssj%C3%B6/bilar/2K29EGKI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5566686068-E.R._Bil_i_Nassjo_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://erbil.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Epton Trading",
+    "id": "epton-trading",
+    "cat": "other",
+    "scope": "Kragsta Förvaltning AB · Epton Trading Aktiebolag · Club Car",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 118,9 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 118.9m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/epton-trading-aktiebolag/vallentuna/bilar/2JZJFELI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://gafsverige.se/vara-partners/epton-trading/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.clubcar.se/kontakt/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "GT Performance Cars",
+    "id": "gt-performance-cars",
+    "cat": "auto",
+    "scope": "NRY Holding AB · GT Performance Cars AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 506,0 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 506.0m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/gt-performance-cars-ab/vega/bilar/2KGSUEXI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591107833-GT_Performance_Cars_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://gtpcars.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Elman Invest",
+    "id": "elman-invest",
+    "cat": "electronics",
+    "scope": "Elman Invest i Köping AB · HK Vitvaror Stockholm AB · Hela Köket Stockholm AB · Elon Kungsgatan",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 115,7 mkr i omsättning 2025 i Hela Köket Stockholm AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 115.7m turnover in 2025 at Hela Köket Stockholm AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hela-k%C3%B6ket-stockholm-ab/stockholm/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2KG7TPUI63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590127154-Hela_Koket_Stockholm_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://elonkungsgatan.se/integritetspolicy/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "MR Stockholm",
+    "id": "mr-stockholm",
+    "cat": "food",
+    "scope": "Mr Stockholm AB · MELKY Skogås AB · MELY AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 118,2 mkr i omsättning 2025 i MELKY Skogås AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 118.2m turnover in 2025 at MELKY Skogås AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/melky-skog%C3%A5s-ab/jordbro/livsmedel/2K3GIVWI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567564728-MELY_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://alkt.huddinge.se/OL2Webbforms/Shops"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Miniprice Frölunda Torg",
+    "id": "miniprice-frolunda-torg",
+    "cat": "food",
+    "scope": "Miniprice Frölundatorg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 122,2 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 122.2m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/miniprice-fr%C3%B6lundatorg-ab/v%C3%A4stra-fr%C3%B6lunda/livsmedel/2KHNL4HI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5592542129-Miniprice_Frolundatorg_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.frolundatorg.se/butiker/alla-butiker/miniprice/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
