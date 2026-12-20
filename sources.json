@@ -8189,5 +8189,353 @@
         "url": "https://www.ratsit.se/5561875773-Hakan_Andersson_Livsmedel_Aktiebolag"
       }
     ]
+  },
+  {
+    "name": "ICA Maxi Härnösand",
+    "scope": "Forsa detaljhandel AB · Högakustens Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5593051096-Hogakustens_Stormarknad_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590650825-Forsa_detaljhandel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593051096-Hogakustens_Stormarknad_AB"
+      }
+    ]
+  },
+  {
+    "name": "Ingemar Larsson i Perstorp",
+    "scope": "Ingemar Larsson i Perstorp AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ingemar-larsson-i-perstorp-ab/perstorp/livsmedel/2JYDZZ6I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560182114-Ingemar_Larsson_i_Perstorp_AB"
+      }
+    ]
+  },
+  {
+    "name": "J Rosberg Livsmedel",
+    "scope": "J Rosberg Livsmedel AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/j-rosberg-livsmedel-ab/skan%C3%B6r/livsmedel/2JYSFGII5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560855362-J_Rosberg_Livsmedel_AB"
+      }
+    ]
+  },
+  {
+    "name": "Jessica Livs",
+    "scope": "UJUJ Holding AB · Jessica Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/jessica%2Blivs%2Bab/5565614061"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565614061-Jessica_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "Joakim Gustavsson Livsmedel",
+    "scope": "Joakim Gustavsson Holding AB · Joakim Gustavsson Livsmedel AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/joakim-gustavsson-livsmedel-ab/h%C3%A4sselby/livsmedel/2K1YTOSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566192588-Joakim_Gustavsson_Livsmedel_AB"
+      }
+    ]
+  },
+  {
+    "name": "Jojas Livs",
+    "scope": "Jojas Livs AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jojas-livs-ab/hedemora/livsmedel/2K21OIPI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566325857-Jojas_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "Kvantum Nacksta",
+    "scope": "Kvantum Nacksta AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kvantum-nacksta-ab/sundsvall/livsmedel/2K1O73EI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565696746-Kvantum_Nacksta_AB"
+      }
+    ]
+  },
+  {
+    "name": "Lindqvists Livs",
+    "scope": "IsElin Förvaltning AB · Lindqvists Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lindqvists-livs-ab/vimmerby/livsmedel/2JZDOQYI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590261763-IsElin_Forvaltning_AB"
+      }
+    ]
+  },
+  {
+    "name": "Listerhallen",
+    "scope": "Listerhallen Invest AB · Listerhallen Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/listerhallen-aktiebolag/s%C3%B6lvesborg/livsmedel/2K0UFLJI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/LISTERHALLEN%2BAKTIEBOLAG/5564308087"
+      }
+    ]
+  },
+  {
+    "name": "Landvetter Stormarknad",
+    "scope": "Landvetter Stormarknad AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/landvetter-stormarknad-ab/landvetter/livsmedel/2K1J6HPI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565462685-Landvetter_Stormarknad_AB"
+      }
+    ]
+  },
+  {
+    "name": "Lucu Food",
+    "scope": "Lucu Group AB · Lucu Food i Malmö Aktiebolag · Lucu Food i Helsingborg AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lucu-food-i-malm%C3%B6-aktiebolag/malm%C3%B6/m%C3%B6bler-hush%C3%A5llsartiklar-och-j%C3%A4rnvaror-agentur/2K2ET2VI63IJG"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590580501-Lucu_Group_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lucufood.se/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/lucu-food-i-helsingborg-ab/helsingborg/livsmedel/2KGBIRZI5YFWD"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5590580501-Lucu_Group_AB"
+      }
+    ]
+  },
+  {
+    "name": "Lycksele Mat",
+    "scope": "SH Livsmedel AB · Lycksele Mat AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lycksele-mat-ab/lycksele/livsmedel/2K2TPBNI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567633267-Lycksele_Mat_AB"
+      }
+    ]
+  },
+  {
+    "name": "Magnussons Livs i Tibro",
+    "scope": "Mat Mor AB · Magnussons livs i Tibro AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/magnussons-livs-i-tibro-ab/tibro/butikshandel/2JYN6I6I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560610478-Magnussons_livs_i_Tibro_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Malmborgs Erikslust",
+    "scope": "Malmborg Erikslust Holding AB · Malmborg Erikslust Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malmborg-erikslust-aktiebolag/malm%C3%B6/livsmedel/2JZ9TUAI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561667154-Malmborg_Erikslust_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica-historien.se/artiklar/ica-malmborgs-erikslust-malmo/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Malmborgs Caroli",
+    "scope": "Malmborgs Caroli City AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malmborgs-caroli-city-ab/malm%C3%B6/livsmedel/2K1SB7VI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565888715-Malmborgs_Caroli_City_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica-historien.se/artiklar/ica-malmborgs-caroli-malmo/"
+      }
+    ]
+  },
+  {
+    "name": "Markant i Markaryd",
+    "scope": "C.N Affärsutveckling AB · 3C Affärsutveckling AB · Markant i Markaryd Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/markant-i-markaryd-aktiebolag/markaryd/livsmedel/2JZALDWI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/markant%2Bi%20markaryd%20aktiebolag/5561702852"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum MM Skene",
+    "scope": "Mat i Mark Holding AB · Mat i Mark AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mat-i-mark-ab/skene/livsmedel/2JYK1IYI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560464058-Mat_i_Mark_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00870/mat-i-mark-ab"
+      }
+    ]
+  },
+  {
+    "name": "Matbolaget i Järvsö",
+    "scope": "Järvsö Mat Center AB · Matbolaget i Järvsö AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbolaget-i-j%C3%A4rvs%C3%B6-ab/j%C3%A4rvs%C3%B6/livsmedel/2K1FQG5I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565301925-Matbolaget_i_Jarvso_AB"
+      }
+    ]
+  },
+  {
+    "name": "Matmeckarna",
+    "scope": "Matmeckarna AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmeckarna-ab/lund/livsmedel/2JZX62HI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5562756089-Matmeckarna_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Mellbystrand",
+    "scope": "Mellby Retail AB · Maxi i Mellbystrand AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/maxi-i-mellbystrand-ab/mellbystrand/livsmedel/2K1L27KI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565550448-Maxi_i_Mellbystrand_AB"
+      }
+    ]
   }
 ]

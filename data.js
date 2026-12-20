@@ -16038,3 +16038,585 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "ICA Maxi Härnösand",
+    "id": "ica-maxi-harnosand",
+    "cat": "food",
+    "scope": "Forsa detaljhandel AB · Högakustens Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 256,6 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 256.6m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5593051096-Hogakustens_Stormarknad_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590650825-Forsa_detaljhandel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593051096-Hogakustens_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ingemar Larsson i Perstorp",
+    "id": "ingemar-larsson-i-perstorp",
+    "cat": "food",
+    "scope": "Ingemar Larsson i Perstorp AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 136,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 136.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ingemar-larsson-i-perstorp-ab/perstorp/livsmedel/2JYDZZ6I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560182114-Ingemar_Larsson_i_Perstorp_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "J Rosberg Livsmedel",
+    "id": "j-rosberg-livsmedel",
+    "cat": "food",
+    "scope": "J Rosberg Livsmedel AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 149,5 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 149.5m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/j-rosberg-livsmedel-ab/skan%C3%B6r/livsmedel/2JYSFGII5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560855362-J_Rosberg_Livsmedel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jessica Livs",
+    "id": "jessica-livs",
+    "cat": "food",
+    "scope": "UJUJ Holding AB · Jessica Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 246,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 246.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/jessica%2Blivs%2Bab/5565614061"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565614061-Jessica_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Joakim Gustavsson Livsmedel",
+    "id": "joakim-gustavsson-livsmedel",
+    "cat": "food",
+    "scope": "Joakim Gustavsson Holding AB · Joakim Gustavsson Livsmedel AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 259,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 259.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/joakim-gustavsson-livsmedel-ab/h%C3%A4sselby/livsmedel/2K1YTOSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566192588-Joakim_Gustavsson_Livsmedel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jojas Livs",
+    "id": "jojas-livs",
+    "cat": "food",
+    "scope": "Jojas Livs AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 135,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 135.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jojas-livs-ab/hedemora/livsmedel/2K21OIPI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566325857-Jojas_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kvantum Nacksta",
+    "id": "kvantum-nacksta",
+    "cat": "food",
+    "scope": "Kvantum Nacksta AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 242,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 242.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kvantum-nacksta-ab/sundsvall/livsmedel/2K1O73EI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565696746-Kvantum_Nacksta_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lindqvists Livs",
+    "id": "lindqvists-livs",
+    "cat": "food",
+    "scope": "IsElin Förvaltning AB · Lindqvists Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 268,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 268.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lindqvists-livs-ab/vimmerby/livsmedel/2JZDOQYI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590261763-IsElin_Forvaltning_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Listerhallen",
+    "id": "listerhallen",
+    "cat": "food",
+    "scope": "Listerhallen Invest AB · Listerhallen Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 246,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 246.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/listerhallen-aktiebolag/s%C3%B6lvesborg/livsmedel/2K0UFLJI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/LISTERHALLEN%2BAKTIEBOLAG/5564308087"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Landvetter Stormarknad",
+    "id": "landvetter-stormarknad",
+    "cat": "food",
+    "scope": "Landvetter Stormarknad AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 447,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 447.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/landvetter-stormarknad-ab/landvetter/livsmedel/2K1J6HPI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565462685-Landvetter_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lucu Food",
+    "id": "lucu-food",
+    "cat": "food",
+    "scope": "Lucu Group AB · Lucu Food i Malmö Aktiebolag · Lucu Food i Helsingborg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 244,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 244.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lucu-food-i-malm%C3%B6-aktiebolag/malm%C3%B6/m%C3%B6bler-hush%C3%A5llsartiklar-och-j%C3%A4rnvaror-agentur/2K2ET2VI63IJG"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590580501-Lucu_Group_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lucufood.se/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/lucu-food-i-helsingborg-ab/helsingborg/livsmedel/2KGBIRZI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Lucu Food Malmö · Lucu Food Helsingborg",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Lucu Food Malmö",
+          "Lucu Food Helsingborg"
+        ],
+        "url": "https://www.ratsit.se/5590580501-Lucu_Group_AB"
+      }
+    ]
+  },
+  {
+    "name": "Lycksele Mat",
+    "id": "lycksele-mat",
+    "cat": "food",
+    "scope": "SH Livsmedel AB · Lycksele Mat AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 219,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 219.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lycksele-mat-ab/lycksele/livsmedel/2K2TPBNI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567633267-Lycksele_Mat_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Magnussons Livs i Tibro",
+    "id": "magnussons-livs-i-tibro",
+    "cat": "food",
+    "scope": "Mat Mor AB · Magnussons livs i Tibro AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 182,7 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 182.7m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/magnussons-livs-i-tibro-ab/tibro/butikshandel/2JYN6I6I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560610478-Magnussons_livs_i_Tibro_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Malmborgs Erikslust",
+    "id": "ica-malmborgs-erikslust",
+    "cat": "food",
+    "scope": "Malmborg Erikslust Holding AB · Malmborg Erikslust Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 232,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 232.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malmborg-erikslust-aktiebolag/malm%C3%B6/livsmedel/2JZ9TUAI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561667154-Malmborg_Erikslust_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica-historien.se/artiklar/ica-malmborgs-erikslust-malmo/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Malmborgs Caroli",
+    "id": "ica-malmborgs-caroli",
+    "cat": "food",
+    "scope": "Malmborgs Caroli City AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 254,2 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 254.2m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malmborgs-caroli-city-ab/malm%C3%B6/livsmedel/2K1SB7VI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565888715-Malmborgs_Caroli_City_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica-historien.se/artiklar/ica-malmborgs-caroli-malmo/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Markant i Markaryd",
+    "id": "markant-i-markaryd",
+    "cat": "food",
+    "scope": "C.N Affärsutveckling AB · 3C Affärsutveckling AB · Markant i Markaryd Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 201,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 201.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/markant-i-markaryd-aktiebolag/markaryd/livsmedel/2JZALDWI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/markant%2Bi%20markaryd%20aktiebolag/5561702852"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Kvantum MM Skene",
+    "id": "ica-kvantum-mm-skene",
+    "cat": "food",
+    "scope": "Mat i Mark Holding AB · Mat i Mark AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 284,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 284.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mat-i-mark-ab/skene/livsmedel/2JYK1IYI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560464058-Mat_i_Mark_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lakemedelsverket.se/sv/handel-med-lakemedel/foretag-som-saljer-lakemedel-via-e-handel/sok-foretag-med-e-handel/e-handlare/z00870/mat-i-mark-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbolaget i Järvsö",
+    "id": "matbolaget-i-jarvso",
+    "cat": "food",
+    "scope": "Järvsö Mat Center AB · Matbolaget i Järvsö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 118,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 118.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbolaget-i-j%C3%A4rvs%C3%B6-ab/j%C3%A4rvs%C3%B6/livsmedel/2K1FQG5I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565301925-Matbolaget_i_Jarvso_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matmeckarna",
+    "id": "matmeckarna",
+    "cat": "food",
+    "scope": "Matmeckarna AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 157,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 157.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmeckarna-ab/lund/livsmedel/2JZX62HI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5562756089-Matmeckarna_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Mellbystrand",
+    "id": "ica-maxi-mellbystrand",
+    "cat": "food",
+    "scope": "Mellby Retail AB · Maxi i Mellbystrand AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning 320,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue SEK 320.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/maxi-i-mellbystrand-ab/mellbystrand/livsmedel/2K1L27KI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565550448-Maxi_i_Mellbystrand_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
