@@ -29559,3 +29559,247 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "OG Clean Fuels",
+    "id": "og-clean-fuels",
+    "cat": "auto",
+    "scope": "OrangeGas B.V. · OrangeGas Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 346,5 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 346.5m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/orangegas-sverige-ab/g%C3%B6teborg/butikshandel/2K29O33I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://ogcleanfuels.com/se/fordonsgas"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://ogcleanfuels.com/en/cookie-statement"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Wallism",
+    "id": "wallism",
+    "cat": "home",
+    "scope": "Daniel Schain AB · Rainbow Bay AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 196,5 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 196.5m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/rainbow-bay-ab/stockholm/l%C3%A4der-skor-inredning-reseeffekter-och-textilier/2KI6FXXI63IIS"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/rainbow%2Bbay%2Bab/5593421877"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://wallism.com/gb/p/terms"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Premium Bil",
+    "id": "premium-bil",
+    "cat": "auto",
+    "scope": "Real Production Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 156,8 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 156.8m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/real-production-sweden-ab/uppsala/bilar/2K2HQ3XI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bytbil.com/handlare/premium-bil-real-production-sweden-ab-11506"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Småländska Bränslen",
+    "id": "smalandska-branslen",
+    "cat": "auto",
+    "scope": "Hermi Holding AB · Småländska Bränslen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 137,6 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 137.6m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sm%C3%A5l%C3%A4ndska-br%C3%A4nslen-ab/v%C3%A4xj%C3%B6/butikshandel/2JZVPIRI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562687987-Smalandska_Branslen_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.biogasbilen.se/biogasmackar/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Tempora",
+    "id": "tempora",
+    "cat": "fashion",
+    "scope": "Tempora Holding AB · Tempora AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 101,1 mkr i nettoomsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 101.1m net turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://krafman.se/tempora-ab/5566436639/sammanfattning"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/tempora-ab/g%C3%B6teborg/klockor-ur/2K241ZZI5YEZ0"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Traktor- och Husvagnsservice",
+    "id": "traktor-och-husvagnsservice",
+    "cat": "auto",
+    "scope": "Industrifastigheter i Arvidsjaur AB · TOH Finans AB · Traktor-Husvagnsservice i Arvidsjaur AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 243,0 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 243.0m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.merinfo.se/foretag/Traktor-Husvagnsservice-i-Arvidsjaur-Aktiebolag-5562101310/2jzj4u6-bl54/nyckeltal"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/traktor%2Bhusvagnsservice%2Bi%2Barvidsjaur%2Bab/5562101310"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://traktorochhusvagnsservice.se/kontakta-oss/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Tobakskompaniet i Malmö",
+    "id": "tobakskompaniet-i-malmo",
+    "cat": "other",
+    "scope": "NISAF AB · Tobakskompaniet i Malmö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 181,2 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 181.2m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tobakskompaniet-i-malm%C3%B6-ab/malm%C3%B6/tobak/2KGP7UQI5YIBJ"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.starkabolag.se/foretag/tobakskompaniet-i-malm%C3%B6-ab-5590938626"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://restaurang.malmo.se/OL2Webbforms/Shops/Show/960"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "VAFO Group",
+    "id": "vafo-group",
+    "cat": "other",
+    "scope": "VAFO Group · VAFO Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 179,0 mkr i omsättning 2025 i VAFO Sverige AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 179.0m turnover in 2025 at VAFO Sverige AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vafo-sverige-ab/sollentuna/butikshandel/2K2IWA4I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://vafo.se/pages/integritetspolicy"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.vafo.com/about-us/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
