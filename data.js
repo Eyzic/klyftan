@@ -25286,3 +25286,385 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Storbutiken i Norrköping",
+    "id": "storbutiken-i-norrkoping",
+    "cat": "food",
+    "scope": "Brovägens Livs AB · Storbutiken i Norrköping AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 54 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 54 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-norrk%C3%B6ping-ab/link%C3%B6ping/livsmedel/2K3EBF8I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568595028-Storbutiken_i_Norrkoping_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kvantum i Klippan",
+    "id": "kvantum-i-klippan",
+    "cat": "food",
+    "scope": "Håkan Cronberg Förvaltning AB · Kvantum i Klippan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 221,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 221.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kvantum-i-klippan-ab/klippan/livsmedel/2K3UJC1I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Karlshamns Storbutik",
+    "id": "karlshamns-storbutik",
+    "cat": "food",
+    "scope": "NDJ Livs AB · Karlshamns Storbutik AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 231,5 mkr räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 231.5m FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/karlshamns-storbutik-ab/karlskrona/butikshandel/2K2TP9KI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567633192-Karlshamns_Storbutik_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Autohero",
+    "id": "autohero",
+    "cat": "auto",
+    "scope": "AUTO1 Group SE · Autohero Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 527,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 527.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/autohero-sweden-ab/bromma/bilar/2KHBJE7I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.autohero.com/se/press/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Philip Morris International",
+    "id": "philip-morris-international",
+    "cat": "other",
+    "scope": "Philip Morris International Inc. · Swedish Match Retail AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 162,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 162.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/swedish-match-retail-ab/stockholm/postordere-handel/2KIL8HAI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.swedishmatch.se/kundservice/personuppgifter/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.swedishmatch.com/investors/ownership-of-swedish-match/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Miinto",
+    "id": "miinto",
+    "cat": "fashion",
+    "scope": "Miinto Holding ApS · Miinto AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 125,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 125.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/miinto-ab/stockholm/postordere-handel/2K373OJI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/miinto%2Bab/5568258403"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Elonbutiken i Sisjön",
+    "id": "elonbutiken-i-sisjon",
+    "cat": "electronics",
+    "scope": "Slipsen Invest AB · Elonbutiken i Sisjön Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 128,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 128.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/elonbutiken-i-sisj%C3%B6n-aktiebolag/askim/butikshandel/2K2C105I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.elon.se/butiker/askim/elonbutiken-i-sisjon"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Elon Öresund",
+    "id": "elon-oresund",
+    "cat": "electronics",
+    "scope": "Knut Pers Support AB · Knut Pers Hem och Hushåll AB · Elon Öresund AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 125,8 mkr räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 125.8m FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/elon-%C3%B6resund-ab/trelleborg/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2K2YM3VI63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/elon%2B%C3%B6resund%20ab/5567862379"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bilkompani Sydost",
+    "id": "bilkompani-sydost",
+    "cat": "auto",
+    "scope": "Smålands Motor AB · Bilkompani Sydost AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 169,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 169.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilkompani-sydost-ab/karlskrona/bilar/2K2VVU5I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/bilkompani%2Bsydost%2Bab/5567735021"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Family Pharma",
+    "id": "family-pharma",
+    "cat": "health",
+    "scope": "Gräsandshöjden AB · Family Pharma Sweden AB · Apoteksgruppen i Karlshamn Nr 1 AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 108,1 mkr nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 108.1m net sales in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.kreditrisker.se/foretag/5591184998/apoteksgruppen-i-karlshamn-nr-1-ab/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/apoteksgruppen%2Bi%2Bkarlshamn%2Bnr%2B1%2Bab/5591184998"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lidköpings Biltjänst",
+    "id": "lidkopings-biltjanst",
+    "cat": "auto",
+    "scope": "Peter Fröjd AB · Lidköpings Biltjänst AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 303,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 303.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lidk%C3%B6pings-biltj%C3%A4nst-ab/lidk%C3%B6ping/bilar/2K22CYQI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://biltjanst.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Fikratsson Bil",
+    "id": "fikratsson-bil",
+    "cat": "auto",
+    "scope": "TRF Holding AB · Fikratsson Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 248,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 248.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5569547853-Fikratsson_Bil_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/fikratsson-bil-ab/mantorp/bilar/2K3YQMLI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stora Höga Livs",
+    "id": "stora-hoga-livs",
+    "cat": "food",
+    "scope": "LH Nordevik AB · Stora Höga Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 131,5 mkr nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 131.5m net sales in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/stora-h%C3%B6ga-livs-ab/stora-h%C3%B6ga/livsmedel/2KGB7ASI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590284724-Stora_Hoga_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lindroths MotorCenter",
+    "id": "lindroths-motorcenter",
+    "cat": "auto",
+    "scope": "Lindroths MotorCenter AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 151,7 mkr 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 151.7m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5564887593-Lindroths_MotorCenter_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lindroths.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
