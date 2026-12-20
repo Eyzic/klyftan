@@ -9081,5 +9081,497 @@
         "url": "https://www.allabolag.se/foretag/stenhamra-butiks-aktiebolag/sandviken/livsmedel/2K1YWZ8I5YFWD"
       }
     ]
+  },
+  {
+    "name": "Stjärnan i Skåre",
+    "scope": "Stjärnan i Skåre Aktiebolag · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.boolag.se/bolag/Stj%C3%A4rnan%20I%20Sk%C3%A5re%20AB/5562831684/f9b8b739-fa48-4d28-90ab-30e2a23c69e7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562831684-Stjarnan_i_Skare_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Stopp Matmarknad i Gnesta",
+    "scope": "Stopp Matmarknad i Gnesta AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stopp-matmarknad-i-gnesta-ab/gnesta/livsmedel/2K1QQ62I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/stopp%2Bmatmarknad%2Bi%2Bgnesta%2Bab/5565814778"
+      }
+    ]
+  },
+  {
+    "name": "Storbutiken i Värtan",
+    "scope": "Mertsch Holding AB · Storbutiken i Värtan AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-v%C3%A4rtan-ab/stockholm/butikshandel/2K2TPAII63ILL"
+      }
+    ]
+  },
+  {
+    "name": "Ströms",
+    "scope": "Knyppeldynan AB · Lejonet & Saxen AB · Ströms i Stockholm Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/str%C3%B6ms-i-stockholm-aktiebolag/stockholm/kl%C3%A4der-skor/2K0544TI63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/str%C3%B6ms%2Bi%2Bstockholm%2Bab/5563126829"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://stroms.com/pages/villkor"
+      }
+    ]
+  },
+  {
+    "name": "Supermarket i Smålandsstenar",
+    "scope": "MaJoLiNi AB · Supermarket i Smålandsstenar AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/supermarket-i-sm%C3%A5landsstenar-ab/sm%C3%A5landsstenar/livsmedel/2K20GCII5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566268610-Supermarket_i_Smalandsstenar_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Väst",
+    "scope": "Supermarket Väst AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/supermarket%2Bv%C3%A4st%2Bab/5565457842"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5565457842-Supermarket_Vast_AB"
+      }
+    ]
+  },
+  {
+    "name": "Susanne Edh Livsmedel",
+    "scope": "Susanne Edh Livsmedel AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/susanne-edh-livsmedel-ab/v%C3%A4ster%C3%A5s/livsmedel/2K1PWSOI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5565776712-Susanne_Edh_Livsmedel_AB"
+      }
+    ]
+  },
+  {
+    "name": "Alligo",
+    "scope": "Alligo AB · Svenska Batterilagret AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/svenska-batterilagret-ab/kung%C3%A4lv/butikshandel/2K1JIBGI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.alligo.com/pressrelease/alligo-expanderar-inom-teknikomrade-batteri-forvarvar-svenska-batterilagret-ab/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.batterilagret.se/vara-butiker"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.alligo.com/pressrelease/alligo-expanderar-inom-teknikomrade-batteri-forvarvar-svenska-batterilagret-ab/"
+      }
+    ]
+  },
+  {
+    "name": "Sandared Matmarknad",
+    "scope": "Sandared matmarknad AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sandared-matmarknad-ab/v%C3%A4nersborg/livsmedel/2KGMUT1I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590828405-Sandared_matmarknad_AB"
+      }
+    ]
+  },
+  {
+    "name": "Sekelskifte",
+    "scope": "MAJ Holding AB · Sekelskifte 1900 AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sekelskifte-1900-ab/h%C3%A4gersten/j%C3%A4rnvaror/2K367U0I5YEU5"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568217128-Sekelskifte_1900_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.sekelskifte.com/pages/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Hemköp Matglädjen",
+    "scope": "Semmeltest i Östermalm AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/semmeltest-i-%C3%B6stermalm-ab/stockholm/livsmedel/2KGJKWWI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590675616-Semmeltest_i_Ostermalm_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/hemkop-matgladjenhemkopmatgladjen-lrzhlcor"
+      }
+    ]
+  },
+  {
+    "name": "Stejoh",
+    "scope": "Stejoh AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stejoh-ab/h%C3%B6%C3%B6r/livsmedel/2KH5BSII5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591690226-Stejoh_AB"
+      }
+    ]
+  },
+  {
+    "name": "Stenbolaget",
+    "scope": "SB Topco AS · SB Bidco AB · Stenbolaget Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stenbolaget-sverige-ab/johanneshov/virke-och-byggvaror/2K29D2DI63IUI"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/stenbolaget%2Bsverige%2Bab/5566684261"
+      }
+    ]
+  },
+  {
+    "name": "Stenungsund Stormarknad",
+    "scope": "Klockrent Livsmedel AB · Stenungsund Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stenungsund-stormarknad-ab/stenungsund/livsmedel/2K2ASN2I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566751102-Stenungsund_Stormarknad_AB"
+      }
+    ]
+  },
+  {
+    "name": "Stone Livs",
+    "scope": "Houston Invest AB · Stone Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stone-livs-ab/sk%C3%A4rholmen/livsmedel/2K225CVI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566347679-Stone_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Farsta",
+    "scope": "CJV Holding AB · Storbutiken i Farsta AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-farsta-ab/farsta/livsmedel/2K3MVC0I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568994080-Storbutiken_i_Farsta_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/storbutiken%2Bi%20farsta%20ab/5568994080"
+      }
+    ]
+  },
+  {
+    "name": "Storbutiken i Hyllie",
+    "scope": "Friggagatans Livsmedel Aktiebolag · Storbutiken i Hyllie AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/storbutiken-i-hyllie-ab/malm%C3%B6/livsmedel/2KI3SSCI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593298556-Storbutiken_i_Hyllie_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Ulricehamn",
+    "scope": "Tuvica AB · Stormarknaden i Ubbarp AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stormarknaden-i-ubbarp-ab/ulricehamn/livsmedel/2KGGPXFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/stormarknaden%2Bi%20ubbarp%20ab/5590542147"
+      }
+    ]
+  },
+  {
+    "name": "Supermarket Hammarby Sjöstad",
+    "scope": "Sälgbolaget AB · Supermarket Hammarby Sjöstad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/supermarket-hammarby-sj%C3%B6stad-ab/stockholm/livsmedel/2K34RXVI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/supermarket%2Bhammarby%2Bsj%C3%B6stad%2Bab/5568149875"
+      }
+    ]
+  },
+  {
+    "name": "Söderleden",
+    "scope": "Elltece AB · Söderleden Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/s%C3%B6derleden-aktiebolag/v%C3%A4stra-fr%C3%B6lunda/livsmedel/2JZGZKJI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562001171-Soderleden_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Thomas Paulsson Livsmedel",
+    "scope": "Thomas Paulsson Livsmedel Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/thomas-paulsson-livsmedel-aktiebolag/h%C3%B6rby/butikshandel/2K0HVHVI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563722163-Thomas_Paulsson_Livsmedel_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Thomas Persson i Osby",
+    "scope": "Thomas Persson i Osby Aktiebolag · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/thomas-persson-i-osby-aktiebolag/osby/butikshandel/2K0XELUI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5564446770-Thomas_Persson_i_Osby_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "TMW Matfors",
+    "scope": "TMW Matfors Aktiebolag · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tmw-matfors-aktiebolag/matfors/livsmedel/2K1Q2D8I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565783932-TMW_Matfors_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Torghallen i Askersund",
+    "scope": "Torghallen Invest AB · Torghallen i Askersund AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/torghallen-i-askersund-ab/askersund/butikshandel/2K1K2CFI63ILL"
+      }
+    ]
+  },
+  {
+    "name": "Torpa Handels",
+    "scope": "Torpa Handels Aktiebolag · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/torpa-handels-aktiebolag/v%C3%A4nersborg/livsmedel/2JZNJDMI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562306778-Torpa_Handels_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Tranås Stormarknad",
+    "scope": "AIA Holding AB · Linmar i Tranås AB · Tranås Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.xn--nringslivsregistret-gwb.se/foretag/5562214980/?amp=1"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/tran%C3%A5s%2Bstormarknad%20ab/5562214980"
+      }
+    ]
+  },
+  {
+    "name": "Tumbo Husvagnar",
+    "scope": "Tumbo Invest AB · Tumbo Husvagnar AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tumbo-husvagnar-ab/kvicksund/detaljhandel/2K1CP7UI63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://tumbo.se/"
+      }
+    ]
+  },
+  {
+    "name": "Tunnby Mat",
+    "scope": "Tunnby Mat Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tunnby-mat-aktiebolag/brom%C3%B6lla/livsmedel/2JZHQXJI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562036631-Tunnby_Mat_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Ulf Ekstrands Livs",
+    "scope": "Xtrand AB · Ulf Ekstrands Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ulf-ekstrands-livs-ab/enskededalen/livsmedel/2K1ILSFI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "ICA Ugglebo",
+    "scope": "Ugglebo arbetareförenings Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ugglebo-arbetaref%C3%B6renings-aktiebolag/ockelbo/livsmedel/2JYACQEI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://icaugglebo.se/bolaget-ugglebo/"
+      }
+    ]
   }
 ]
