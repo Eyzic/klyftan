@@ -30198,3 +30198,69 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Nokian Tyres",
+    "id": "nokian-tyres",
+    "cat": "auto",
+    "scope": "Nokian Tyres plc · Vianor · Nordic Wheels",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: cirka 4 000 medarbetare i koncernen vid utgången av 2025. Ersättningsgranskning återstår.",
+      "Size evidence: approximately 4,000 group employees at year-end 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official group size evidence",
+        "url": "https://company.nokiantyres.com/about-us/strategy/value-creation/"
+      },
+      {
+        "label": "Official Swedish retail and ownership evidence",
+        "url": "https://vianor.se/vianor/"
+      },
+      {
+        "label": "Nordic Wheels · group relationship",
+        "url": "https://www.nordicwheels.se/home"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Kvantum Arvika",
+    "id": "ica-kvantum-arvika",
+    "cat": "food",
+    "scope": "Wermelns Holding AB · Wermelns Handel AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 262,0 mkr i omsättning 2025 enligt lokal sammanställning. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 262.0m turnover in 2025 according to local reporting. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility and parent evidence",
+        "url": "https://www.allabolag.se/foretag/wermelns-handel-aktiebolag/arvika/livsmedel/2K1CGU2I5YFWD"
+      },
+      {
+        "label": "Local turnover evidence",
+        "url": "https://arvikanytt.se/naringsliv/har-ar-arvikas-storsta-livsmedelsbutiker-206156"
+      },
+      {
+        "label": "Store operator evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/wermelns%2Bhandel%2Bab/5565149498"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
