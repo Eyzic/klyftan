@@ -499,6 +499,10 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://vitvaruexperten.com/om-oss"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5568570146-Sleepo_AB"
       }
     ]
   },
@@ -3455,6 +3459,10 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://www.autoexperten.se/om-autoexperten/autoexperten-butik/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://kgk.com/company/kgk-motor-ab/"
       }
     ]
   },
@@ -7247,6 +7255,258 @@
       {
         "label": "Public company eligibility evidence",
         "url": "https://www.allabolag.se/foretag/nordemans-bil-aktiebolag/%C3%B6rnsk%C3%B6ldsvik/bilar/2JYYHRTI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Illum Bolighus",
+    "scope": "Illum Bolighus A/S · Illums Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/illums-sverige-ab/malm%C3%B6/m%C3%B6bler/2K34GRFI5YGJV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/illums%2Bsverige%2Bab/5568135387"
+      }
+    ]
+  },
+  {
+    "name": "Kontorab",
+    "scope": "Kontorab AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kontorab-ab/norrk%C3%B6ping/butikshandel-%C3%B6vrigt/2K1I8QFI63ILM"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.kontorab.se/foretaget/foretagsuppgifter"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565418935-Kontorab_AB"
+      }
+    ]
+  },
+  {
+    "name": "SF-Bokhandeln",
+    "scope": "SF-Bokhandeln AB (publ) · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/sf-bokhandeln-ab-publ-lqzzkggbx"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563897478-SF_Bokhandeln_AB_publ"
+      }
+    ]
+  },
+  {
+    "name": "Slöjd-Detaljer",
+    "scope": "Mapeca AB · Slöjd-Detaljer i Skara AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sl%C3%B6jd-detaljer-i-skara-aktiebolag/skara/postordere-handel/2JYUAKUI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560942350-Slojd_Detaljer_i_Skara_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Tiger of Sweden",
+    "scope": "IC Group A/S · Tiger of Sweden AB · Vingåkers Factory Outlet AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ving%C3%A5kers-factory-outlet-ab/ving%C3%A5ker/butikshandel/2K11QJQI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ving%C3%A5kers%2Bfactory%2Boutlet%2Bab/5564648870"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ving%C3%A5kers%2Bfactory%2Boutlet%2Bab/5564648870"
+      }
+    ]
+  },
+  {
+    "name": "Bilgruppen i Norr",
+    "scope": "F & K Bergners Bil Holding AB · Bilgruppen i Norr AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://motorbranschen.mrf.se/pa-ny-tjanst-111/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593154627-Bilgruppen_i_Norr_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bilgruppeninorr.se/om-oss/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://bilgruppeninorr.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "CHIMI",
+    "scope": "CHIMI AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/chimi-ab/stockholm/optik-och-optisk-utrustning/2KGFVNRI63IJR"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590502919-CHIMI_AB"
+      }
+    ]
+  },
+  {
+    "name": "CyberPhoto",
+    "scope": "Tuismitheoir AB · CyberPhoto AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cyberphoto-aktiebolag/ume%C3%A5/postordere-handel/2K1L5JEI5YFIB"
+      }
+    ]
+  },
+  {
+    "name": "Ginza",
+    "scope": "Hans Haraldsson AB · Ginza AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ginza-ab/nossebro/postordere-handel/2JZQALVI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562435379-Ginza_AB"
+      }
+    ]
+  },
+  {
+    "name": "Houdini Sportswear",
+    "scope": "Houdini AB · Houdini Sportswear AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/houdini-sportswear-ab/nacka/kl%C3%A4der-skor/2K1ZQYCI63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/houdini%2Bsportswear%20ab/5566235700"
+      }
+    ]
+  },
+  {
+    "name": "Newport",
+    "scope": "Utopia Invest AB · Newport Collection AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/newport-collection-ab/norrk%C3%B6ping/kl%C3%A4der-skor/2K2SZQUI63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567600118-Newport_Collection_AB"
+      }
+    ]
+  },
+  {
+    "name": "Sweden BuyersClub",
+    "scope": "Sweden BuyersClub AB (publ) · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/sweden-buyersclub-ab/skog%C3%A5s/detaljhandel-annat/2KG8P3YI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://babyland.se/om-babyland"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://babyland.se/om-babyland"
+      }
+    ]
+  },
+  {
+    "name": "Sweef",
+    "scope": "Sweef AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sweef-ab/stockholm/m%C3%B6bler-inredning-k%C3%B6k-och-belysningsutrustning/2K3CDPLI63IJH"
+      }
+    ]
+  },
+  {
+    "name": "iDeal of Sweden",
+    "scope": "Laedi BidCo AB · iDeal of Sweden AB (Altor-controlled)",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ideal-of-sweden-ab/stockholm/elektronik-och-telekommunikationsutrustning/2K3KT6YI63IFR"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ideal%2Bof%2Bsweden%2Bab/5568897994"
+      }
+    ]
+  },
+  {
+    "name": "Djerf Avenue",
+    "scope": "Angel Avenue AB · Djerf Avenue AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/djerf-avenue-ab/stockholm/postordere-handel/2KHB5OLI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/djerf%2Bavenue%20ab/5591962245"
       }
     ]
   }
