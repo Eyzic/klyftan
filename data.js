@@ -13100,3 +13100,782 @@ data.push(...[
   }
 ]);
 {const r=data.find(x=>x.name==='Volkswagen Group');r.alias=[r.alias,'Volkswagen Service Sverige AB','Volkswagen Financial Services'].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Volkswagen Service Sverige AB","Volkswagen Financial Services"],"url":"https://www.vwfs.se/om-oss/bolagsstyrning/agarstruktur.html"}];}
+
+// Coverage-only additions — 2026-12-20.
+data.push(...[
+  {
+    "name": "Auctionet",
+    "id": "auctionet",
+    "cat": "other",
+    "scope": "Auctionet · Stockholms Auktionsverk AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "106 anställda i Stockholms Auktionsverk 2025. Ersättningsgranskning återstår.",
+      "106 employees at Stockholms Auktionsverk in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5560303017-Aktiebolaget_Stockholms_Auktionsverk"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://stockholmsauktionsverk.com/en/about-us/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Stockholms Auktionsverk · Uppsala Auktionskammare",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Stockholms Auktionsverk",
+          "Uppsala Auktionskammare"
+        ],
+        "url": "https://stockholmsauktionsverk.com/en/about-us/"
+      }
+    ]
+  },
+  {
+    "name": "Bonhams",
+    "id": "bonhams",
+    "cat": "other",
+    "scope": "Bonhams 1793 Ltd · Bukowski Auktioner AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "87 anställda i Bukowski Auktioner AB enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "87 employees at Bukowski Auktioner AB according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/bukowski%2Bauktioner%2Baktiebolag/5564341369"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://via.tt.se/pressmeddelande/4242143/bukowskis-flyttar-sitt-huvudkontor-till-anrik-byggnad?lang=sv&publisherId=3236798"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Bukowskis",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Bukowskis"
+        ],
+        "url": "https://via.tt.se/pressmeddelande/4242143/bukowskis-flyttar-sitt-huvudkontor-till-anrik-byggnad?lang=sv&publisherId=3236798"
+      }
+    ]
+  },
+  {
+    "name": "Airport Retail Group",
+    "id": "airport-retail-group",
+    "cat": "travel",
+    "scope": "Airport Retail Group AS · Airport Retail Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Svenska rörelsebolaget omsatte 103,9 mkr 2024. Ersättningsgranskning återstår.",
+      "Swedish operating company reported SEK 103.9m revenue in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/airport-retail-sweden-ab/h%C3%A4rryda/kl%C3%A4der-skor/2JYLLE3I63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/airport%2Bretail%2Bsweden%2Bab/5560536459"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.argcorporate.no/about"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Airport Retail Sweden",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Airport Retail Sweden"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/airport%2Bretail%2Bsweden%2Bab/5560536459"
+      }
+    ]
+  },
+  {
+    "name": "Bergqvist Skor",
+    "id": "bergqvist-skor",
+    "cat": "fashion",
+    "scope": "Foot News i Sverige AB · Bergqvist Skor AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "56 anställda 2025. Ersättningsgranskning återstår.",
+      "56 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/bergqvist%2Bskor%20aktiebolag/5563279750"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bergqvistskor.se/om-foretaget"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bo Ohlsson",
+    "id": "bo-ohlsson",
+    "cat": "other",
+    "scope": "Erik A i Malmö AB · Bo Ohlsson i Tomelilla AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "65 anställda och 197,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "65 employees and SEK 197.0m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bo-ohlsson-i-tomelilla-aktiebolag/tomelilla/detaljhandel-annat/2JZHYL1I63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562046549-Bo_Ohlsson_i_Tomelilla_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "BilByter",
+    "id": "bilbyter",
+    "cat": "auto",
+    "scope": "Paganini Holding AB · BilByter Fordon Holding AB · BilByter AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "73 anställda 2025. Ersättningsgranskning återstår.",
+      "73 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilbyter-ab/link%C3%B6ping/bilar/2K2LKV3I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.alltombolag.se/foretag/bilbyter-ab-5567254239"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Erlandsons Brygga",
+    "id": "erlandsons-brygga",
+    "cat": "sport",
+    "scope": "Josefsson Konsult AB · Erlandsons Brygga AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning över 100 mkr enligt senaste offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Revenue above SEK 100m according to latest public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/erlandsons%2Bbrygga%2Bab/5564504180"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/erlandsons-brygga-aktiebolag/solna/fritidsb%C3%A5tar-och-utrustning/2K0YMWKI63IGA"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Göinge Bil",
+    "id": "goinge-bil",
+    "cat": "auto",
+    "scope": "Göinge Bil Invest AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen uppger cirka 250 medarbetare och cirka 2 miljarder kronor i omsättning. Ersättningsgranskning återstår.",
+      "The group reports approximately 250 employees and SEK 2bn revenue. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://goingebil.se/kontakt/om-oss"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kinch%2Bbil%2Bab/5565430070"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/g%C3%B6inge%2Bbil%20aktiebolag/5562689181"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Göinge Bil Väst",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Göinge Bil Väst"
+        ],
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kinch%2Bbil%2Bab/5565430070"
+      }
+    ]
+  },
+  {
+    "name": "HYMA Skog & Trädgård",
+    "id": "hyma-skog-tradgard",
+    "cat": "other",
+    "scope": "HYMA Skog & Trädgård AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Hylte Jakt & Lantman AB omsatte 596,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Hylte Jakt & Lantman AB reported SEK 596.7m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hylte-jakt-lantman-ab/hyltebruk/detaljhandel-annat/2K3YRH2I63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://hyma.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Hylte Jakt & Lantman · Maskinklippet",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Hylte Jakt & Lantman",
+          "Maskinklippet"
+        ],
+        "url": "https://hyma.se/"
+      }
+    ]
+  },
+  {
+    "name": "Growers Group",
+    "id": "growers-group",
+    "cat": "other",
+    "scope": "Growers Group Holding AB · Impecta Fröhandel AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Impecta Fröhandel AB omsatte 145,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Impecta Fröhandel AB reported SEK 145.2m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/impecta-fr%C3%B6handel-ab/julita/blommor-v%C3%A4xter-och-tillbeh%C3%B6r/2JZG6KJI63IUK"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561963587-Impecta_Frohandel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/organisation/impecta-fr%C3%B6handel-ab/julita/butikshandel/2JZG6KJI63ILL"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Impecta Fröhandel",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Impecta Fröhandel"
+        ],
+        "url": "https://www.ratsit.se/5561963587-Impecta_Frohandel_AB"
+      }
+    ]
+  },
+  {
+    "name": "Länna Sport",
+    "id": "lanna-sport",
+    "cat": "sport",
+    "scope": "Länna Sport Holding AB · Länna Sport AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "50 anställda och 170,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "50 employees and SEK 170.0m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/l%C3%A4nna-sport-ab/skog%C3%A5s/sport/2JZZS8BI5YHR6"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/l%C3%A4nna%2Bsport%20ab/5562878123"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lannasport.se/sv/om-oss-pa-lanna-sport"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mango",
+    "id": "mango",
+    "cat": "fashion",
+    "scope": "Mango MNG S.A. · MANGO Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "59 anställda i MANGO Sverige AB 2025. Ersättningsgranskning återstår.",
+      "59 employees at MANGO Sverige AB in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mango-sverige-ab/stockholm/konfektion/2K27M45I63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://shop.mango.com/se/sv/privacy-policy"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Najell",
+    "id": "najell",
+    "cat": "other",
+    "scope": "Najell AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Koncernen uppger nettoomsättning 191,8 mkr 2025. Ersättningsgranskning återstår.",
+      "The group reports net revenue of SEK 191.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://najell.com/sv-fi/press/najell-okar-omsattningen-30-procent"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568197494-Najell_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nordic Knots",
+    "id": "nordic-knots",
+    "cat": "home",
+    "scope": "Nordic Knots AB · founder-controlled business",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Investeraren Creades uppgav cirka 670 mkr i rullande tolvmånadersomsättning 2026 och att grundarna kvarstår som majoritetsägare. Ersättningsgranskning återstår.",
+      "Investor Creades reported approximately SEK 670m trailing twelve-month revenue in 2026 and continued founder majority ownership. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.creades.se/pressmeddelanden/pressmeddelanden/2026/creades-investerar-i-nordic-knots/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590841317-Nordic_Knots_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Samsonite",
+    "id": "samsonite",
+    "cat": "fashion",
+    "scope": "Samsonite group · Samsonite Europe N.V. · Swedish subsidiary",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "51 anställda i Samsonite AB 2025. Ersättningsgranskning återstår.",
+      "51 employees at Samsonite AB in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/samsonite%2Baktiebolag/5564255510"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/samsonite-aktiebolag/g%C3%B6teborg/l%C3%A4der-och-l%C3%A4dervaror/2K0TB12I63IIQ"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stendahls Bil",
+    "id": "stendahls-bil",
+    "cat": "auto",
+    "scope": "Familjen Stendahl Holding AB · Stendahls Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "83 anställda 2025. Ersättningsgranskning återstår.",
+      "83 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stendahls-bil-ab/lilla-edet/bilar/2JYNHA6I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.alltombolag.se/foretag/stendahls-bil-ab-556062-4446"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vision Healthcare",
+    "id": "vision-healthcare",
+    "cat": "health",
+    "scope": "Vision Healthcare · Vision Healthcare Nordic AB · Svenskt Kosttillskott AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Svenskt Kosttillskott AB hade 61 anställda 2025. Vision Healthcare bekräftade förvärvet i november 2025. Ersättningsgranskning återstår.",
+      "Svenskt Kosttillskott AB had 61 employees in 2025. Vision Healthcare confirmed the acquisition in November 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/svenskt-kosttillskott-ab/kungs%C3%A4ngen/h%C3%A4lsokost-naturl%C3%A4kemedel/2K2WNAEI5YF9E"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.avistahealthcare.com/news_item/vision-healthcare-acquires-svenskt-and-new-care-leading-providers-of-high-quality-supplements-in-sweden-and-the-netherlands/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.svenskhalsokost.se/information/historia"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Svenskt Kosttillskott · Svensk Hälsokost",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Svenskt Kosttillskott",
+          "Svensk Hälsokost"
+        ],
+        "url": "https://www.svenskhalsokost.se/information/historia"
+      }
+    ]
+  },
+  {
+    "name": "Söder Sportfiske",
+    "id": "soder-sportfiske",
+    "cat": "sport",
+    "scope": "Cecbra Invest AB · Söder Sportfiske AB (publ)",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter anger omsättning 245 mkr 2025. Ersättningsgranskning återstår.",
+      "Public company records show SEK 245m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/s%C3%B6der-sportfiske-ab/stockholm/sport/2K26WH3I5YHR6"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/s%C3%B6der%2Bsportfiske%20ab/5566569447"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.sodersportfiske.se/om/om-sodersportfiske/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Sportfishtackle · Fishline",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Sportfishtackle",
+          "Fishline"
+        ],
+        "url": "https://www.sodersportfiske.se/om/om-sodersportfiske/"
+      }
+    ]
+  },
+  {
+    "name": "Malövikens Mat",
+    "id": "malovikens-mat",
+    "cat": "food",
+    "scope": "Malövikens Mat AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "63 anställda och 407,0 mkr i omsättning 2026. Ingår ej i koncern enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "63 employees and SEK 407.0m revenue in 2026. Public company records indicate no corporate group. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5591433361-Malovikens_Mat_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.boolag.se/bolag/Mal%C3%B6vikens%20Mat%20AB/5591433361/44de2abd-7444-4482-aa6f-a4170997d950"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nordeviks Livs",
+    "id": "nordeviks-livs",
+    "cat": "food",
+    "scope": "Nordeviks Livs AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "56 anställda 2025. Ersättningsgranskning återstår.",
+      "56 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordeviks-livs-aktiebolag/sk%C3%A4rhamn/livsmedel/2K0XQYXI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564462793-NORDEVIKS_LIVS_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Algots Matmarknad",
+    "id": "algots-matmarknad",
+    "cat": "food",
+    "scope": "Ingemar Redborn Livsmedel AB · Algots Matmarknad i Mönsterås AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 194,3 mkr 2026. Ersättningsgranskning återstår.",
+      "SEK 194.3m revenue in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/algots-matmarknad-i-m%C3%B6nster%C3%A5s-ab/m%C3%B6nster%C3%A5s/livsmedel/2K3T4L3I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569286007-Algots_Matmarknad_i_Monsteras_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Alnö detaljhandel",
+    "id": "alno-detaljhandel",
+    "cat": "food",
+    "scope": "Alnö detaljhandel AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 120,7 mkr 2025. Ingår ej i koncern enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "SEK 120.7m revenue in 2025. Public company records indicate no corporate group. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5569748402-Alno_detaljhandel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569748402-Alno_detaljhandel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Alundahallen",
+    "id": "alundahallen",
+    "cat": "food",
+    "scope": "Alundahallen AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 143,4 mkr 2025. Ingår ej i koncern enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "SEK 143.4m revenue in 2025. Public company records indicate no corporate group. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/alundahallen-ab/alunda/livsmedel/2K0BLC2I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563429058-Alundahallen_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+
+{const r=data.find(x=>x.name==="Lars Larsen Group");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["ILVA"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["ILVA"],"url":"https://ilva.se/pages/om-ilva"}];}
+
+{const r=data.find(x=>x.name==="MEKO");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["BilXtra","Mekonomen","MECA","MekoPartner","Speedy"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["BilXtra","Mekonomen","MECA","MekoPartner","Speedy"],"url":"https://www.meko.com/sv/om-oss/affaersomraaden/sverige/"}];}
+
+{const r=data.find(x=>x.name==="City Sparköp");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["City Brämhult AB","City Centrum i Borås AB","City Fristad AB"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["City Brämhult AB","City Centrum i Borås AB","City Fristad AB"],"url":"https://www.hitta.se/f%C3%B6retagsinformation/city%2Bspark%C3%B6p%20knalleland%20ab/5561328021"}];}
+
+{const r=data.find(x=>x.name==="Bilkompaniet Dalarna");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Bilkompaniet Gävleborg AB"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Bilkompaniet Gävleborg AB"],"url":"https://www.ratsit.se/5567359491-Bilkompaniet_Gavleborg_AB"}];}
+
+{const r=data.find(x=>x.name==="Bilkompaniet Dalarna");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Bilkompaniet Mitt AB"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Bilkompaniet Mitt AB"],"url":"https://www.allabolag.se/foretag/bilkompaniet-mitt-ab/g%C3%A4vle/bilar/2KI1LOGI5YCZW"}];}
+
+{const r=data.find(x=>x.name==="Bilbörsen");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Bilbörsen i Norrköping","Bilbörsen i Nyköping"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Bilbörsen i Norrköping","Bilbörsen i Nyköping"],"url":"https://bilborsen.com/nyheter/bilborsen-i-linkoping-forvarvar-tb-bil-med-anlaggningar-i-norrkoping-och-nykoping/"}];}
+
+{const r=data.find(x=>x.name==="Torvalla Bil");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Torvalla Bil Haninge","Torvalla Bil Värmdö","Torvalla Bil Sätra"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Torvalla Bil Haninge","Torvalla Bil Värmdö","Torvalla Bil Sätra"],"url":"https://www.torvallabil.se/guide-inspiration/var-historia/"}];}
+
+{const r=data.find(x=>x.name==="nexeye");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["eyes + more"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["eyes + more"],"url":"https://nexeye.com/eyes-more-strengthens-swedish-growth-ambitions-with-appointment-of-head-of-expansion/"}];}
+
+{const r=data.find(x=>x.name==="Global Auto Holdings");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Wismo MMC"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Wismo MMC"],"url":"https://wismogroup.com/en/about-wismo/"}];}
+
+{const r=data.find(x=>x.name==="Hedin Mobility Group");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Hedin MG Sweden"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Hedin MG Sweden"],"url":"https://career.hedinmobilitygroup.com/departments/hedin-mg-sweden"}];}
+
+{const r=data.find(x=>x.name==="Carla");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Carla Cars AB"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Carla Cars AB"],"url":"https://www.allabolag.se/foretag/carla-cars-ab/stockholm/bilar/2KIPYQDI5YCZW"}];}
