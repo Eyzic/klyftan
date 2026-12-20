@@ -23943,3 +23943,713 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "DoorDash (Wolt Market)",
+    "id": "doordash-wolt-market",
+    "cat": "food",
+    "scope": "DoorDash Inc. · Wolt · Wolt Services Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 96 anställda enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Operating company size evidence: 96 employees in public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/wolt-services-sverige-ab/stockholm/livsmedel/2KI55SFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://explore.wolt.com/sv/swe/about"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://explore.wolt.com/sv/swe/privacy"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "TopFormula",
+    "id": "topformula",
+    "cat": "health",
+    "scope": "Pharmacept Sweden AB · TopFormula Healthcare Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 251,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 251.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/topformula-healthcare-aktiebolag/gamleby/livsmedel/2K2CQZ5I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.topformula.se/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Träffpunkten i Forshaga",
+    "id": "traffpunkten-i-forshaga",
+    "cat": "food",
+    "scope": "KarlstadAnka Holding AB · Träffpunkten i Forshaga Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 114,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 114.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5564953817-Traffpunkten_I_Forshaga_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564953817-Traffpunkten_I_Forshaga_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Täby Livs",
+    "id": "taby-livs",
+    "cat": "food",
+    "scope": "Täby Livs Aktiebolag · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 128,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 128.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/t%C3%A4by-livs-aktiebolag/t%C3%A4by/butikshandel/2K040YXI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563076073-TABY_LIVS_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Uppsala Bilgalleri",
+    "id": "uppsala-bilgalleri",
+    "cat": "auto",
+    "scope": "PENOEL Sverige AB · Uppsala Bilgalleri AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 200,8 mkr 2024. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 200.8m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/uppsala-bilgalleri-ab/uppsala/bilar/2K458NOI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bniuppsala.se/uppsala-bilgalleri-ab/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "VANBRUUN",
+    "id": "vanbruun",
+    "cat": "fashion",
+    "scope": "VANBRUUN Holding AB · VANBRUUN AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 219,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 219.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vanbruun-ab/bor%C3%A5s/klockor-ur/2K3VFB5I5YEZ0"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569393217-VANBRUUN_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vinslövs Fritidscenter",
+    "id": "vinslovs-fritidscenter",
+    "cat": "auto",
+    "scope": "LITA Fastighets Aktiebolag · Vinslövs Fritidscenter Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 214,2 mkr 2024. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 214.2m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vinsl%C3%B6vs-fritidscenter-aktiebolag/vinsl%C3%B6v/husvagnar-husbilar/2JZP3TOI5YF8H"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.campingsverige.se/reportage/vinslovs-fritidscenter-nu-tar-nasta-generation-over/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Visby Bilcity",
+    "id": "visby-bilcity",
+    "cat": "auto",
+    "scope": "FLC Gute Holding AB · Visby Bilcity Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 154,6 mkr i redovisad omsättning 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 154.6m in reported 2025 turnover. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.merinfo.se/foretag/Visby-Bilcity-Aktiebolag-5560428715/2jyja97-ahaf/nyckeltal"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560428715-Visby_Bilcity_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vallhamra Mat",
+    "id": "vallhamra-mat",
+    "cat": "food",
+    "scope": "Tallbacka Holding AB · Vallhamra Mat AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 108,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 108.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vallhamra-mat-ab/s%C3%A4vedalen/livsmedel/2K369MUI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/vallhamra%2Bmat%2Bab/5568219462"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vännäshallen",
+    "id": "vannashallen",
+    "cat": "food",
+    "scope": "Vännäs Livs AB · Vännäshallen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 141,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 141.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4nn%C3%A4shallen-ab/v%C3%A4nn%C3%A4s/livsmedel/2K2D3V0I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Västerhaninge Matmarknad",
+    "id": "vasterhaninge-matmarknad",
+    "cat": "food",
+    "scope": "J Fågelqvist Invest AB · Västerhaninge Matmarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 147,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 147.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4sterhaninge-matmarknad-ab/v%C3%A4sterhaninge/livsmedel/2K33INCI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/v%C3%A4sterhaninge%2Bmatmarknad%2Bab/5568091176"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Zetterbloms Bil",
+    "id": "zetterbloms-bil",
+    "cat": "auto",
+    "scope": "Zetterbloms Bil Aktiebolag · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 195,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 195.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5560602905-Zetterbloms_Bil_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://zetterblombil.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Älvdalens Livs",
+    "id": "alvdalens-livs",
+    "cat": "food",
+    "scope": "Bengt Leandersson Förvaltning AB · Älvdalens Livs Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 106,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 106.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%A4lvdalens-livs-aktiebolag/%C3%A4lvdalen/livsmedel/2K12G07I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Älvsbyn Livs",
+    "id": "alvsbyn-livs",
+    "cat": "food",
+    "scope": "Älvsby Pärlan AB · Älvsbyn Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 104,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 104.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/%C3%A4lvsbyn%2Blivs%2Bab/5568620206"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568620206-Alvsbyn_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Åkersberga Bygg & Trä",
+    "id": "akersberga-bygg-tra",
+    "cat": "home",
+    "scope": "ÅBT Holding AB · Åkersberga Bygg & Trä AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 124,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 124.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%A5kersberga-bygg-tr%C3%A4-ab/%C3%A5kersberga/virke-och-byggvaror/2K3M2OSI63IUI"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568956956-Akersberga_Bygg_%26_Tra_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.tidningenbyggmaterial.se/nyheter/e/4686/70-ar-med-bygghandel-familjeforetaget-lever-vidare/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Åkessons Bil",
+    "id": "akessons-bil",
+    "cat": "auto",
+    "scope": "Åkessons Bil i Götene AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 481,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 481.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%A5kessons-bil-i-g%C3%B6tene-ab/g%C3%B6tene/bilar/2JYPLW7I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560723735-Akessons_Bil_i_Gotene_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Örebro Bilcenter",
+    "id": "orebro-bilcenter",
+    "cat": "auto",
+    "scope": "Leasingaktiebolaget Accelerator · Örebro Bilcenter Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 323,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 323.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%B6rebro-bilcenter-aktiebolag/%C3%B6rebro/bilar/2JZ6E9WI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561507012-Orebro_Bilcenter_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Österströms Livs",
+    "id": "osterstroms-livs",
+    "cat": "food",
+    "scope": "Österströms Livs Intressenter AB · Österströms Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 115,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 115.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/%C3%B6sterstr%C3%B6ms%2Blivs%20ab/5565959573"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ABS Wheels",
+    "id": "abs-wheels",
+    "cat": "auto",
+    "scope": "ALT13 Sweden AB · ABS Wheels Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 107,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 107.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/abs-wheels-sweden-ab/rosersberg/biltillbeh%C3%B6r/2K3A1ETI5YD3M"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Auto 7H Centrum",
+    "id": "auto-7h-centrum",
+    "cat": "auto",
+    "scope": "Carblaze AB · Auto 7H Centrum AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 136,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 136.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.starkabolag.se/foretag/auto-7h-centrum-ab-559042-1334"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590421334-Auto_7H_Centrum_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "BGA Group",
+    "id": "bga-group",
+    "cat": "home",
+    "scope": "BGA Group AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 122 anställda 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: 122 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5567909204-BGA_Group_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567909204-BGA_Group_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bga.se/Om_oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Didriksons",
+    "id": "didriksons",
+    "cat": "fashion",
+    "scope": "Didriksons Regnkläder AB · Didriksons Retail AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 157,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: SEK 157.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5590774732-Didriksons_Retail_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/didriksons%2Bretail%2Bab/5590774732"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Estrid",
+    "id": "estrid",
+    "cat": "beauty",
+    "scope": "Estrid Studios AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 64 anställda 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: 64 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/estrid-studios-ab/stockholm/kosmetik-parfym-och-fris%C3%B6rartiklar/2KHBDIOI63IIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591972400-Estrid_Studios_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Klädarkivet",
+    "id": "kladarkivet",
+    "cat": "fashion",
+    "scope": "Klädarkivet Holding AB · Klädarkivet Sthlm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 67 anställda 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: 67 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kl%C3%A4darkivet-sthlm-ab/stockholm/detaljhandel/2KGD533I63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590375167-Kladarkivet_Sthlm_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Once Upon",
+    "id": "once-upon",
+    "cat": "other",
+    "scope": "Once Upon Publishing AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 76 anställda 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: 76 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/once-upon-publishing-ab/skellefte%C3%A5/b%C3%B6cker-papper-tidningar-och-reklamblad/2KGKTPII63ILO"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590733670-Once_Upon_Publishing_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://onceupon.photo/sv-se/hjalp/villkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ROFA Design",
+    "id": "rofa-design",
+    "cat": "home",
+    "scope": "ROFA Design AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag för rörelsebolaget: 60 anställda 2025. Ersättningsgranskning återstår.",
+      "Operating company size evidence: 60 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/rofa-design-ab/sorunda/detaljhandel-annat/2K1OY1NI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565731675-ROFA_Design_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ey.com/sv_se/entrepreneur-of-the-year/delfinal-stockholm-2026"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
