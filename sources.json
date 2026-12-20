@@ -1967,6 +1967,10 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://dinbil.se/vilka-ar-dinbil"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.vwfs.se/om-oss/bolagsstyrning/agarstruktur.html"
       }
     ]
   },
@@ -6183,6 +6187,270 @@
       {
         "label": "Public company eligibility evidence",
         "url": "https://www.allabolag.se/foretag/livsmakarna-ab/liding%C3%B6/livsmedel/2K34RL0I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Malmö Stormarknad",
+    "scope": "Lommagruppen Holding AB · Malmö Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malm%C3%B6-stormarknad-ab/malm%C3%B6/livsmedel/2K1S4P6I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Matbutiken Sommarvägen",
+    "scope": "Stellabo Holding AB · Matbutiken Sommarvägen AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-sommarv%C3%A4gen-ab/g%C3%A4llivare/livsmedel/2KGGQUFI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Matbutiken i Mora",
+    "scope": "Matbutiken i Mora AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-mora-ab/mora/livsmedel/2KJ0SAOI5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.bolagsfakta.se/5594837568-Matbutiken_i_Mora_AB"
+      }
+    ]
+  },
+  {
+    "name": "Matmarknaden på Rumlaborgsgatan",
+    "scope": "Silfverhjelm Livs AB · Matmarknaden på Rumlaborgsgatan AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmarknaden-p%C3%A5-rumlaborgsgatan-ab/huskvarna/livsmedel/2KGAPF9I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Matmetropolen i Jämtland",
+    "scope": "Cateji Invest AB · Matmetropolen i Jämtland AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmetropolen-i-j%C3%A4mtland-ab/%C3%B6stersund/detaljhandel-annat/2K3EUWFI63ILV"
+      }
+    ]
+  },
+  {
+    "name": "MotorHalland",
+    "scope": "HABITUS AB · Motor Aktiebolaget Halland",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/motor-aktiebolaget-halland/halmstad/bilar/2JYMBP9I5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Mäster Mat i Uddevalla",
+    "scope": "Tormo AB · Mäster Mat i Uddevalla AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/m%C3%A4ster-mat-i-uddevalla-aktiebolag/uddevalla/livsmedel/2JZAYDEI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Norra Älvstrandens Stormarknad",
+    "scope": "Grabbing Hands AB · Norra Älvstrandens Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/norra-%C3%A4lvstrandens-stormarknad-ab/g%C3%B6teborg/livsmedel/2K2ZDG5I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Partille Stormarknad",
+    "scope": "TGS Marknad AB · Partille Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/partille-stormarknad-ab/partille/livsmedel/2JZLWS6I5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Richard Teern Livs",
+    "scope": "Richard Teern Livs AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5561663765-Richard_Teern_Livs_AB"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.ratsit.se/5561663765-Richard_Teern_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "Signalens Livs i Ekholmen",
+    "scope": "Ekholmens Livs AB · Signalens Livs i Ekholmen AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/signalens-livs-i-ekholmen-ab/link%C3%B6ping/livsmedel/2K0ADYDI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Stavre Center Livs",
+    "scope": "Nyqvist Livs AB · Stavre Center Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stavre-center-livs-aktiebolag/trollh%C3%A4ttan/livsmedel/2JZXKVRI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Strömstads Matmarknad",
+    "scope": "JR Livs AB · Strömstads Matmarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/str%C3%B6mstads-matmarknad-ab/str%C3%B6mstad/livsmedel/2K3EBCII5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Vijvägen Livs",
+    "scope": "Vijvägen Livs AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vijv%C3%A4gen-livs-ab/h%C3%A4ssleholm/livsmedel/2K369LPI5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.ratsit.se/5568219421-Vijvagen_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "Väddö Kassen",
+    "scope": "Väddö Kassen AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4dd%C3%B6-kassen-aktiebolag/v%C3%A4dd%C3%B6/livsmedel/2K01PM9I5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.ratsit.se/5562968049-Vaddo_Kassen_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Ystad Varumarknad",
+    "scope": "C O Livs AB · Ystad Varumarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ystad-varumarknad-aktiebolag/ystad/livsmedel/2JZJ06OI5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ystad-varumarknad-ab-iilcpxdkl"
+      }
+    ]
+  },
+  {
+    "name": "nexeye",
+    "scope": "nexeye · Direkt Optik AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/direkt-optik-aktiebolag/stockholm/optik-och-optisk-utrustning/2K0YKPYI63IJR"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.direktoptik.se/om-direkt-optik/"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.direktoptik.se/om-direkt-optik/"
+      }
+    ]
+  },
+  {
+    "name": "ECCO",
+    "scope": "ECCO Sko A/S · ECCO (Sweden) AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ecco-sweden-ab/j%C3%A4rf%C3%A4lla/kl%C3%A4der-skor/2K45SCII63II2"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ecco%2B%28sweden%29%20ab/5569876674"
+      }
+    ]
+  },
+  {
+    "name": "Efva Attling",
+    "scope": "Efva Attling Strategi AB · Attling Holding AB · Efva Attling Stockholm AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/efva-attling-stockholm-aktiebolag/stockholm/guld-silver-%C3%A4delstenar/2K1R3XII5YEJN"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/efva%2Battling%2Bstockholm%2Bab/5565832614"
       }
     ]
   }
