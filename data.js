@@ -26193,3 +26193,528 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "XL-BYGG Hans Anders",
+    "id": "xl-bygg-hans-anders",
+    "cat": "home",
+    "scope": "Jerker Nyberg AB · Hans Anders Bygg Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 90 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 90 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/xl-bygg-hans-anders/skurup/insatsvaror/2JYKTQKI63IHE"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.xlbygg.se/butiker/xl-bygg-hans-anders-simrishamn/privat/om-oss/om-hans-anders-koncernen/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hans Brännman Livs",
+    "id": "hans-brannman-livs",
+    "cat": "food",
+    "scope": "Hans Brännman Livs Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 118,9 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 118.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hans-br%C3%A4nnman-livs-aktiebolag/bromma/livsmedel/2K12GLII5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5564682630-Hans_Brannman_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hamnplans Livs",
+    "id": "hamnplans-livs",
+    "cat": "food",
+    "scope": "Hamnplans Livs AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 55 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 55 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hamnplans-livs-ab/pite%C3%A5/livsmedel/2K2LLN0I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Handelsgruppen Bygg och Järn",
+    "id": "handelsgruppen-bygg-och-jarn",
+    "cat": "home",
+    "scope": "Rågsveden Holding AB · Handelsgruppen Bygg och Järn i Mellansverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 64 anställda enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Size evidence: 64 employees according to company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/handelsgruppen-bygg-och-j%C3%A4rn-i-mellansverige-ab/malung/virke-och-byggvaror/2JZ2XMMI63IUI"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561345470-Handelsgruppen_Bygg_och_Jarn_i_Mellansverige_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JBM Sydost",
+    "id": "jbm-sydost",
+    "cat": "home",
+    "scope": "JBM Sydost Holding AB · JBM Sydost AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 199,2 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 199.2m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jbm-sydost-ab/bergkvara/j%C3%A4rnvaror/2KHZPJ8I5YEU5"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593107716-JBM_Sydost_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JJ Handel",
+    "id": "jj-handel",
+    "cat": "food",
+    "scope": "JJ Matmarknad AB · JJ Handel AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 216,7 Mkr i omsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 216.7m turnover in financial year 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jj-handel-ab/h%C3%A4ssleholm/livsmedel/2KISHKKI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5594450420-JJ_Handel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "KA Invest i Sollentuna",
+    "id": "ka-invest-i-sollentuna",
+    "cat": "food",
+    "scope": "KA Moderbolag i Sollentuna AB · KA Invest i Sollentuna AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 51 anställda enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Size evidence: 51 employees according to company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ka-invest-i-sollentuna-ab/bromma/livsmedel/2KH6LZBI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591750087-KA_Invest_i_Sollentuna_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hemköp Mall of Scandinavia",
+    "id": "hemkop-mall-of-scandinavia",
+    "cat": "food",
+    "scope": "KeTo-RoMa AB · independent Hemköp retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 167,4 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 167.4m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/keto-roma-ab/solna/livsmedel/2KID0PRI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593728735-KeTo_RoMa_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kep",
+    "id": "kep",
+    "cat": "food",
+    "scope": "Kep AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 54 anställda enligt bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Size evidence: 54 employees according to company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kep-ab/malm%C3%B6/livsmedel/2KG5LVGI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590023676-Kep_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kökscentrum",
+    "id": "kokscentrum",
+    "cat": "home",
+    "scope": "Kökscentrum Gruppen Södra AB · Kökscentrum Södra AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 274,6 Mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 274.6m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/k%C3%B6kscentrum-s%C3%B6dra-ab/helsingborg/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2JZ45FAI63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/k%C3%B6kscentrum%2Bs%C3%B6dra%2Bab/5561402230"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://kokscentrum.com/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Hjo",
+    "id": "ica-supermarket-hjo",
+    "cat": "food",
+    "scope": "Larsson & Blixt Förvaltning AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 164,0 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 164.0m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/larsson-blixt-f%C3%B6rvaltning-ab/hjo/livsmedel/2K20FX5I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566268057-Larsson_%26_Blixt_Forvaltning_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://genomsyn.se/foretag/5566268057-larsson-blixt-forvaltning-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lisa Elmqvist",
+    "id": "lisa-elmqvist",
+    "cat": "food",
+    "scope": "Lisagruppen AB · Lisa Elmqvist Fiskaffär Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 53 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 53 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5560676891-Lisa_Elmqvist_Fiskaffar_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/lisa%2Belmqvist%2Bfiskaff%C3%A4r%2Bab/5560676891"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lekit",
+    "id": "lekit",
+    "cat": "other",
+    "scope": "One Zip AB · Lekit AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 125,8 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 125.8m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5566688106-Lekit_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/lekit%2Bab/5566688106"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "China Supermarket",
+    "id": "china-supermarket",
+    "cat": "food",
+    "scope": "Halvaei & Lien Holding AB · Madam Hong Import Export AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 51 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 51 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5566934377-Madam_Hong_Import_Export_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566934377-Madam_Hong_Import_Export_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nyströms i Ludvika",
+    "id": "nystroms-i-ludvika",
+    "cat": "electronics",
+    "scope": "Gigantisk Förvaltning i Avesta AB · Nyströms i Ludvika AB · independent Elgiganten franchise",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 68 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 68 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/nystroms-i-ludvika-ab-fnorsvem"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567291181-Nystroms_i_Ludvika_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.elgiganten.se/kundtjanst/gdpr-personuppgiftspolicy/personuppgiftspolicy-franchise"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "P-A Olofsson Sjöbo",
+    "id": "p-a-olofsson-sjobo",
+    "cat": "food",
+    "scope": "C O Livs AB · P-A Olofsson Sjöbo Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 275,5 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 275.5m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5561284380-P_A_Olofsson_Sjobo_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561284380-P_A_Olofsson_Sjobo_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Teg",
+    "id": "ica-supermarket-teg",
+    "cat": "food",
+    "scope": "Rundgatan Invest AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 166,7 Mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 166.7m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5565261301-Rundgatan_Invest_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-supermarket-teg-imovfjggo"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Scandinavian Concessions Management",
+    "id": "scandinavian-concessions-management",
+    "cat": "other",
+    "scope": "Scandinavian Merchandise Services Aktiebolag · Scandinavian Concessions Management Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 303,3 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 303.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/scandinavian-concessions-management-aktiebolag/stockholm/detaljhandel-annat/2JZPQWTI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.scm.se/ENG"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "SM Riksvägen",
+    "id": "sm-riksvagen",
+    "cat": "food",
+    "scope": "SM Riksvägen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 143,1 Mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 143.1m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/sm-riksv%C3%A4gen-ab/j%C3%A4mj%C3%B6/livsmedel/2KHIQ0ZI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5592315203-SM_Riksvagen_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
