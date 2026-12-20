@@ -20565,3 +20565,720 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Däck365",
+    "id": "dack365",
+    "cat": "auto",
+    "scope": "Dacapo Aktiebolag · Däck365 Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 469,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 469.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5561272724-Dack365_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/d%C3%A4ck365-aktiebolag/laholm/bilreservdelar/2JZ1DHWI5YD2V"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Erlings Bil",
+    "id": "erlings-bil",
+    "cat": "auto",
+    "scope": "Erlings Bil Aktiebolag · Erlings Bil i Uddevalla Aktiebolag · Erlings Bil i Kungälv AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 203,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 203.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/erlings-bil-i-uddevalla-aktiebolag/uddevalla/bilar/2K08XCXI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563304673-Erlings_Bil_i_Uddevalla_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.erlingsbil.se/bolagsinformation"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Erlings Bil Uddevalla · Erlings Bil Kungälv",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Erlings Bil Uddevalla",
+          "Erlings Bil Kungälv"
+        ],
+        "url": "https://www.erlingsbil.se/bolagsinformation"
+      }
+    ]
+  },
+  {
+    "name": "Fagersta Motorforum",
+    "id": "fagersta-motorforum",
+    "cat": "auto",
+    "scope": "PRJ Invest AB · Fagersta Motorforum AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 138,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 138.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fagersta-motorforum-ab/fagersta/bilar/2K07AG8I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563228328-Fagersta_Motorforum_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Filipstad Stormarknad",
+    "id": "filipstad-stormarknad",
+    "cat": "food",
+    "scope": "Christrand AB · Filipstad Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 155,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 155.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/filipstad%2Bstormarknad%2Bab/5561087338"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Frontbilar",
+    "id": "frontbilar",
+    "cat": "auto",
+    "scope": "O.L Förvaltning i Göteborg AB · Frontbilar Holding i Göteborg AB · Frontbilar i Göteborg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 312,7 mkr 2024. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 312.7m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/frontbilar%2Bi%2Bg%C3%B6teborg%2Bab/5563915890"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://frontbilar.se/om-frontbilar"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Funäsdalen Supermarket",
+    "id": "funasdalen-supermarket",
+    "cat": "food",
+    "scope": "Pdpls Invest AB · Funäsdalen Supermarket AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 120,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 120.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5590256409-Funasdalen_Supermarket_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/fun%C3%A4sdalen%2Bsupermarket%20ab/5590256409"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Fynda Falkenberg",
+    "id": "fynda-falkenberg",
+    "cat": "other",
+    "scope": "JWS International AB · Fynda Falkenberg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 120,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 120.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fynda-falkenberg-ab/falkenberg/detaljhandel-annat/2K1E2Z2I63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.fyndakopcenter.se/om-fynda"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "GLOWiD",
+    "id": "glowid",
+    "cat": "beauty",
+    "scope": "GLOWiD Holding AB · GLOWiD AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 191,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 191.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5591099824-GLOWiD_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/glowid-ab/stockholm/postordere-handel/2KGSO8GI5YFIB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Husvagnsreserven",
+    "id": "husvagnsreserven",
+    "cat": "auto",
+    "scope": "Husvagnsreserven Holding AB · Husvagnsreserven i Kristianstad Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 244,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 244.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/husvagnsreserven-i-kristianstad-ab/kristianstad/husvagnar-husbilar/2K0Z2CCI5YF8H"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.husvagnsreserven.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hedström Bil",
+    "id": "hedstrom-bil",
+    "cat": "auto",
+    "scope": "Fastighets AB Hudiksbacke · Hedström Bil Hudiksvall AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 198,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 198.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hedstr%C3%B6m-bil-hudiksvall-ab/hudiksvall/bilar/2JYVMIPI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561004481-Hedstrom_Bil_Hudiksvall_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hjertmans",
+    "id": "hjertmans",
+    "cat": "sport",
+    "scope": "BiJaKa AB · Hjertmans Sweden AB · Byggplast & Båtprylar Sverige Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 150,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 150.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hjertmans-sweden-ab/sundsvall/fritidsb%C3%A5tar-och-utrustning/2K2ZP0QI63IGA"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567912810-Hjertmans_Sweden_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Byggplast & Båtprylar",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Byggplast & Båtprylar"
+        ],
+        "url": "https://www.ratsit.se/5567912810-Hjertmans_Sweden_AB"
+      }
+    ]
+  },
+  {
+    "name": "Serrander Bil",
+    "id": "serrander-bil",
+    "cat": "auto",
+    "scope": "Serrander Group AB · Håkan Serrander Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 289,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 289.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/h%C3%A5kan-serrander-bil-ab/eskilstuna/bilar/2K218XXI5YCZW-1"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://serranderbil.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jonas Simling Bil",
+    "id": "jonas-simling-bil",
+    "cat": "auto",
+    "scope": "Jonas Simling Bil AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 153,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 153.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jonas-simling-bil-ab/str%C3%A4ngn%C3%A4s/bilar/2K212QZI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566297643-Jonas_Simling_Bil_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jonsson Bil och Trailer",
+    "id": "jonsson-bil-och-trailer",
+    "cat": "auto",
+    "scope": "Haflind Förvaltning AB · Jonsson Bil och Trailer AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 316,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 316.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jonsson-bil-och-trailer-ab/%C3%B6rebro/bilar/2K2NZ0MI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/jonsson%2Bbil%2Boch%2Btrailer%2Bab/5567365894"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "M Malmgren Bil",
+    "id": "m-malmgren-bil",
+    "cat": "auto",
+    "scope": "M Malmgren - Bil AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 317,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 317.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/m-malmgren-bil-ab/munkedal/bilar/2K1AVEXI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565075081-M_MALMGREN___BIL_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hägerstensåsens Livs",
+    "id": "hagerstensasens-livs",
+    "cat": "food",
+    "scope": "Hägerstensåsens Holding AB · Hägerstensåsens Livs Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 116,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 116.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/h%C3%A4gerstens%C3%A5sens-livs-aktiebolag/h%C3%A4gersten/livsmedel/2K1HU6PI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565400081-Hagerstensasens_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JA:s Dagligvaror Töreboda",
+    "id": "ja-s-dagligvaror-toreboda",
+    "cat": "food",
+    "scope": "JA:s Dagligvaror Töreboda AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 133,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 133.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5561868257-JAs_Dagligvaror_Toreboda_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JCN Matmarknad",
+    "id": "jcn-matmarknad",
+    "cat": "food",
+    "scope": "JCN Matmarknad AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 153,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 153.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jcn-matmarknad-ab/kil/livsmedel/2K2V4X8I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567700140-JCN_Matmarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Järntorgshallen i Örebro",
+    "id": "jarntorgshallen-i-orebro",
+    "cat": "food",
+    "scope": "Jansson Holding i Örebro AB · Järntorgshallen i Örebro Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 112,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 112.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/j%C3%A4rntorgshallen-i-%C3%B6rebro-aktiebolag/%C3%B6rebro/livsmedel/2K01MSQI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562964394-Jarntorgshallen_i_Orebro_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kista Grossen",
+    "id": "kista-grossen",
+    "cat": "food",
+    "scope": "Kista Grossen Aktiebolag · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 126,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 126.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564829777-Kista_Grossen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kvarnen Livs i Huddinge",
+    "id": "kvarnen-livs-i-huddinge",
+    "cat": "food",
+    "scope": "Tomantica AB · Kvarnen Livs i Huddinge Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 104,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 104.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kvarnen-livs-i-huddinge-aktiebolag/huddinge/livsmedel/2K132NZI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kvarnen%2Blivs%2Bi%2Bhuddinge%2Bab/5564711231"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lindehallen",
+    "id": "lindehallen",
+    "cat": "food",
+    "scope": "Lindehallen AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 130,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 130.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564758679-Lindehallen_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/lindehallen-ab/lindesberg/livsmedel/2K1439ZI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "LL Supermarket",
+    "id": "ll-supermarket",
+    "cat": "food",
+    "scope": "Lars Lindberg Livs Aktiebolag · LL Supermarket Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 149,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 149.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ll-supermarket-aktiebolag/v%C3%A4ster%C3%A5s/livsmedel/2K1WNEHI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "LWT Livs",
+    "id": "lwt-livs",
+    "cat": "food",
+    "scope": "LWT Livs AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 109,1 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 109.1m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lwt-livs-ab/sundbyberg/butikshandel/2K0ZUMCI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564560836-LWT_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lutmers Livs",
+    "id": "lutmers-livs",
+    "cat": "food",
+    "scope": "Lutmers Holding AB · Lutmers Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 105,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 105.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://bolagsfilter.se/bolag/5567532246"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/lutmers%2Blivs%2Bab/5567532246"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Eliass Georges Fyndmarknad",
+    "id": "eliass-georges-fyndmarknad",
+    "cat": "food",
+    "scope": "Eliass Georges Holding AB · Eliass Georges Fyndmarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 117,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 117.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/eliass-georges-fyndmarknad-ab/norsborg/butikshandel/2JZFF7JI63ILL"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

@@ -10821,5 +10821,413 @@
         "url": "https://www.ratsit.se/5567834113-Daniel_Wennroth_AB"
       }
     ]
+  },
+  {
+    "name": "Däck365",
+    "scope": "Dacapo Aktiebolag · Däck365 Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5561272724-Dack365_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/d%C3%A4ck365-aktiebolag/laholm/bilreservdelar/2JZ1DHWI5YD2V"
+      }
+    ]
+  },
+  {
+    "name": "Erlings Bil",
+    "scope": "Erlings Bil Aktiebolag · Erlings Bil i Uddevalla Aktiebolag · Erlings Bil i Kungälv AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/erlings-bil-i-uddevalla-aktiebolag/uddevalla/bilar/2K08XCXI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563304673-Erlings_Bil_i_Uddevalla_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.erlingsbil.se/bolagsinformation"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.erlingsbil.se/bolagsinformation"
+      }
+    ]
+  },
+  {
+    "name": "Fagersta Motorforum",
+    "scope": "PRJ Invest AB · Fagersta Motorforum AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fagersta-motorforum-ab/fagersta/bilar/2K07AG8I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563228328-Fagersta_Motorforum_AB"
+      }
+    ]
+  },
+  {
+    "name": "Filipstad Stormarknad",
+    "scope": "Christrand AB · Filipstad Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/filipstad%2Bstormarknad%2Bab/5561087338"
+      }
+    ]
+  },
+  {
+    "name": "Frontbilar",
+    "scope": "O.L Förvaltning i Göteborg AB · Frontbilar Holding i Göteborg AB · Frontbilar i Göteborg AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/frontbilar%2Bi%2Bg%C3%B6teborg%2Bab/5563915890"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://frontbilar.se/om-frontbilar"
+      }
+    ]
+  },
+  {
+    "name": "Funäsdalen Supermarket",
+    "scope": "Pdpls Invest AB · Funäsdalen Supermarket AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5590256409-Funasdalen_Supermarket_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/fun%C3%A4sdalen%2Bsupermarket%20ab/5590256409"
+      }
+    ]
+  },
+  {
+    "name": "Fynda Falkenberg",
+    "scope": "JWS International AB · Fynda Falkenberg AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fynda-falkenberg-ab/falkenberg/detaljhandel-annat/2K1E2Z2I63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.fyndakopcenter.se/om-fynda"
+      }
+    ]
+  },
+  {
+    "name": "GLOWiD",
+    "scope": "GLOWiD Holding AB · GLOWiD AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5591099824-GLOWiD_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/glowid-ab/stockholm/postordere-handel/2KGSO8GI5YFIB"
+      }
+    ]
+  },
+  {
+    "name": "Husvagnsreserven",
+    "scope": "Husvagnsreserven Holding AB · Husvagnsreserven i Kristianstad Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/husvagnsreserven-i-kristianstad-ab/kristianstad/husvagnar-husbilar/2K0Z2CCI5YF8H"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.husvagnsreserven.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Hedström Bil",
+    "scope": "Fastighets AB Hudiksbacke · Hedström Bil Hudiksvall AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hedstr%C3%B6m-bil-hudiksvall-ab/hudiksvall/bilar/2JYVMIPI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561004481-Hedstrom_Bil_Hudiksvall_AB"
+      }
+    ]
+  },
+  {
+    "name": "Hjertmans",
+    "scope": "BiJaKa AB · Hjertmans Sweden AB · Byggplast & Båtprylar Sverige Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hjertmans-sweden-ab/sundsvall/fritidsb%C3%A5tar-och-utrustning/2K2ZP0QI63IGA"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567912810-Hjertmans_Sweden_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5567912810-Hjertmans_Sweden_AB"
+      }
+    ]
+  },
+  {
+    "name": "Serrander Bil",
+    "scope": "Serrander Group AB · Håkan Serrander Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/h%C3%A5kan-serrander-bil-ab/eskilstuna/bilar/2K218XXI5YCZW-1"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://serranderbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Jonas Simling Bil",
+    "scope": "Jonas Simling Bil AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jonas-simling-bil-ab/str%C3%A4ngn%C3%A4s/bilar/2K212QZI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566297643-Jonas_Simling_Bil_AB"
+      }
+    ]
+  },
+  {
+    "name": "Jonsson Bil och Trailer",
+    "scope": "Haflind Förvaltning AB · Jonsson Bil och Trailer AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jonsson-bil-och-trailer-ab/%C3%B6rebro/bilar/2K2NZ0MI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/jonsson%2Bbil%2Boch%2Btrailer%2Bab/5567365894"
+      }
+    ]
+  },
+  {
+    "name": "M Malmgren Bil",
+    "scope": "M Malmgren - Bil AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/m-malmgren-bil-ab/munkedal/bilar/2K1AVEXI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565075081-M_MALMGREN___BIL_AB"
+      }
+    ]
+  },
+  {
+    "name": "Hägerstensåsens Livs",
+    "scope": "Hägerstensåsens Holding AB · Hägerstensåsens Livs Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/h%C3%A4gerstens%C3%A5sens-livs-aktiebolag/h%C3%A4gersten/livsmedel/2K1HU6PI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565400081-Hagerstensasens_Livs_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "JA:s Dagligvaror Töreboda",
+    "scope": "JA:s Dagligvaror Töreboda AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5561868257-JAs_Dagligvaror_Toreboda_AB"
+      }
+    ]
+  },
+  {
+    "name": "JCN Matmarknad",
+    "scope": "JCN Matmarknad AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jcn-matmarknad-ab/kil/livsmedel/2K2V4X8I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567700140-JCN_Matmarknad_AB"
+      }
+    ]
+  },
+  {
+    "name": "Järntorgshallen i Örebro",
+    "scope": "Jansson Holding i Örebro AB · Järntorgshallen i Örebro Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/j%C3%A4rntorgshallen-i-%C3%B6rebro-aktiebolag/%C3%B6rebro/livsmedel/2K01MSQI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562964394-Jarntorgshallen_i_Orebro_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Kista Grossen",
+    "scope": "Kista Grossen Aktiebolag · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564829777-Kista_Grossen_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Kvarnen Livs i Huddinge",
+    "scope": "Tomantica AB · Kvarnen Livs i Huddinge Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kvarnen-livs-i-huddinge-aktiebolag/huddinge/livsmedel/2K132NZI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/kvarnen%2Blivs%2Bi%2Bhuddinge%2Bab/5564711231"
+      }
+    ]
+  },
+  {
+    "name": "Lindehallen",
+    "scope": "Lindehallen AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564758679-Lindehallen_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/lindehallen-ab/lindesberg/livsmedel/2K1439ZI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "LL Supermarket",
+    "scope": "Lars Lindberg Livs Aktiebolag · LL Supermarket Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ll-supermarket-aktiebolag/v%C3%A4ster%C3%A5s/livsmedel/2K1WNEHI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "LWT Livs",
+    "scope": "LWT Livs AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/lwt-livs-ab/sundbyberg/butikshandel/2K0ZUMCI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564560836-LWT_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "Lutmers Livs",
+    "scope": "Lutmers Holding AB · Lutmers Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://bolagsfilter.se/bolag/5567532246"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/lutmers%2Blivs%2Bab/5567532246"
+      }
+    ]
+  },
+  {
+    "name": "Eliass Georges Fyndmarknad",
+    "scope": "Eliass Georges Holding AB · Eliass Georges Fyndmarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/eliass-georges-fyndmarknad-ab/norsborg/butikshandel/2JZFF7JI63ILL"
+      }
+    ]
   }
 ]
