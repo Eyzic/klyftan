@@ -15913,5 +15913,153 @@
         "url": "https://www.ratsit.se/5567316228-Supermarket_Orebro_Aktiebolag"
       }
     ]
+  },
+  {
+    "name": "AutoPerformance Sweden",
+    "scope": "AutoPerformance Sweden AB · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://foretagskoll.se/bolag/autoperformance-sweden-ab-5565809869"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565809869-AutoPerformance_Sweden_AB"
+      }
+    ]
+  },
+  {
+    "name": "One Car Group",
+    "scope": "One Car Group AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/one-car-group-ab/uppsala/bilar/2KHOTQYI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5592599962-One_Car_Group_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.onecargroup.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "Bilhuset i Stockholm",
+    "scope": "Bilhuset i Stockholm AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://bolagsfilter.se/bolag/5590561014"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590561014-Bilhuset_i_Stockholm_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/bilhuset-i-stockholm-ab/j%C3%A4rf%C3%A4lla/bilar/2KGH4HII5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Cederleüfs & Svenheimers",
+    "scope": "MD Holding AB · Cederleüfs & Svenheimers Bageri och Konditori AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cederle%C3%BCfs-svenheimers-bageri-och-konditori-ab/s%C3%A4vedalen/livsmedel/2JYRVEVI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560829383-Cederleufs_%26_Svenheimers_Bageri_och_Konditori_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://cederleufssvenheimers.se/"
+      }
+    ]
+  },
+  {
+    "name": "Forever Living",
+    "scope": "Forever Living Products International LLC · Forever Living Products Scandinavia AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/forever-living-products-scandinavia-aktiebolag/m%C3%B6lndal/butikshandel/2K1GNVWI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/forever%2Bliving%2Bproducts%2Bscandinavia%2Bab/5565345260"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://foreverliving.se/forever-living/"
+      }
+    ]
+  },
+  {
+    "name": "Landhs Konditori",
+    "scope": "Landhslaget Konditori AB · Landhs Konditori Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/landhs-konditori-aktiebolag/mullsj%C3%B6/restauranger/2K151OLI5YH9F"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/landhs%2Bkonditori%2Bab/5564803269"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://landhs.se/"
+      }
+    ]
+  },
+  {
+    "name": "Lagnell Group",
+    "scope": "Lagnell Group AB · Laxbutiken i Heberg Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564091147-Laxbutiken_i_Heberg_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lagnellgroup.se/"
+      }
+    ]
+  },
+  {
+    "name": "Piston Sweden",
+    "scope": "Piston Sweden AB · Piston Motors Viskan AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5560926841-Piston_Motors_Viskan_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/piston%2Bmotors%2Bviskan%2Bab/5560926841"
+      }
+    ]
   }
 ]

@@ -29102,3 +29102,243 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "AutoPerformance Sweden",
+    "id": "autoperformance-sweden",
+    "cat": "auto",
+    "scope": "AutoPerformance Sweden AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 240,5 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 240.5m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://foretagskoll.se/bolag/autoperformance-sweden-ab-5565809869"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565809869-AutoPerformance_Sweden_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "One Car Group",
+    "id": "one-car-group",
+    "cat": "auto",
+    "scope": "One Car Group AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 170,9 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 170.9m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/one-car-group-ab/uppsala/bilar/2KHOTQYI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5592599962-One_Car_Group_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.onecargroup.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Bilhuset i Stockholm",
+    "id": "bilhuset-i-stockholm",
+    "cat": "auto",
+    "scope": "Bilhuset i Stockholm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 168,9 mkr i nettoomsättning räkenskapsåret 2024/25. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 168.9m net turnover FY2024/25. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://bolagsfilter.se/bolag/5590561014"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590561014-Bilhuset_i_Stockholm_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/bilhuset-i-stockholm-ab/j%C3%A4rf%C3%A4lla/bilar/2KGH4HII5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Cederleüfs & Svenheimers",
+    "id": "cederleufs-svenheimers",
+    "cat": "food",
+    "scope": "MD Holding AB · Cederleüfs & Svenheimers Bageri och Konditori AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 59 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 59 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cederle%C3%BCfs-svenheimers-bageri-och-konditori-ab/s%C3%A4vedalen/livsmedel/2JYRVEVI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560829383-Cederleufs_%26_Svenheimers_Bageri_och_Konditori_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://cederleufssvenheimers.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Forever Living",
+    "id": "forever-living",
+    "cat": "beauty",
+    "scope": "Forever Living Products International LLC · Forever Living Products Scandinavia AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 226,0 mkr i omsättning 2025 i det skandinaviska bolaget. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 226.0m turnover in 2025 at the Scandinavian company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/forever-living-products-scandinavia-aktiebolag/m%C3%B6lndal/butikshandel/2K1GNVWI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/forever%2Bliving%2Bproducts%2Bscandinavia%2Bab/5565345260"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://foreverliving.se/forever-living/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Landhs Konditori",
+    "id": "landhs-konditori",
+    "cat": "food",
+    "scope": "Landhslaget Konditori AB · Landhs Konditori Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 62 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 62 employees according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/landhs-konditori-aktiebolag/mullsj%C3%B6/restauranger/2K151OLI5YH9F"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/landhs%2Bkonditori%2Bab/5564803269"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://landhs.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Lagnell Group",
+    "id": "lagnell-group",
+    "cat": "food",
+    "scope": "Lagnell Group AB · Laxbutiken i Heberg Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 92 anställda i koncernen enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 92 employees in the group according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564091147-Laxbutiken_i_Heberg_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.lagnellgroup.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Piston Sweden",
+    "id": "piston-sweden",
+    "cat": "auto",
+    "scope": "Piston Sweden AB · Piston Motors Viskan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 124,3 mkr i nettoomsättning enligt senast redovisade bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 124.3m net turnover according to the latest published company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5560926841-Piston_Motors_Viskan_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/piston%2Bmotors%2Bviskan%2Bab/5560926841"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
