@@ -15781,5 +15781,137 @@
         "url": "https://www.ratsit.se/5595220137-Myggenas_Livsmedel_AB"
       }
     ]
+  },
+  {
+    "name": "Brødrene A. & O. Johansen",
+    "scope": "Brødrene A. & O. Johansen A/S · Elektroimportøren AS · Elbutik Scandinavia AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/elbutik-scandinavia-ab/staffanstorp/postordere-handel/2K2DQL5I5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.elektroimportoren.no/om-oss/om/document.html"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.mfn.se/one/a/brodrene-aando-johansen/press-release-9411f6b3"
+      }
+    ]
+  },
+  {
+    "name": "Princess Yachts Scandinavia",
+    "scope": "Premium Yachts Scandinavia AB · Princess Yachts West Sweden AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/princess-yachts-west-sweden-ab/hen%C3%A5n/fritidsb%C3%A5tar-och-utrustning/2KG6CL8I63IGA"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://princessyachts.se/"
+      }
+    ]
+  },
+  {
+    "name": "Porsche Center Kalmar",
+    "scope": "Xopio AB · Top Cars in Calmar AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/top-cars-in-calmar-ab/kalmar/bilar/2K27E4SI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://dealer.porsche.com/se/kalmar/sv-SE"
+      }
+    ]
+  },
+  {
+    "name": "GamersGate",
+    "scope": "GamersGate AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/gamersgate-ab/stockholm/datorer-kringutrustningar/2K2H3L3I5YCUH"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5567045223-Gamersgate_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.gamersgate.com/terms-of-use/"
+      }
+    ]
+  },
+  {
+    "name": "Vitamin Well Group",
+    "scope": "Vital Holdco AB · Vitamin Well Group · Tyngre Distribution AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tyngre-distribution-ab/stockholm/konfektion/2KGSX65I63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591111405-Tyngre_Distribution_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://vitaminwellgroup.com/brands/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://tyngre.se/legal-kundservice/allmanna-villkor"
+      }
+    ]
+  },
+  {
+    "name": "Stuvbutiken",
+    "scope": "Stuvbutiken Förvaltning AB · Stuvbutiken AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stuvbutiken-ab/karlstad/virke-och-byggvaror/2K0ZGI9I63IUI"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/bokslut/stuvbutiken-ab/karlstad/f%C3%A4rger-lacker-tapeter/2K0ZGI9I5YE61"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.stuvbutiken.com/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Supermarket Örebro",
+    "scope": "Supermarket Örebro Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/supermarket-%C3%B6rebro-aktiebolag/%C3%B6rebro/livsmedel/2K2MWP0I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567316228-Supermarket_Orebro_Aktiebolag"
+      }
+    ]
   }
 ]

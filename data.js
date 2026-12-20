@@ -28889,3 +28889,216 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Brødrene A. & O. Johansen",
+    "id": "br-drene-a-o-johansen",
+    "cat": "home",
+    "scope": "Brødrene A. & O. Johansen A/S · Elektroimportøren AS · Elbutik Scandinavia AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 181,5 mkr i omsättning 2025 i Elbutik Scandinavia AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 181.5m turnover in 2025 at Elbutik Scandinavia AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/elbutik-scandinavia-ab/staffanstorp/postordere-handel/2K2DQL5I5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.elektroimportoren.no/om-oss/om/document.html"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.mfn.se/one/a/brodrene-aando-johansen/press-release-9411f6b3"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Princess Yachts Scandinavia",
+    "id": "princess-yachts-scandinavia",
+    "cat": "other",
+    "scope": "Premium Yachts Scandinavia AB · Princess Yachts West Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 263,8 mkr i omsättning 2025 i Princess Yachts West Sweden AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 263.8m turnover in 2025 at Princess Yachts West Sweden AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/princess-yachts-west-sweden-ab/hen%C3%A5n/fritidsb%C3%A5tar-och-utrustning/2KG6CL8I63IGA"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://princessyachts.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Porsche Center Kalmar",
+    "id": "porsche-center-kalmar",
+    "cat": "auto",
+    "scope": "Xopio AB · Top Cars in Calmar AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 251,6 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 251.6m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/top-cars-in-calmar-ab/kalmar/bilar/2K27E4SI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://dealer.porsche.com/se/kalmar/sv-SE"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "GamersGate",
+    "id": "gamersgate",
+    "cat": "electronics",
+    "scope": "GamersGate AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 396,7 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 396.7m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/gamersgate-ab/stockholm/datorer-kringutrustningar/2K2H3L3I5YCUH"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5567045223-Gamersgate_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.gamersgate.com/terms-of-use/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vitamin Well Group",
+    "id": "vitamin-well-group",
+    "cat": "health",
+    "scope": "Vital Holdco AB · Vitamin Well Group · Tyngre Distribution AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 184,0 mkr i omsättning 2024 i Tyngre Distribution AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 184.0m turnover in 2024 at Tyngre Distribution AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/tyngre-distribution-ab/stockholm/konfektion/2KGSX65I63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591111405-Tyngre_Distribution_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://vitaminwellgroup.com/brands/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://tyngre.se/legal-kundservice/allmanna-villkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stuvbutiken",
+    "id": "stuvbutiken",
+    "cat": "home",
+    "scope": "Stuvbutiken Förvaltning AB · Stuvbutiken AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 191,6 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 191.6m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stuvbutiken-ab/karlstad/virke-och-byggvaror/2K0ZGI9I63IUI"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/bokslut/stuvbutiken-ab/karlstad/f%C3%A4rger-lacker-tapeter/2K0ZGI9I5YE61"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.stuvbutiken.com/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Supermarket Örebro",
+    "id": "supermarket-orebro",
+    "cat": "food",
+    "scope": "Supermarket Örebro Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 139,7 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 139.7m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/supermarket-%C3%B6rebro-aktiebolag/%C3%B6rebro/livsmedel/2K2MWP0I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567316228-Supermarket_Orebro_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
