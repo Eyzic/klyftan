@@ -21941,3 +21941,551 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Matinspiration i Vara",
+    "id": "matinspiration-i-vara",
+    "cat": "food",
+    "scope": "Petersons mat på slätta AB · Matinspiration i Vara AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 186,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 186.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matinspiration-i-vara-ab/vara/livsmedel/2K2ZLLWI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567908388-Matinspiration_i_Vara_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hemköp Lucullus",
+    "id": "hemkop-lucullus",
+    "cat": "food",
+    "scope": "Matkällarn i Linköping AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 105,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 105.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5566797238-Matkallarn_i_Linkoping_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/hemkop-lucullus-lpsdkrrzd"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matmarknad i Sundbyberg",
+    "id": "matmarknad-i-sundbyberg",
+    "cat": "food",
+    "scope": "Crammer Invest AB · Matmarknad i Sundbyberg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 113,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 113.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmarknad-i-sundbyberg-ab/sundbyberg/livsmedel/2K2URDFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567682579-Matmarknad_i_Sundbyberg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matmarknaden Linero Torg",
+    "id": "matmarknaden-linero-torg",
+    "cat": "food",
+    "scope": "Rickard Månsson Livs AB · Matmarknaden Linero Torg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 163,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 163.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmarknaden-linero-torg-ab/lund/livsmedel/2K3ZWPLI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569602393-Matmarknaden_Linero_Torg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matmarknaden i Söderköping",
+    "id": "matmarknaden-i-soderkoping",
+    "cat": "food",
+    "scope": "Matmarknaden i Boxholm AB · Matmarknaden i Söderköping AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 131,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 131.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmarknaden-i-s%C3%B6derk%C3%B6ping-ab/s%C3%B6derk%C3%B6ping/livsmedel/2K34RM5I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568149453-Matmarknaden_i_Soderkoping_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matmarknaden i Örkelljunga",
+    "id": "matmarknaden-i-orkelljunga",
+    "cat": "food",
+    "scope": "Matmarknaden i Örkelljunga AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 137,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 137.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://bolagen.ai/bolag/5568594997-matmarknaden-i-orkelljunga-ab"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568594997-Matmarknaden_i_Orkelljunga_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matupplevelse i Skara",
+    "id": "matupplevelse-i-skara",
+    "cat": "food",
+    "scope": "Matupplevelse i Skara AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 155,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 155.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matupplevelse-i-skara-ab/skara/livsmedel/2K2ZFWZI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5567901011-Matupplevelse_i_Skara_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Moberg Bil",
+    "id": "moberg-bil",
+    "cat": "auto",
+    "scope": "Tobias Moberg Invest AB · Moberg Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 539,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 539.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/moberg-bil-ab/g%C3%B6teborg/detaljhandel-annat/2KGKPI9I63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590728225-Moberg_Bil_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://mobergbil.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mockberg",
+    "id": "mockberg",
+    "cat": "fashion",
+    "scope": "Mockberg AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 151,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 151.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mockberg-ab/stockholm/postordere-handel/2K4685JI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569897159-Mockberg_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://mockberg.com/pages/terms-of-service"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Modéers Elektronikhandel",
+    "id": "modeers-elektronikhandel",
+    "cat": "electronics",
+    "scope": "Modéers Invest AB · Modeers Elektronikhandel Värmdö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 117,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 117.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/modeers-elektronikhandel-v%C3%A4rmd%C3%B6-ab/gustavsberg/butikshandel/2K421W9I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569702425-Modeers_Elektronikhandel_Varmdo_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Möllevångshallen",
+    "id": "mollevangshallen",
+    "cat": "food",
+    "scope": "Möllevångshallen Aktiebolag · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 118,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 118.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5563125672-Mollevangshallen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nelins Partiaffär",
+    "id": "nelins-partiaffar",
+    "cat": "food",
+    "scope": "LMKJ Fastighetsbolag AB · Nelins Partiaffär Eftr. Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 144,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 144.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nelins-partiaff%C3%A4r-eftr.-aktiebolag/uppsala/livsmedel/2K1A1S7I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565036679-Nelins_Partiaffar_Eftr._Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nicklas Jonsson Livs",
+    "id": "nicklas-jonsson-livs",
+    "cat": "food",
+    "scope": "Niklas Jonsson Holding AB · Nicklas Jonsson Livs Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 106,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 106.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nicklas-jonsson-livs-aktiebolag/smedjebacken/livsmedel/2JZ5RIPI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Njurunda Centrumhall",
+    "id": "njurunda-centrumhall",
+    "cat": "food",
+    "scope": "Njurundabommen Fastighets AB · Njurunda Centrumhall Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 109,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 109.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://yayo.se/foretag/njurunda-centrumhall-aktiebolag-5561736975/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561736975-Njurunda_Centrumhall_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nimbus Group",
+    "id": "nimbus-group",
+    "cat": "sport",
+    "scope": "Nimbus Group AB (publ) · Nimbus Group Sweden Retail AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 401,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 401.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nimbus-group-sweden-retail-ab/v%C3%A4stra-fr%C3%B6lunda/b%C3%A5tvarv-b%C3%A5tbyggare/2K1VKWXI5YDG2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/nimbus%2Bgroup%20sweden%20retail%20ab/5566041249"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.nimbusgroup.se/sv/nimbus-group-delarsrapport-2026-1-januari-30-juni-2026/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ninepine",
+    "id": "ninepine",
+    "cat": "fashion",
+    "scope": "Ninepine Holding AB · Ninepine AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 334,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 334.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ninepine-ab/stockholm/postordere-handel/2KHB1XLI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.alltombolag.se/foretag/ninepine-ab-559195-7385"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://neapartners.se/nea-partners-investerar-i-ninepine/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Norrlivs i Boden",
+    "id": "norrlivs-i-boden",
+    "cat": "food",
+    "scope": "Johanssons Livs AB · Norrlivs i Boden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 102,5 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 102.5m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/norrlivs-i-boden-ab/boden/livsmedel/2K3Z5OSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569567372-Norrlivs_i_Boden_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Näsbyhallen i Frövi",
+    "id": "nasbyhallen-i-frovi",
+    "cat": "food",
+    "scope": "Näsby Förvaltning AB · Näsbyhallen i Frövi Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 113,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 113.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/n%C3%A4sbyhallen-i-fr%C3%B6vi-aktiebolag/fr%C3%B6vi/livsmedel/2K1YWYLI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ola Gunnarsson Lågprishandel",
+    "id": "ola-gunnarsson-lagprishandel",
+    "cat": "food",
+    "scope": "Ola Gunnarsson Lågprishandel Aktiebolag · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 117,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 117.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ola-gunnarsson-l%C3%A5gprishandel-aktiebolag/saltsj%C3%B6baden/livsmedel/2K1U4EAI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565973186-Ola_Gunnarsson_Lagprishandel_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Olofsson Auto",
+    "id": "olofsson-auto",
+    "cat": "auto",
+    "scope": "C & M Olofsson Holding AB · Olofsson Auto AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 400,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 400.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/olofsson-auto-ab/norrk%C3%B6ping/mc-mopeder-skotrar/2JZGQ7II5YG7P"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561989038-Olofsson_Auto_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
