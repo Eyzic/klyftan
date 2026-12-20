@@ -7509,5 +7509,109 @@
         "url": "https://www.hitta.se/f%C3%B6retagsinformation/djerf%2Bavenue%20ab/5591962245"
       }
     ]
+  },
+  {
+    "name": "Kaplans Ädelmetall",
+    "scope": "Midato Holding AB · Kaplans Safir AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564925773-Kaplans_Safir_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.kaplansadelmetall.se/hjalp/affarsvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Candy World",
+    "scope": "Candy World Sweden AB · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/candy-world-sweden-ab/haparanda/livsmedel/2K2JK81I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/candy%2Bworld%2Bsweden%2Bab/5567160097"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://candyworld.se/om-candy-world/vaar-historia/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Hjärnarp",
+    "scope": "Aron Johansson i Hjärnarp aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aron-johansson-i-hj%C3%A4rnarp-aktiebolag/hj%C3%A4rnarp/livsmedel/2JZJ3A2I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562099290-Aron_Johansson_i_Hjarnarp_aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/angelholm/ica-supermarket-hjarnarp-1003675/"
+      }
+    ]
+  },
+  {
+    "name": "BEGE Mat",
+    "scope": "Bege Mat Köttspecialisten AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bege-mat-k%C3%B6ttspecialisten-ab/falkenberg/livsmedel/2JZ1GUVI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561277079-Bege_Mat_Kottspecialisten_AB"
+      }
+    ]
+  },
+  {
+    "name": "24.se",
+    "scope": "24 se Sverige Holding AB · 24 se Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/24-se-sverige-ab/kalmar/postordere-handel/2K0XCXDI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564444593-24_se_Sverige_AB"
+      }
+    ]
+  },
+  {
+    "name": "Anders Gustafsson Livs",
+    "scope": "Anders Gustafsson Livs Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/anders-gustafsson-livs-aktiebolag/nykvarn/livsmedel/2K1DEWSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565193660-Anders_Gustafsson_Livs_Aktiebolag"
+      }
+    ]
   }
 ]

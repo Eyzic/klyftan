@@ -14917,3 +14917,177 @@ data.push(...[
 {const r=data.find(x=>x.name==="BHG Group");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["Sleepo"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Sleepo"],"url":"https://www.ratsit.se/5568570146-Sleepo_AB"}];}
 
 {const r=data.find(x=>x.name==="KGK Holding");r.alias=[...new Set([...(r.alias||'').split(' · ').filter(Boolean),...["KGK Motor"]])].join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["KGK Motor"],"url":"https://kgk.com/company/kgk-motor-ab/"}];}
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Kaplans Ädelmetall",
+    "id": "kaplans-adelmetall",
+    "cat": "other",
+    "scope": "Midato Holding AB · Kaplans Safir AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 539,9 mkr 2025 enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 539.9m in 2025 according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5564925773-Kaplans_Safir_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.kaplansadelmetall.se/hjalp/affarsvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Candy World",
+    "id": "candy-world",
+    "cat": "food",
+    "scope": "Candy World Sweden AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 432,9 mkr 2025 enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 432.9m in 2025 according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/candy-world-sweden-ab/haparanda/livsmedel/2K2JK81I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/candy%2Bworld%2Bsweden%2Bab/5567160097"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://candyworld.se/om-candy-world/vaar-historia/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Hjärnarp",
+    "id": "ica-supermarket-hjarnarp",
+    "cat": "food",
+    "scope": "Aron Johansson i Hjärnarp aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 229,1 mkr 2025 enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 229.1m in 2025 according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aron-johansson-i-hj%C3%A4rnarp-aktiebolag/hj%C3%A4rnarp/livsmedel/2JZJ3A2I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562099290-Aron_Johansson_i_Hjarnarp_aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/angelholm/ica-supermarket-hjarnarp-1003675/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "BEGE Mat",
+    "id": "bege-mat",
+    "cat": "food",
+    "scope": "Bege Mat Köttspecialisten AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 179,9 mkr 2025 enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 179.9m in 2025 according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bege-mat-k%C3%B6ttspecialisten-ab/falkenberg/livsmedel/2JZ1GUVI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561277079-Bege_Mat_Kottspecialisten_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "24.se",
+    "id": "24-se",
+    "cat": "other",
+    "scope": "24 se Sverige Holding AB · 24 se Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 217,9 mkr 2025 enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 217.9m in 2025 according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/24-se-sverige-ab/kalmar/postordere-handel/2K0XCXDI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564444593-24_se_Sverige_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Anders Gustafsson Livs",
+    "id": "anders-gustafsson-livs",
+    "cat": "food",
+    "scope": "Anders Gustafsson Livs Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Omsättning 147,8 mkr 2025 enligt offentliga bolagsuppgifter. Ersättningsgranskning återstår.",
+      "Reported revenue SEK 147.8m in 2025 according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/anders-gustafsson-livs-aktiebolag/nykvarn/livsmedel/2K1DEWSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565193660-Anders_Gustafsson_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
