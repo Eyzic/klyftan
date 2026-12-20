@@ -26977,3 +26977,386 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "ICA Supermarket Edsbyn",
+    "id": "ica-supermarket-edsbyn",
+    "cat": "food",
+    "scope": "Olivia AB · Nocellara AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 150,5 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 150.5m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5566642467-Nocellara_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566642467-Nocellara_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Kvantum Oj Åstorp",
+    "id": "ica-kvantum-oj-astorp",
+    "cat": "food",
+    "scope": "Pasy AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 254,2 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 254.2m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5567658512-Pasy_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-kvantum-oj-astorp-kqtxzeilc"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Vaggeryd",
+    "id": "ica-supermarket-vaggeryd",
+    "cat": "food",
+    "scope": "Techleg88 Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 164,2 mkr i nettoomsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 164.2m net turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5590308150-Techleg88_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/vaggeryd/ica-supermarket-vaggeryd-1003785/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Kvantum Mariehem",
+    "id": "ica-kvantum-mariehem",
+    "cat": "food",
+    "scope": "Emrick's Livs AB · Teirrah AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 215,3 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 215.3m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://bevakar.se/foretag/5590574157-teirrah-ab"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590574157-Teirrah_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/teirrah-ab/ume%C3%A5/livsmedel/2KGHEMLI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Jiffy Matmarknad",
+    "id": "jiffy-matmarknad",
+    "cat": "food",
+    "scope": "Aktiebolaget Jiffy Matmarknad · Aktiebolaget Abama",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 100,6 mkr i nettoomsättning 2025 i Aktiebolaget Abama. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 100.6m net turnover in 2025 at Aktiebolaget Abama. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5560578097-Aktiebolaget_Abama"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/aktiebolaget-abama/g%C3%B6teborg/livsmedel/2JYMHIPI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Elon Richardsons",
+    "id": "elon-richardsons",
+    "cat": "electronics",
+    "scope": "Richardsons i Värmland AB · Aktiebolaget Rickardssons Kyl & Frys",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 111,3 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 111.3m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aktiebolaget-rickardssons-kyl-frys/karlstad/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2JZFOM0I63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566651757-Richardsons_i_Varmland_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://elonrichardsons.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Skeppet",
+    "id": "ica-supermarket-skeppet",
+    "cat": "food",
+    "scope": "Lökholmens Livsmedel Aktiebolag · Avol AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 112,3 mkr i omsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 112.3m turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/avol-ab/kungshamn/livsmedel/2K34BZSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568129208-Avol_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/sotenas/ica-supermarket-skeppet-1003679/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Salem",
+    "id": "ica-supermarket-salem",
+    "cat": "food",
+    "scope": "B G Jonsson Foods AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 117,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 117.0m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/b-g-jonsson-foods-ab/r%C3%B6nninge/livsmedel/2K1VZLKI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566060280-B_G_Jonsson_Foods_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/salem/ica-supermarket-salem-1004689/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Holmlunds Bil",
+    "id": "holmlunds-bil",
+    "cat": "auto",
+    "scope": "H1 Holding AB · H2 Holding AB · Bröderna Holmlunds Bilplåt Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 136,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 136.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/br%C3%B6derna-holmlunds-bilpl%C3%A5t-aktiebolag/krylbo/bilar/2JZH9V5I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/br%C3%B6derna%2Bholmlunds%20bilpl%C3%A5t%20aktiebolag/5562014513"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://holmlundsbil.com/kontakt/avesta-krylbo/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Calceos",
+    "id": "calceos",
+    "cat": "fashion",
+    "scope": "Forspro Aktiebolag · KalCos Holding AB · Calceos AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 100,2 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 100.2m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5562131457-Calceos_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/calceos-ab/ume%C3%A5/l%C3%A4der-skor-inredning-reseeffekter-och-textilier/2JZJS3LI63IIS"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Tramtor / Cordenta",
+    "id": "tramtor-cordenta",
+    "cat": "electronics",
+    "scope": "Tramtor AB · Cordenta group · independent Elgiganten franchises",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 138,5 mkr i omsättning 2025 i Cordenta i Ängelholm AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 138.5m turnover in 2025 at Cordenta i Ängelholm AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cordenta-i-%C3%A4ngelholm-ab/%C3%A4ngelholm/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2KGG2QII63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/tramtor%2Bab/5568850332"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://se.linkedin.com/company/tramtor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Sävja",
+    "id": "ica-supermarket-savja",
+    "cat": "food",
+    "scope": "E Södergren Holding AB · E. Södergren Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 119,4 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 119.4m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.prospektly.se/foretag/e-sodergren-livs-ab-5564990728"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564990728-E._Sodergren_Livs_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5564990728-E._Sodergren_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ELG Enköping",
+    "id": "elg-enkoping",
+    "cat": "electronics",
+    "scope": "ELG Holding AB · ELG Enköping AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 121,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 121.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/elg-enk%C3%B6ping-ab/enk%C3%B6ping/radio-tv-video/2K3RK4VI5YH3M"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569212847-ELG_Enkoping_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

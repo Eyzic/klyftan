@@ -14593,5 +14593,241 @@
         "url": "https://www.ratsit.se/5561688275-Gransbygdens_Kopcentrum_Aktiebolag"
       }
     ]
+  },
+  {
+    "name": "ICA Supermarket Edsbyn",
+    "scope": "Olivia AB · Nocellara AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5566642467-Nocellara_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566642467-Nocellara_AB"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Oj Åstorp",
+    "scope": "Pasy AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5567658512-Pasy_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-kvantum-oj-astorp-kqtxzeilc"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Vaggeryd",
+    "scope": "Techleg88 Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5590308150-Techleg88_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/vaggeryd/ica-supermarket-vaggeryd-1003785/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Kvantum Mariehem",
+    "scope": "Emrick's Livs AB · Teirrah AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://bevakar.se/foretag/5590574157-teirrah-ab"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590574157-Teirrah_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/teirrah-ab/ume%C3%A5/livsmedel/2KGHEMLI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Jiffy Matmarknad",
+    "scope": "Aktiebolaget Jiffy Matmarknad · Aktiebolaget Abama",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5560578097-Aktiebolaget_Abama"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/aktiebolaget-abama/g%C3%B6teborg/livsmedel/2JYMHIPI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "Elon Richardsons",
+    "scope": "Richardsons i Värmland AB · Aktiebolaget Rickardssons Kyl & Frys",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aktiebolaget-rickardssons-kyl-frys/karlstad/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2JZFOM0I63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566651757-Richardsons_i_Varmland_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://elonrichardsons.se/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Skeppet",
+    "scope": "Lökholmens Livsmedel Aktiebolag · Avol AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/avol-ab/kungshamn/livsmedel/2K34BZSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568129208-Avol_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/sotenas/ica-supermarket-skeppet-1003679/"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Salem",
+    "scope": "B G Jonsson Foods AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/b-g-jonsson-foods-ab/r%C3%B6nninge/livsmedel/2K1VZLKI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566060280-B_G_Jonsson_Foods_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/supermarket/salem/ica-supermarket-salem-1004689/"
+      }
+    ]
+  },
+  {
+    "name": "Holmlunds Bil",
+    "scope": "H1 Holding AB · H2 Holding AB · Bröderna Holmlunds Bilplåt Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/br%C3%B6derna-holmlunds-bilpl%C3%A5t-aktiebolag/krylbo/bilar/2JZH9V5I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/br%C3%B6derna%2Bholmlunds%20bilpl%C3%A5t%20aktiebolag/5562014513"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://holmlundsbil.com/kontakt/avesta-krylbo/"
+      }
+    ]
+  },
+  {
+    "name": "Calceos",
+    "scope": "Forspro Aktiebolag · KalCos Holding AB · Calceos AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5562131457-Calceos_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/calceos-ab/ume%C3%A5/l%C3%A4der-skor-inredning-reseeffekter-och-textilier/2JZJS3LI63IIS"
+      }
+    ]
+  },
+  {
+    "name": "Tramtor / Cordenta",
+    "scope": "Tramtor AB · Cordenta group · independent Elgiganten franchises",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cordenta-i-%C3%A4ngelholm-ab/%C3%A4ngelholm/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2KGG2QII63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/tramtor%2Bab/5568850332"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://se.linkedin.com/company/tramtor"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Sävja",
+    "scope": "E Södergren Holding AB · E. Södergren Livs AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.prospektly.se/foretag/e-sodergren-livs-ab-5564990728"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564990728-E._Sodergren_Livs_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5564990728-E._Sodergren_Livs_AB"
+      }
+    ]
+  },
+  {
+    "name": "ELG Enköping",
+    "scope": "ELG Holding AB · ELG Enköping AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/elg-enk%C3%B6ping-ab/enk%C3%B6ping/radio-tv-video/2K3RK4VI5YH3M"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569212847-ELG_Enkoping_AB"
+      }
+    ]
   }
 ]
