@@ -63,10 +63,13 @@ class EditorialTests(unittest.TestCase):
         url='https://example.com/annual-report-2025.pdf'
         rows=[{'name':'A','year':'2025','status':'reported','sources':[{'label':'Annual report 2025','url':url}]},{'name':'B','year':'2025','status':'ambiguous','sources':[{'label':'Annual report 2025','url':url}]}]
         self.assertEqual([x['company'] for x in discover(rows,pause=0,year=2026,include_existing=True)['events']],['B'])
-    def test_company_attribution(self):
-        a={'kind':'company_candidate','company':'Example AB','orgnr':'5560000001','url':'https://www.scb.se/foretagsregistret','sni':['47111'],'employee_class':6,'turnover_class':8,'turnover_year':2025,'advertising_restrictions':{'reklamsparrtyp':1,'telefonsparrtyp':2,'epostsparrtyp':1}}
-        self.assertIn('Källa: SCB, egen bearbetning',make_body([a],set()))
-        self.assertIn('1/2/1',make_body([a],set()))
-        self.assertEqual(make_body([dict(a,company='Changed name')],{identifier(a)}),'')
+    def test_company_candidates_are_never_published(self):
+        candidate={'kind':'company_candidate','company':'Example AB','orgnr':'5560000001','url':'https://www.scb.se/foretagsregistret','advertising_restrictions':{'reklamsparrtyp':1}}
+        self.assertEqual(make_body([candidate],set()),'')
+        report={'kind':'report_finding','company':'Public example','url':'https://example.com/report.pdf','pages':[]}
+        body=make_body([candidate,report],set())
+        self.assertIn('Public example',body)
+        self.assertNotIn('5560000001',body)
+        self.assertNotIn('Example AB',body)
 if __name__=='__main__':
     unittest.main()

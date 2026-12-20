@@ -14,3 +14,8 @@ queues/
 .env.*
 
 scb-openapi.json
+
+# Private research exports and checkpoints
+klyftan-checkpoint*.json
+companies-queue*.json
+companies-queue*.zip

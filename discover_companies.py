@@ -156,6 +156,8 @@ def collect(spec,key,known,getter=request,pause=1):
     return sorted(result.values(),key=lambda x:(-(x['turnover_class'] or 0),-x['employee_class'],x['company']))
 
 def main():
+    if os.getenv('GITHUB_ACTIONS')=='true':
+        raise SafeError('SCB discovery must run in an approved private environment, not GitHub Actions.')
     key=os.environ.get('SCB_API_KEY')
     if not key:
         raise SafeError('SCB_API_KEY is missing.')
@@ -173,7 +175,9 @@ def main():
     known={norm(r[k]) for r in json.loads((ROOT/'sources.json').read_text()) for k in ('name','scope')}
     events=collect(spec,key,known)
     out={'events':events,'note':'Källa: SCB, egen bearbetning. Kandidater; storleksklasser är inte verifierad nettoomsättning. Reklamspärrar bevaras. Inga kontaktuppgifter eller rådata sparas.'}
-    (ROOT/'companies-queue.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+    private=ROOT/'private'
+    private.mkdir(mode=0o700,exist_ok=True)
+    (private/'companies-queue.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
     print(f'{len(events)} candidate limited companies. No raw records or contact details saved.')
 
 if __name__=='__main__':
