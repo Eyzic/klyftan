@@ -16553,5 +16553,41 @@
         "url": "https://ehandel.com/nordic-empire-increases-turnover-to-sek-128-million-in-2025/"
       }
     ]
+  },
+  {
+    "name": "CS MEGASTORE",
+    "scope": "CS-Online A/S · CS-Online-se AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.proff.dk/firma/cs-online-as/ringsted/it-konsulenter-og-r%C3%A5dgivning/GLWVK5I03DC"
+      },
+      {
+        "label": "Official company profile",
+        "url": "https://eu.csmegastore.com/company-profile"
+      },
+      {
+        "label": "Swedish shopping policy",
+        "url": "https://csmegastore.se/shopping-policy"
+      }
+    ]
+  },
+  {
+    "name": "KEYTO Group",
+    "scope": "KEYTO Group · Servly · Stenlunds Maskincenter AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Official acquisition and group eligibility evidence",
+        "url": "https://keytogroup.com/press-room/keyto-group-starker-sitt-erbjudande-inom-vitvaror-och-hushallsmaskiner-i-stockholm-och-malardalen"
+      },
+      {
+        "label": "Public company retail evidence",
+        "url": "https://www.allabolag.se/foretag/stenlunds-maskincenter-aktiebolag/kista/butikshandel/2JZLRITI63ILL"
+      }
+    ]
   }
 ]

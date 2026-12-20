@@ -30136,3 +30136,65 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "CS MEGASTORE",
+    "id": "cs-megastore",
+    "cat": "electronics",
+    "scope": "CS-Online A/S · CS-Online-se AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 121 anställda i danska CS-Online A/S enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 121 employees at Danish CS-Online A/S according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.proff.dk/firma/cs-online-as/ringsted/it-konsulenter-og-r%C3%A5dgivning/GLWVK5I03DC"
+      },
+      {
+        "label": "Official company profile",
+        "url": "https://eu.csmegastore.com/company-profile"
+      },
+      {
+        "label": "Swedish shopping policy",
+        "url": "https://csmegastore.se/shopping-policy"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "KEYTO Group",
+    "id": "keyto-group",
+    "cat": "home",
+    "scope": "KEYTO Group · Servly · Stenlunds Maskincenter AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: över 4 500 medarbetare i koncernen enligt offentlig förvärvsinformation den 16 december 2025. Ersättningsgranskning återstår.",
+      "Size evidence: over 4,500 group employees according to the public acquisition announcement of 16 December 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official acquisition and group eligibility evidence",
+        "url": "https://keytogroup.com/press-room/keyto-group-starker-sitt-erbjudande-inom-vitvaror-och-hushallsmaskiner-i-stockholm-och-malardalen"
+      },
+      {
+        "label": "Public company retail evidence",
+        "url": "https://www.allabolag.se/foretag/stenlunds-maskincenter-aktiebolag/kista/butikshandel/2JZLRITI63ILL"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
