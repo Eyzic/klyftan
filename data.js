@@ -28622,3 +28622,270 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "ESSNCE",
+    "id": "essnce",
+    "cat": "beauty",
+    "scope": "Brotsabo i Nässjö AB · Longlaq AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 155,2 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 155.2m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/longlaq-ab/n%C3%A4ssj%C3%B6/postordere-handel/2KHMBVCI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://essnce.se/pages/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Humble Group",
+    "id": "humble-group",
+    "cat": "food",
+    "scope": "Humble Group AB · Monday 2 Sunday AB · Pändy",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 125,3 mkr i omsättning 2025 i Monday 2 Sunday AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 125.3m turnover in 2025 at Monday 2 Sunday AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/monday-2-sunday-ab/stockholm/livsmedel/2KGB2NGI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://humblegroup.com/companies/privab/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.pandym2s.com/policies/contact-information"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "BilEnkelt",
+    "id": "bilenkelt",
+    "cat": "auto",
+    "scope": "APMQ Holding AB · BilEnkelt Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 256,1 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 256.1m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilenkelt-sverige-ab/kungs%C3%A4ngen/bilar/2KHXAFTI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bilenkelt.se/kontakta-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Folkes Bil",
+    "id": "folkes-bil",
+    "cat": "auto",
+    "scope": "Einar Roos Förvaltning AB · Folkes Bil i Strömsund AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 241,4 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 241.4m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/folkes-bil-i-str%C3%B6msund-ab/str%C3%B6msund/bilar/2K1MR3YI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.folkesbil.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "HR Motor",
+    "id": "hr-motor",
+    "cat": "auto",
+    "scope": "HR Motor AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 149,1 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 149.1m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hr-motor-ab/ljusdal/bilar/2K2C27FI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/hr%2Bmotor%2Bab/5566810155"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.mynewsdesk.com/se/rsa/pressreleases/hr-motor-i-ljusdal-blir-omoda-og-jaecoo-aaterfoersaeljare-3475048"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Holmstrand Bil",
+    "id": "holmstrand-bil",
+    "cat": "auto",
+    "scope": "Holmstrand Bil AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 158,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 158.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/holmstrand-bil-ab/vallentuna/bilar/2KGH2X6I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590558986-Holmstrand_Bil_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://holmstrandbil.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "KFL Bil",
+    "id": "kfl-bil",
+    "cat": "auto",
+    "scope": "KFL Gruppen AB · KFL Bilcenter AB · KFL Linköping AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 251,2 mkr i omsättning 2025 i KFL Bilcenter AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 251.2m turnover in 2025 at KFL Bilcenter AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kfl-bilcenter-ab/eskilstuna/bilar/2KG952PI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/kfl-link%C3%B6ping-ab/link%C3%B6ping/bilar/2KH2FWPI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://kflbil.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Waldor & Co.",
+    "id": "waldor-co",
+    "cat": "fashion",
+    "scope": "Christensson Investment AB · Waldor & Co. AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 146,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 146.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/waldor-co.-ab/stockholm/postordere-handel/2KGO000I5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590881792-WALDOR_%26_CO._AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://se.waldorandco.com/pages/terms-conditions"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Myggenäs Livsmedel",
+    "id": "myggenas-livsmedel",
+    "cat": "food",
+    "scope": "Elma Group AB · Myggenäs Livsmedel AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 50–99 anställda enligt offentlig bolagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 50–99 employees according to public company records. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/myggen%C3%A4s-livsmedel-ab/myggen%C3%A4s/livsmedel/2KJ8ZHLI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5595220137-Myggenas_Livsmedel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

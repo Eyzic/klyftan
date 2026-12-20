@@ -15617,5 +15617,169 @@
         "url": "https://www.frolundatorg.se/butiker/alla-butiker/miniprice/"
       }
     ]
+  },
+  {
+    "name": "ESSNCE",
+    "scope": "Brotsabo i Nässjö AB · Longlaq AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/longlaq-ab/n%C3%A4ssj%C3%B6/postordere-handel/2KHMBVCI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://essnce.se/pages/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Humble Group",
+    "scope": "Humble Group AB · Monday 2 Sunday AB · Pändy",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/monday-2-sunday-ab/stockholm/livsmedel/2KGB2NGI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://humblegroup.com/companies/privab/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.pandym2s.com/policies/contact-information"
+      }
+    ]
+  },
+  {
+    "name": "BilEnkelt",
+    "scope": "APMQ Holding AB · BilEnkelt Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilenkelt-sverige-ab/kungs%C3%A4ngen/bilar/2KHXAFTI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://bilenkelt.se/kontakta-oss"
+      }
+    ]
+  },
+  {
+    "name": "Folkes Bil",
+    "scope": "Einar Roos Förvaltning AB · Folkes Bil i Strömsund AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/folkes-bil-i-str%C3%B6msund-ab/str%C3%B6msund/bilar/2K1MR3YI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.folkesbil.se/om-oss/"
+      }
+    ]
+  },
+  {
+    "name": "HR Motor",
+    "scope": "HR Motor AB · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hr-motor-ab/ljusdal/bilar/2K2C27FI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/hr%2Bmotor%2Bab/5566810155"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.mynewsdesk.com/se/rsa/pressreleases/hr-motor-i-ljusdal-blir-omoda-og-jaecoo-aaterfoersaeljare-3475048"
+      }
+    ]
+  },
+  {
+    "name": "Holmstrand Bil",
+    "scope": "Holmstrand Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/holmstrand-bil-ab/vallentuna/bilar/2KGH2X6I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590558986-Holmstrand_Bil_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://holmstrandbil.se/"
+      }
+    ]
+  },
+  {
+    "name": "KFL Bil",
+    "scope": "KFL Gruppen AB · KFL Bilcenter AB · KFL Linköping AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kfl-bilcenter-ab/eskilstuna/bilar/2KG952PI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/kfl-link%C3%B6ping-ab/link%C3%B6ping/bilar/2KH2FWPI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://kflbil.se/"
+      }
+    ]
+  },
+  {
+    "name": "Waldor & Co.",
+    "scope": "Christensson Investment AB · Waldor & Co. AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/waldor-co.-ab/stockholm/postordere-handel/2KGO000I5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590881792-WALDOR_%26_CO._AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://se.waldorandco.com/pages/terms-conditions"
+      }
+    ]
+  },
+  {
+    "name": "Myggenäs Livsmedel",
+    "scope": "Elma Group AB · Myggenäs Livsmedel AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/myggen%C3%A4s-livsmedel-ab/myggen%C3%A4s/livsmedel/2KJ8ZHLI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5595220137-Myggenas_Livsmedel_AB"
+      }
+    ]
   }
 ]
