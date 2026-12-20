@@ -24653,3 +24653,636 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Hermès",
+    "id": "hermes",
+    "cat": "fashion",
+    "scope": "Hermès International · Hermes Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 301,3 mkr 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 301.3m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hermes-sweden-ab/stockholm/detaljhandel-annat/2KHM7ATI63ILV"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hermes.com/se/en/find-store/sweden/stockholm/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Triumph",
+    "id": "triumph",
+    "cat": "fashion",
+    "scope": "Triumph International group · Triumph International Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 129,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 129.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/triumph-international-aktiebolag/sollentuna/kl%C3%A4der-skor/2JYNEGEI63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://se.triumph.com/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "VF Corporation",
+    "id": "vf-corporation",
+    "cat": "fashion",
+    "scope": "VF Corporation · VF Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 345,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 345.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vf-sweden-ab/stockholm/kl%C3%A4der-skor/2K0TZYSI63II2"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.thenorthface.com/sv-fi/help-section/terms-and-conditions/terms-of-sale/lrd-companies"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://vfc.com/investors/news-events-presentations/press-releases/detail/1756/vf-corporations-timberland-vans-and-the-north-face"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Birkenstock",
+    "id": "birkenstock",
+    "cat": "fashion",
+    "scope": "Birkenstock Holding plc · Birkenstock Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 106,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 106.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/birkenstock-sweden-ab/stockholm/butikshandel/2KI7IECI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.birkenstock-holding.com/investors"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.birkenstock.com/se/regler-och-vllkor/legal-terms-and-conditions.html"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "POC",
+    "id": "poc",
+    "cat": "sport",
+    "scope": "POCHOLD II AB · POC Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 69 anställda 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 69 employees in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/poc-sweden-ab/stockholm/sport/2K28QRCI5YHR6"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://poc.com/en-se/terms-and-conditions"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ralph Lauren",
+    "id": "ralph-lauren",
+    "cat": "fashion",
+    "scope": "Ralph Lauren Corporation · Ralph Lauren Scandinavia AB · RL Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: Koncernens omsättning överstiger gränsen (bokslut 2026). Ersättningsgranskning återstår.",
+      "Size evidence: Group sales exceed threshold (FY2026 results). Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://corporate.ralphlauren.com/pr_260521_Q4FY26_EarningsResults.html?q=Polo+financial+statements"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/rl-sweden-ab/stockholm/konfektion/2KICUW9I63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ralphlauren.se/locations/SE"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Urban Outfitters",
+    "id": "urban-outfitters",
+    "cat": "fashion",
+    "scope": "Urban Outfitters Inc. · Urban Outfitters i Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: Koncernomsättning 6,17 miljarder USD räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: Group sales USD 6.17bn FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://investor.urbn.com/node/17696"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.urbanoutfitters.com/stores/Stockholm"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/urban-outfitters-i-sverige-ab/stockholm/konfektion/2K2H8DPI63II4"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "lululemon",
+    "id": "lululemon",
+    "cat": "sport",
+    "scope": "lululemon athletica inc. · lululemon Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: Koncernomsättning 11,1 miljarder USD räkenskapsåret 2025. Ersättningsgranskning återstår.",
+      "Size evidence: Group sales USD 11.1bn FY2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/03-17-2026-200620717"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.eu.lululemon.com/en-se/terms-of-sale/termsofsale.html"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kontorsgiganten",
+    "id": "kontorsgiganten",
+    "cat": "other",
+    "scope": "Ondio Group AB · Kontorsgiganten AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 221,4 mkr nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 221.4m net sales in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/bokslut/kontorsgiganten-ab/stockholm/kontorsmateriel/2K2ERIPI5YFLW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.kontorsgiganten.se/faq"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nordbutiker",
+    "id": "nordbutiker",
+    "cat": "auto",
+    "scope": "Seafire AB (publ) · Seafire Holdco AB · Nordbutiker AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 145,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 145.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordbutiker-ab/rimbo/postordere-handel/2K3OWVDI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.nordbutiker.com/om-nordbutiker/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vuxen Group",
+    "id": "vuxen-group",
+    "cat": "other",
+    "scope": "Money Never Sleeps Holding AB · Vuxen Group AB · Purefun Commerce AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 214 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 214m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/purefun-commerce-ab/helsingborg/postordere-handel/2K2PO7TI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/purefun%2Bcommerce%2Bab/5567445209"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.vuxen.se/fullstandiga-kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Spelexperten",
+    "id": "spelexperten",
+    "cat": "other",
+    "scope": "Spelexperten Sultana AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 125,5 mkr 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 125.5m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/spelexperten-sultana-ab/g%C3%A4vle/postordere-handel/2K30UEKI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567966444-Spelexperten_Sultana_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Timarco",
+    "id": "timarco",
+    "cat": "fashion",
+    "scope": "Timarco Holding AB · Timarco Sweden Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 121 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 121m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/timarco-sweden-aktiebolag/arlandastad/postordere-handel/2K0O7COI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564017464-TIMARCO_SWEDEN_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Telefonshoppen",
+    "id": "telefonshoppen",
+    "cat": "electronics",
+    "scope": "Telefonshoppen Norden AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 241,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 241.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/telefonshoppen-norden-ab/stockholm/elektronik-och-telekommunikationsutrustning/2K2L6JFI63IFR"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567235675-Telefonshoppen_Norden_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.telefonshoppen.se/om-butiken"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Xplora",
+    "id": "xplora",
+    "cat": "electronics",
+    "scope": "Xplora Technologies AS · Xplora Mobile AS · Xplora Mobile AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 191,1 mkr 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 191.1m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/xplora-mobile-ab/stockholm/postordere-handel/2KGC9VZI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://investor.xplora.com/pages/organization"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://xplora.se/policies/terms-of-service"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Rudvi Bil",
+    "id": "rudvi-bil",
+    "cat": "auto",
+    "scope": "Rudvigruppen AB · Bilaktiebolaget Peter Rudvi",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 157,5 mkr i senaste offentliga bokslut. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 157.5m in latest public accounts. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilaktiebolaget-peter-rudvi/karlskrona/bilar/2K0B1F7I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://rudvi.se/om-oss/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "CarDeal Örebro",
+    "id": "cardeal-orebro",
+    "cat": "auto",
+    "scope": "AmDa Förvaltning AB · CarDeal Örebro AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 282,7 mkr i senaste offentliga bokslut. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 282.7m in latest public accounts. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/cardeal-%C3%B6rebro-ab/%C3%B6rebro/bilar/2KHJ9D8I5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Deluxe Bil Halland",
+    "id": "deluxe-bil-halland",
+    "cat": "auto",
+    "scope": "Infinita Förvaltning AB · Deluxe Bil Halland AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 255,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 255.5m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/deluxe-bil-halland-ab/varberg/bilar/2K360AEI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568207350-Deluxe_Bil_Halland_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Eksjö Bilaffär",
+    "id": "eksjo-bilaffar",
+    "cat": "auto",
+    "scope": "BK Holding i Eksjö AB · Eksjö Bilaffär AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 174,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 174.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/eksj%C3%B6-bilaff%C3%A4r-ab/eksj%C3%B6/bilar/2K2WAH2I5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Framtida Bil i Köping",
+    "id": "framtida-bil-i-koping",
+    "cat": "auto",
+    "scope": "MUVIS AB · Framtida Bil i Köping AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 134,4 mkr i senaste offentliga bokslut. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 134.4m in latest public accounts. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/framtida-bil-i-k%C3%B6ping-ab/k%C3%B6ping/bilar/2K2DY48I5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Husbilslandet",
+    "id": "husbilslandet",
+    "cat": "auto",
+    "scope": "HBL förvaltning AB · Husbilslandet AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 364,3 mkr i senaste offentliga bokslut. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 364.3m in latest public accounts. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/husbilslandet-ab/kristinehamn/husvagnar-husbilar/2K0YGW3I5YF8H"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "K3 Autocenter",
+    "id": "k3-autocenter",
+    "cat": "auto",
+    "scope": "Ulf Lundberg-företagen AB · K3 Autocenter Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 196,3 mkr i senaste offentliga bokslut. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 196.3m in latest public accounts. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/k3-autocenter-aktiebolag/handen/bilar/2K2030FI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566251327-K3_Autocenter_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Kjell Heintz Bil",
+    "id": "kjell-heintz-bil",
+    "cat": "auto",
+    "scope": "Lena och Kjells Bilvård Aktiebolag · Kjell Heintz Bil Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 139,4 mkr i senaste offentliga bokslut. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 139.4m in latest public accounts. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/kjell-heintz-bil-aktiebolag/%C3%A5m%C3%A5l/bilar/2K10H9PI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
