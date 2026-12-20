@@ -30264,3 +30264,119 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: independent grocery retailers; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "ICA Kvantum Sickla",
+    "id": "ica-kvantum-sickla",
+    "cat": "food",
+    "scope": "Kajsas Livs i Sickla Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 97 anställda och 598,2 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 97 employees and SEK 598.2m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility and group evidence",
+        "url": "https://www.bolagsfakta.se/5566777040-Kajsas_Livs_i_Sickla_Aktiebolag"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://serveringstillstand.nacka.se/OL2Webbforms/Shops/Show/65"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Hyllinge",
+    "id": "ica-maxi-hyllinge",
+    "cat": "food",
+    "scope": "Droskvägen Livs AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 89 anställda och 484,5 mkr i omsättning 2026. Ersättningsgranskning återstår.",
+      "Size evidence: 89 employees and SEK 484.5m turnover in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility and group evidence",
+        "url": "https://www.bolagsfakta.se/5593948689-Droskvagen_Livs_AB"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://astorp.se/arkiv/nyhetsarkiv/nyheter/2026-03-13-har-ar-arets-foretagare-i-astorp-2025.html"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Stenhagen",
+    "id": "ica-maxi-stenhagen",
+    "cat": "food",
+    "scope": "Malm Stormarknad i Uppsala AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 108 anställda enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 108 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malm-stormarknad-i-uppsala-ab/uppsala/livsmedel/2K1P9EGI5YFWD"
+      },
+      {
+        "label": "Public group and store operator evidence",
+        "url": "https://www.ratsit.se/5565746392-Malm_Stormarknad_i_Uppsala_AB"
+      },
+      {
+        "label": "Official store history",
+        "url": "https://icamaxiuppsala.se/historia/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Karlstad Stormarknad",
+    "id": "karlstad-stormarknad",
+    "cat": "food",
+    "scope": "Karlstad Stormarknad AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 80 anställda och 519,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 80 employees and SEK 519.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/karlstad-stormarknad-ab/karlstad/butikshandel/2JZBBQ7I63ILL"
+      },
+      {
+        "label": "Public group and store operator evidence",
+        "url": "https://www.bolagsfakta.se/5561736991-Karlstad_Stormarknad_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

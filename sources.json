@@ -16629,5 +16629,73 @@
         "url": "https://www.hitta.se/f%C3%B6retagsinformation/wermelns%2Bhandel%2Bab/5565149498"
       }
     ]
+  },
+  {
+    "name": "ICA Kvantum Sickla",
+    "scope": "Kajsas Livs i Sickla Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility and group evidence",
+        "url": "https://www.bolagsfakta.se/5566777040-Kajsas_Livs_i_Sickla_Aktiebolag"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://serveringstillstand.nacka.se/OL2Webbforms/Shops/Show/65"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Hyllinge",
+    "scope": "Droskvägen Livs AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility and group evidence",
+        "url": "https://www.bolagsfakta.se/5593948689-Droskvagen_Livs_AB"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://astorp.se/arkiv/nyhetsarkiv/nyheter/2026-03-13-har-ar-arets-foretagare-i-astorp-2025.html"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Stenhagen",
+    "scope": "Malm Stormarknad i Uppsala AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malm-stormarknad-i-uppsala-ab/uppsala/livsmedel/2K1P9EGI5YFWD"
+      },
+      {
+        "label": "Public group and store operator evidence",
+        "url": "https://www.ratsit.se/5565746392-Malm_Stormarknad_i_Uppsala_AB"
+      },
+      {
+        "label": "Official store history",
+        "url": "https://icamaxiuppsala.se/historia/"
+      }
+    ]
+  },
+  {
+    "name": "Karlstad Stormarknad",
+    "scope": "Karlstad Stormarknad AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/karlstad-stormarknad-ab/karlstad/butikshandel/2JZBBQ7I63ILL"
+      },
+      {
+        "label": "Public group and store operator evidence",
+        "url": "https://www.bolagsfakta.se/5561736991-Karlstad_Stormarknad_AB"
+      }
+    ]
   }
 ]
