@@ -495,6 +495,10 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://homefurnishingnordic.teamtailor.com/pages/om-hfn"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://vitvaruexperten.com/om-oss"
       }
     ]
   },
@@ -919,6 +923,10 @@
       {
         "label": "Annual report 2025 · issuer announcement via Nasdaq",
         "url": "https://view.news.eu.nasdaq.com/view?id=b3f4e4605ac141e22756c025c8b7023f7&lang=en&src=listed"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.allabolag.se/foretag/bilia-center-city-ab/danderyd/bilar/2JZNJYXI5YCZW"
       }
     ]
   },
@@ -6647,6 +6655,10 @@
       {
         "label": "Brand relationship · Group businesses (selection)",
         "url": "https://www.hitta.se/f%C3%B6retagsinformation/kinch%2Bbil%2Bab/5565430070"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/bilhallen%2Bsydost%2Bab/5569257842"
       }
     ]
   },
@@ -6919,6 +6931,322 @@
       {
         "label": "Ownership or retail evidence",
         "url": "https://www.ratsit.se/5563429058-Alundahallen_AB"
+      }
+    ]
+  },
+  {
+    "name": "Office Depot Sweden",
+    "scope": "Office Depot Sweden (Holding) AB · Office Depot Svenska AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/office%2Bdepot%20svenska%20ab/5560249558"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.officedepot.se/om-oss/forsaljningsvillkor/forsaljningsvillkor-privatperson"
+      }
+    ]
+  },
+  {
+    "name": "Åkrahallen",
+    "scope": "Åkrahallen AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5565001608-Akrahallen_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Norrbil",
+    "scope": "LAL Invest AB · AB Norrbil",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ab-norrbil/norrt%C3%A4lje/bilar/2K3CVASI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://norrbil.se/om-oss"
+      }
+    ]
+  },
+  {
+    "name": "Kronobergs Bilaffär",
+    "scope": "AB Växjö Bilaffär · AB Kronobergs Bilaffär",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/aktiebolaget-kronobergs-bilaff%C3%A4r/v%C3%A4xj%C3%B6/bilar/2JYLZ0AI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Bilkompaniet Sigoro",
+    "scope": "Sigoro AB · Bilkompaniet Sigoro AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilkompaniet-sigoro-ab/lule%C3%A5/bilar/2JYL34VI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Bilab Kungälv",
+    "scope": "Bilab Kungälv AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/bilab-kung%C3%A4lv-ab/kung%C3%A4lv/bilar/2JZH029I5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/BILAB%2BKUNG%C3%84LV%20AB/5562001809"
+      }
+    ]
+  },
+  {
+    "name": "Billdals Stormarknad",
+    "scope": "Andaqu AB · Billdals Stormarknad AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/billdals-stormarknad-ab/billdal/livsmedel/2K408CII5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "C G Livs i Hallstahammar",
+    "scope": "Enars AB · C G Livs i Hallstahammar AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/c-g-livs-i-hallstahammar-aktiebolag/hallstahammar/livsmedel/2JZVQW9I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562689769-C_G_Livs_i_Hallstahammar_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "C Holmström Livs",
+    "scope": "C Holmström Livs AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/c-holmstr%C3%B6m-livs-aktiebolag/nyk%C3%B6ping/livsmedel/2K1PLEAI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565761938-C_Holmstrom_Livs_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Centrum Livs i Svenljunga",
+    "scope": "Centrum Livs i Svenljunga AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/centrum-livs-i-svenljunga-aktiebolag/svenljunga/livsmedel/2K06JMRI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566268081-Centrum_i_Tranemo_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5566268081-Centrum_i_Tranemo_AB"
+      }
+    ]
+  },
+  {
+    "name": "Centralhallen i Sveg",
+    "scope": "Centralhallen i Sveg AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/centralhallen-i-sveg-ab/sveg/livsmedel/2K1J0DHI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565454757-Centralhallen_i_Sveg_AB"
+      }
+    ]
+  },
+  {
+    "name": "Exclusive Cars",
+    "scope": "ExSenses AB · Exclusive Cars i Stockholm AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/exclusive-cars-i-stockholm-ab/h%C3%A4gersten/bilar/2K0P2UUI5YCZW"
+      }
+    ]
+  },
+  {
+    "name": "Fix My Phone",
+    "scope": "Morad Koncern AB · Fix My Phone Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fix-my-phone-sverige-ab/g%C3%B6teborg/elektronik-och-telekommunikationsutrustning/2K40N6YI63IFR"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://salja.fixmyphone.se/terms-conditions/"
+      }
+    ]
+  },
+  {
+    "name": "iPiccolo",
+    "scope": "madHat AB · iPiccolo AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ipiccolo-ab/uppsala/detaljhandel/2K2ITQPI63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/bokslut/ipiccolo-ab/uppsala/detaljhandel/2K2ITQPI63ILU"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/-/5567125777"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/-/5567125777"
+      }
+    ]
+  },
+  {
+    "name": "MatDax Hagsätra och Hökarängen",
+    "scope": "MatDax i Sverige AB · group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5565894317-MatDax_i_Hokarangen_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/matdax%2Bi%2Bsverige%2Bab/5565953295"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/matdax%2Bi%2Bsverige%2Bab/5565953295"
+      }
+    ]
+  },
+  {
+    "name": "MatDax Högdalen",
+    "scope": "EriNik Livs AB · MatDax i Högdalen AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matdax-i-h%C3%B6gdalen-aktiebolag/bandhagen/livsmedel/2K1NS3GI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565677308-MatDax_i_Hogdalen_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Matvärlden",
+    "scope": "Tayli-invest AB · Matvärlden Holding Sverige AB · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matv%C3%A4rlden-veddesta-ab/j%C3%A4rf%C3%A4lla/livsmedel/2K41VZ6I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569694754-Matvarlden_Veddesta_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565320024-Matvarlden_Tensta_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5593487126-Matvarlden_Kungens_Kurva_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5569694754-Matvarlden_Veddesta_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5565320024-Matvarlden_Tensta_AB"
+      },
+      {
+        "label": "Brand relationship · Group businesses (selection)",
+        "url": "https://www.ratsit.se/5593487126-Matvarlden_Kungens_Kurva_AB"
+      }
+    ]
+  },
+  {
+    "name": "Michelsens Bil",
+    "scope": "Svedulf Holding AB · Michelsens Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5562259142-Michelsens_Bil_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562259142-Michelsens_Bil_AB"
+      }
+    ]
+  },
+  {
+    "name": "Nordemans Bil",
+    "scope": "Mantåget AB · Nordemans Bil AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordemans-bil-aktiebolag/%C3%B6rnsk%C3%B6ldsvik/bilar/2JYYHRTI5YCZW"
       }
     ]
   }
