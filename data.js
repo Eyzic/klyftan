@@ -21282,3 +21282,573 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Vestman Livs",
+    "id": "vestman-livs",
+    "cat": "food",
+    "scope": "GW Livs AB · M o P Vestman Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 133,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 133.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5565751715-M_o_P_Vestman_Livs_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565751715-M_o_P_Vestman_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Marin & Fritid",
+    "id": "marin-fritid",
+    "cat": "sport",
+    "scope": "Marin & Fritid i Askersund Holding AB · Marin & Fritid i Askersund Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 142,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 142.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/marin-fritid-i-askersund-aktiebolag/lax%C3%A5/fritidsb%C3%A5tar-och-utrustning/2K0DY8OI63IGA"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken i Åtvidaberg",
+    "id": "matbutiken-i-atvidaberg",
+    "cat": "food",
+    "scope": "Matbutiken i Åtvidaberg AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 134,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 134.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-%C3%A5tvidaberg-ab/%C3%A5tvidaberg/livsmedel/2K1IL89I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565435129-Matbutiken_i_Atvidaberg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken Vasavägen",
+    "id": "matbutiken-vasavagen",
+    "cat": "food",
+    "scope": "Matbutiken Vasavägen AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 108,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 108.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-vasav%C3%A4gen-ab/norrk%C3%B6ping/butikshandel/2K1VHQAI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566037122-Matbutiken_Vasavagen_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matglad i Ånge",
+    "id": "matglad-i-ange",
+    "cat": "food",
+    "scope": "Matglad i Ånge AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 115,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 115.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matglad-i-%C3%A5nge-ab/%C3%A5nge/butikshandel/2K24UN0I63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566473756-Matglad_i_Ange_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mats Klassons Bil",
+    "id": "mats-klassons-bil",
+    "cat": "auto",
+    "scope": "Mats Klassons Bil AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 204,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 204.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5565520763-Mats_Klassons_Bil_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "MAXFPS",
+    "id": "maxfps",
+    "cat": "electronics",
+    "scope": "GLHF Holding AB · MAXFPS Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 415,1 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 415.1m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/maxfps-aktiebolag/upplands-v%C3%A4sby/datorer-kringutrustningar/2K28NY4I5YCUH"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566651708-MAXFPS_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Men's Fashion i Luleå",
+    "id": "men-s-fashion-i-lulea",
+    "cat": "fashion",
+    "scope": "Neran Holding AB · Men's Fashion i Luleå Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 109,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 109.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mens-fashion-i-lule%C3%A5-aktiebolag/lule%C3%A5/konfektion/2JZXCVZI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/mens%2Bfashion%2Bi%2Blule%C3%A5%2Baktiebolag/5562764927"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "MFB Hallunda",
+    "id": "mfb-hallunda",
+    "cat": "food",
+    "scope": "JTR Invest AB · MFB Hallunda AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 136,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 136.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mfb-hallunda-ab/norsborg/k%C3%B6ttprodukter-slakteriprodukter/2K2IWPHI5YFPW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567129621-MFB_Hallunda_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Motorcentrum i Markaryd",
+    "id": "motorcentrum-i-markaryd",
+    "cat": "auto",
+    "scope": "J Å Handels AB · Motorcentrum i Markaryd Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 218,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 218.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/motorcentrum-i-markaryd-ab/markaryd/bilar/2JZ801OI5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Macade Sportswear",
+    "id": "macade-sportswear",
+    "cat": "sport",
+    "scope": "Erik Valentin Holding AB · Macade Sportswear AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 164,3 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 164.3m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/macade-sportswear-ab/stockholm/postordere-handel/2KHA2LQI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/macade%2Bsportswear%20ab/5591911598"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mat i Björksätra",
+    "id": "mat-i-bjorksatra",
+    "cat": "food",
+    "scope": "Fredrik Hedberg Fastighet AB · Mat i Björksätra AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 125,8 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 125.8m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mat-i-bj%C3%B6rks%C3%A4tra-ab/sandviken/livsmedel/2KGW3GFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591259519-Mat_i_Bjorksatra_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mat i Färila",
+    "id": "mat-i-farila",
+    "cat": "food",
+    "scope": "Edvica AB · Mat i Färila AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 107,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 107.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mat-i-f%C3%A4rila-ab/f%C3%A4rila/livsmedel/2K34RWAI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/mat%2Bi%2Bf%C3%A4rila%20ab/5568149818"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mat i Sellnäs",
+    "id": "mat-i-sellnas",
+    "cat": "food",
+    "scope": "Mat i Sellnäs AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 105,6 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 105.6m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mat-i-selln%C3%A4s-ab/borl%C3%A4nge/livsmedel/2KGGD4ZI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590525571-Mat_i_Sellnas_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "MatRätt Väsby",
+    "id": "matratt-vasby",
+    "cat": "food",
+    "scope": "Maträtt Invest AB · MatRätt Väsby AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 135,7 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 135.7m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matr%C3%A4tt-v%C3%A4sby-ab/upplands-v%C3%A4sby/livsmedel/2K2CIICI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/matr%C3%A4tt%2Bv%C3%A4sby%20ab/5566831284"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbiten i Telefonplan",
+    "id": "matbiten-i-telefonplan",
+    "cat": "food",
+    "scope": "Ove Ekman Invest Group AB · Matbiten i Telefonplan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 111,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 111.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5566874847-Matbiten_i_Telefonplan_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken Storgatan",
+    "id": "matbutiken-storgatan",
+    "cat": "food",
+    "scope": "NMO holding AB · Matbutiken Storgatan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 137,5 mkr 2024. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 137.5m in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/matbutiken%2Bstorgatan%2Bab/5590543301"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590543301-Matbutiken_Storgatan_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken i Arboga",
+    "id": "matbutiken-i-arboga",
+    "cat": "food",
+    "scope": "Aktiebolaget Kolsva Handel · Matbutiken i Arboga AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 139,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 139.0m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-arboga-ab/arboga/livsmedel/2K2MGHSI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567295232-Matbutiken_i_Arboga_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken i Berga Centrum",
+    "id": "matbutiken-i-berga-centrum",
+    "cat": "food",
+    "scope": "Carphi Invest AB · Matbutiken i Berga Centrum AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 151,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 151.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-berga-centrum-ab/kalmar/livsmedel/2KGGQ0DI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5590542253-Matbutiken_i_Berga_Centrum_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken i Gustavslund",
+    "id": "matbutiken-i-gustavslund",
+    "cat": "food",
+    "scope": "MARO AB · Matbutiken i Gustavslund AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 143,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 143.8m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5590261300-Matbutiken_i_Gustavslund_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matdressinen i Hallsberg",
+    "id": "matdressinen-i-hallsberg",
+    "cat": "food",
+    "scope": "Matdressinen i Hallsberg AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 111,1 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 111.1m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5568784192-Matdressinen_i_Hallsberg_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mathuset Skärholmen",
+    "id": "mathuset-skarholmen",
+    "cat": "food",
+    "scope": "Mathuset Skärholmen AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 137,2 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 137.2m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.ratsit.se/5563403657-Mathuset_Skarholmen_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
