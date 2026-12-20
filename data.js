@@ -27360,3 +27360,413 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Euro Star Radio",
+    "id": "euro-star-radio",
+    "cat": "electronics",
+    "scope": "NWM Holding AB · Euro Star Radio AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 233,5 mkr i omsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 233.5m turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/euro-star-radio-ab/alings%C3%A5s/radio-tv-video/2K1PM9UI5YH3M"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565763074-Euro_Star_Radio_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.largestcompanies.se/foretag/Euro-Star-Radio-AB-233189"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Nära Fjällboden",
+    "id": "ica-nara-fjallboden",
+    "cat": "food",
+    "scope": "Bayhill Invest AB · Fjällboden Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 206,8 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 206.8m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/fj%C3%A4llboden-aktiebolag/hemavan/livsmedel/2K1XPXCI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566141056-Fjallboden_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ica.se/butiker/nara/storuman/fjallboden-hemavan-1004179/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "FreMacon",
+    "id": "fremacon",
+    "cat": "food",
+    "scope": "Tragicon AB · FreMacon AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 112,2 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 112.2m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://foretagskoll.se/bolag/fremacon-ab-5569100828"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569100828-FreMacon_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://krafman.se/fremacon-ab/5569100828/sammanfattning"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hedbergs Bil",
+    "id": "hedbergs-bil",
+    "cat": "auto",
+    "scope": "Hedbergs Bil Aktiebolag · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 248,1 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 248.1m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hedbergs-bil-aktiebolag/malm%C3%B6/bilar/2JYH4YNI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5560328543-Hedbergs_Bil_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hexan",
+    "id": "hexan",
+    "cat": "electronics",
+    "scope": "Nydron Invest Aktiebolag · Hexan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 133,7 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 133.7m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/hexan-ab/arn%C3%A4svall/hush%C3%A5llsmaskiner-och-apparater-radio-tv-cd-och-musikinstrument/2K0FCEII63IH7"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5563604106-Hexan_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Häggenäs Auto",
+    "id": "haggenas-auto",
+    "cat": "auto",
+    "scope": "Solskifte Holding i Kämpinge AB · Häggenäs Automobile AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 216,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 216.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/h%C3%A4ggen%C3%A4s%2Bautomobile%20ab/5565986352"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565986352-Haggenas_Automobile_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://haggenas-auto.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Skutan Hamburgsund",
+    "id": "ica-skutan-hamburgsund",
+    "cat": "food",
+    "scope": "Hamburgsunds Handels Aktiebolag · I M Gunnarsson Handels Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 101,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 101.0m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/i-m-gunnarsson-handels-aktiebolag/hamburgsund/butikshandel/2K1BARRI63ILL"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565094983-I_M_Gunnarsson_Handels_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://hamburgsund.cylex.se/company/ica%2Bskutan-11452005.html"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JemtBil",
+    "id": "jemtbil",
+    "cat": "auto",
+    "scope": "JemtBil Holding AB · Jemtbil Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 237,0 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 237.0m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jemtbil-aktiebolag/%C3%B6stersund/bilar/2K0VYQEI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564379542-Jemtbil_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.jemtbil.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JH Erikssons Husvagnar",
+    "id": "jh-erikssons-husvagnar",
+    "cat": "auto",
+    "scope": "JH Erikssonshusvagnar AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 239,4 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 239.4m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/jh-erikssonshusvagnar-ab/stenstorp/bilar/2K1JG4EI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5565475166-JH_Erikssonshusvagnar_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Karl Lindholm Invest",
+    "id": "karl-lindholm-invest",
+    "cat": "food",
+    "scope": "Karl Lindholm Livs AB · Karl Lindholm Invest Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 110,5 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 110.5m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/karl%2Blindholm%2Binvest%2Bab/5564948510"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.allabolag.se/foretag/karl-lindholm-invest-aktiebolag/stockholm/livsmedel/2K185R2I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "KJ Handel",
+    "id": "kj-handel",
+    "cat": "food",
+    "scope": "KJ Handel AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 104,7 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 104.7m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5568648249-KJ_Handel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5568648249-KJ_Handel_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Karlskrona Bilcenter",
+    "id": "karlskrona-bilcenter",
+    "cat": "auto",
+    "scope": "Karlskrona Bilcenter AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 336,7 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 336.7m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5563545911-Karlskrona_Bilcenter_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.karlskronabilcenter.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "XL-BYGG Karlstad",
+    "id": "xl-bygg-karlstad",
+    "cat": "home",
+    "scope": "Aktiebolaget Hilmer Andersson · Karlstad Bygghandel AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 217,1 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 217.1m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5567437115-Karlstad_Bygghandel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567437115-Karlstad_Bygghandel_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/karlstad-bygghandel-ab-xl-bygg-torsby-ialgtzlpq"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Knutsholmen",
+    "id": "knutsholmen",
+    "cat": "food",
+    "scope": "Knutsholmen Aktiebolag · independent grocery retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 142,4 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 142.4m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/knutsholmen-aktiebolag/tumba/livsmedel/2K29UZ0I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bolagsfakta.se/5566707468-Knutsholmen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
