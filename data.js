@@ -26718,3 +26718,262 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Nordhallen",
+    "id": "nordhallen",
+    "cat": "food",
+    "scope": "Nordhallen Aktiebolag · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 264,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 264.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordhallen-aktiebolag/%C3%B6rnsk%C3%B6ldsvik/livsmedel/2K0WGE3I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564402427-Nordhallen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Techcenter Group",
+    "id": "techcenter-group",
+    "cat": "electronics",
+    "scope": "Gadden Finans AB · Techcenter Group 8.0 AB · independent Elgiganten franchise",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 276,6 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 276.6m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/techcenter-group-8.0-ab/gislaved/radio-tv-video/2K2MKBQI5YH3M"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567300198-Techcenter_Group_8.0_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.gnosjoregion.se/foretag/techcenter-gislaved-ab"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Cityhallen Vingåker",
+    "id": "ica-supermarket-cityhallen-vingaker",
+    "cat": "food",
+    "scope": "Thorni i Vingåker AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 156,7 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 156.7m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/thorni-i-ving%C3%A5ker-ab/ving%C3%A5ker/livsmedel/2K194UJI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564993995-Thorni_i_Vingaker_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/thorni%2Bi%20ving%C3%A5ker%20ab/5564993995"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Östmarksgatan Livs",
+    "id": "ostmarksgatan-livs",
+    "cat": "food",
+    "scope": "Ants Creek Holding AB · Östmarksgatan Livs Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 134,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 134.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%B6stmarksgatan-livs-aktiebolag/h%C3%A4gersten/livsmedel/2K1FR5KI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565302840-Ostmarksgatan_Livs_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Överlöparen",
+    "id": "overloparen",
+    "cat": "food",
+    "scope": "Överlöparen AB · independent grocery retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 147,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 147.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%B6verl%C3%B6paren-ab/flen/livsmedel/2K1LLCFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565575247-Overloparen_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Babyshop",
+    "id": "babyshop",
+    "cat": "fashion",
+    "scope": "Interalfa AB · Thuban AB · Babyshop Sthlm Holding AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 280,8 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 280.8m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/babyshop-sthlm-holding-ab/stockholm/postordere-handel/2K2FY5YI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/babyshop%2Bsthlm%2Bholding%2Bab/5566991542"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.babyshop.com/sv-se/information/integrity-policy"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Design Only",
+    "id": "design-only",
+    "cat": "fashion",
+    "scope": "Parinvest Gruppen AB · D&O Retail AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 130,7 mkr i omsättning räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 130.7m turnover FY2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/do-retail-ab/g%C3%B6teborg/konfektion/2K1ZWGVI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/docho-retail-ab-design-only-lnsdctfij"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Grahns Bilar",
+    "id": "grahns-bilar",
+    "cat": "auto",
+    "scope": "Grahns Bilar Aktiebolag · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 194,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 194.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/grahns-bilar-aktiebolag/kisa/bilar/2JZIXSSI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562092188-Grahns_Bilar_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Gränsbygdens Köpcentrum",
+    "id": "gransbygdens-kopcentrum",
+    "cat": "home",
+    "scope": "Gränsbygdens Köpcentrum Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 154,6 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 154.6m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/gr%C3%A4nsbygdens-k%C3%B6pcentrum-aktiebolag/markaryd/postordere-handel/2JZAA4ZI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561688275-Gransbygdens_Kopcentrum_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

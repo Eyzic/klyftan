@@ -14437,5 +14437,161 @@
         "url": "https://www.ratsit.se/5592315203-SM_Riksvagen_AB"
       }
     ]
+  },
+  {
+    "name": "Nordhallen",
+    "scope": "Nordhallen Aktiebolag · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordhallen-aktiebolag/%C3%B6rnsk%C3%B6ldsvik/livsmedel/2K0WGE3I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564402427-Nordhallen_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Techcenter Group",
+    "scope": "Gadden Finans AB · Techcenter Group 8.0 AB · independent Elgiganten franchise",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/techcenter-group-8.0-ab/gislaved/radio-tv-video/2K2MKBQI5YH3M"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5567300198-Techcenter_Group_8.0_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.gnosjoregion.se/foretag/techcenter-gislaved-ab"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Cityhallen Vingåker",
+    "scope": "Thorni i Vingåker AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/thorni-i-ving%C3%A5ker-ab/ving%C3%A5ker/livsmedel/2K194UJI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5564993995-Thorni_i_Vingaker_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/thorni%2Bi%20ving%C3%A5ker%20ab/5564993995"
+      }
+    ]
+  },
+  {
+    "name": "Östmarksgatan Livs",
+    "scope": "Ants Creek Holding AB · Östmarksgatan Livs Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%B6stmarksgatan-livs-aktiebolag/h%C3%A4gersten/livsmedel/2K1FR5KI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565302840-Ostmarksgatan_Livs_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Överlöparen",
+    "scope": "Överlöparen AB · independent grocery retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%B6verl%C3%B6paren-ab/flen/livsmedel/2K1LLCFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5565575247-Overloparen_AB"
+      }
+    ]
+  },
+  {
+    "name": "Babyshop",
+    "scope": "Interalfa AB · Thuban AB · Babyshop Sthlm Holding AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/babyshop-sthlm-holding-ab/stockholm/postordere-handel/2K2FY5YI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/babyshop%2Bsthlm%2Bholding%2Bab/5566991542"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.babyshop.com/sv-se/information/integrity-policy"
+      }
+    ]
+  },
+  {
+    "name": "Design Only",
+    "scope": "Parinvest Gruppen AB · D&O Retail AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/do-retail-ab/g%C3%B6teborg/konfektion/2K1ZWGVI63II4"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/docho-retail-ab-design-only-lnsdctfij"
+      }
+    ]
+  },
+  {
+    "name": "Grahns Bilar",
+    "scope": "Grahns Bilar Aktiebolag · retail group",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/grahns-bilar-aktiebolag/kisa/bilar/2JZIXSSI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562092188-Grahns_Bilar_Aktiebolag"
+      }
+    ]
+  },
+  {
+    "name": "Gränsbygdens Köpcentrum",
+    "scope": "Gränsbygdens Köpcentrum Aktiebolag",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/gr%C3%A4nsbygdens-k%C3%B6pcentrum-aktiebolag/markaryd/postordere-handel/2JZAA4ZI5YFIB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561688275-Gransbygdens_Kopcentrum_Aktiebolag"
+      }
+    ]
   }
 ]
