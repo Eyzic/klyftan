@@ -12613,3 +12613,490 @@ data.push(...[
 {const r=data.find(x=>x.name==='Adlibris');r.alias=[r.alias,'Pocket Shop'].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Pocket Shop"],"url":"https://www.adlibris.com/sv/pressmeddelanden/adlibris-forvarvar-pocket-shop-starker-narvaro-i-fysiska-butiker"}];}
 
 {const r=data.find(x=>x.name==='Vicmand');if(r.type!=='unknown'||r.ratio!==null)throw Error('Vicmand ratio');r.scope='Vicinity Invest AB · Hajtum AB · grocery operations';r.alias=[r.alias,'Vicmand','Magnus Andersson Livsmedel'].filter(Boolean).join(' · ');r.sources.push({"label":"Common parent of Vicmand","url":"https://www.hitta.se/f%C3%B6retagsinformation/vicmand%2Bab/5564949880"},{"label":"Magnus Andersson Livsmedel ownership and size","url":"https://www.hitta.se/f%C3%B6retagsinformation/magnus%2Bandersson%2Blivsmedel%2Baktiebolag/5560847344"});r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Vicmand","Magnus Andersson Livsmedel"],"url":"https://www.hitta.se/f%C3%B6retagsinformation/magnus%2Bandersson%2Blivsmedel%2Baktiebolag/5560847344"}];r.note=['Vicmand AB och Magnus Andersson Livsmedel AB har gemensamt moderbolag Hajtum AB, inom Vicinity Invest AB. Ersättningsgranskning återstår.','Vicmand AB and Magnus Andersson Livsmedel AB share parent Hajtum AB, within Vicinity Invest AB. Remuneration review pending.'];}
+
+// Coverage-only additions — 2026-12-20.
+data.push(...[
+  {
+    "name": "Malmö Stormarknad",
+    "id": "malmo-stormarknad",
+    "cat": "food",
+    "scope": "Lommagruppen Holding AB · Malmö Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 81 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 81 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/malm%C3%B6-stormarknad-ab/malm%C3%B6/livsmedel/2K1S4P6I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken Sommarvägen",
+    "id": "matbutiken-sommarvagen",
+    "cat": "food",
+    "scope": "Stellabo Holding AB · Matbutiken Sommarvägen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 63 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 63 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-sommarv%C3%A4gen-ab/g%C3%A4llivare/livsmedel/2KGGQUFI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matbutiken i Mora",
+    "id": "matbutiken-i-mora",
+    "cat": "food",
+    "scope": "Matbutiken i Mora AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 78 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 78 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-mora-ab/mora/livsmedel/2KJ0SAOI5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.bolagsfakta.se/5594837568-Matbutiken_i_Mora_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matmarknaden på Rumlaborgsgatan",
+    "id": "matmarknaden-pa-rumlaborgsgatan",
+    "cat": "food",
+    "scope": "Silfverhjelm Livs AB · Matmarknaden på Rumlaborgsgatan AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 59 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 59 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmarknaden-p%C3%A5-rumlaborgsgatan-ab/huskvarna/livsmedel/2KGAPF9I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Matmetropolen i Jämtland",
+    "id": "matmetropolen-i-jamtland",
+    "cat": "food",
+    "scope": "Cateji Invest AB · Matmetropolen i Jämtland AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 73 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 73 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matmetropolen-i-j%C3%A4mtland-ab/%C3%B6stersund/detaljhandel-annat/2K3EUWFI63ILV"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "MotorHalland",
+    "id": "motorhalland",
+    "cat": "auto",
+    "scope": "HABITUS AB · Motor Aktiebolaget Halland",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 96 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 96 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/motor-aktiebolaget-halland/halmstad/bilar/2JYMBP9I5YCZW"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mäster Mat i Uddevalla",
+    "id": "master-mat-i-uddevalla",
+    "cat": "food",
+    "scope": "Tormo AB · Mäster Mat i Uddevalla AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 67 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 67 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/m%C3%A4ster-mat-i-uddevalla-aktiebolag/uddevalla/livsmedel/2JZAYDEI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Norra Älvstrandens Stormarknad",
+    "id": "norra-alvstrandens-stormarknad",
+    "cat": "food",
+    "scope": "Grabbing Hands AB · Norra Älvstrandens Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 73 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 73 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/norra-%C3%A4lvstrandens-stormarknad-ab/g%C3%B6teborg/livsmedel/2K2ZDG5I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Partille Stormarknad",
+    "id": "partille-stormarknad",
+    "cat": "food",
+    "scope": "TGS Marknad AB · Partille Stormarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 79 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 79 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/partille-stormarknad-ab/partille/livsmedel/2JZLWS6I5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Richard Teern Livs",
+    "id": "richard-teern-livs",
+    "cat": "food",
+    "scope": "Richard Teern Livs AB · group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: omsättning 210,8 mkr 2025. Ersättningsgranskning återstår.",
+      "Public company records: SEK 210.8m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.bolagsfakta.se/5561663765-Richard_Teern_Livs_AB"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.ratsit.se/5561663765-Richard_Teern_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Signalens Livs i Ekholmen",
+    "id": "signalens-livs-i-ekholmen",
+    "cat": "food",
+    "scope": "Ekholmens Livs AB · Signalens Livs i Ekholmen AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 73 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 73 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/signalens-livs-i-ekholmen-ab/link%C3%B6ping/livsmedel/2K0ADYDI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stavre Center Livs",
+    "id": "stavre-center-livs",
+    "cat": "food",
+    "scope": "Nyqvist Livs AB · Stavre Center Livs AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 70 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 70 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/stavre-center-livs-aktiebolag/trollh%C3%A4ttan/livsmedel/2JZXKVRI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Strömstads Matmarknad",
+    "id": "stromstads-matmarknad",
+    "cat": "food",
+    "scope": "JR Livs AB · Strömstads Matmarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 53 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 53 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/str%C3%B6mstads-matmarknad-ab/str%C3%B6mstad/livsmedel/2K3EBCII5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Vijvägen Livs",
+    "id": "vijvagen-livs",
+    "cat": "food",
+    "scope": "Vijvägen Livs AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 68 anställda. Ersättningsgranskning återstår.",
+      "Public company records: 68 employees. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/vijv%C3%A4gen-livs-ab/h%C3%A4ssleholm/livsmedel/2K369LPI5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.ratsit.se/5568219421-Vijvagen_Livs_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Väddö Kassen",
+    "id": "vaddo-kassen",
+    "cat": "food",
+    "scope": "Väddö Kassen AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: omsättning 200,5 mkr 2025. Ersättningsgranskning återstår.",
+      "Public company records: SEK 200.5m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/v%C3%A4dd%C3%B6-kassen-aktiebolag/v%C3%A4dd%C3%B6/livsmedel/2K01PM9I5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.ratsit.se/5562968049-Vaddo_Kassen_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Ystad Varumarknad",
+    "id": "ystad-varumarknad",
+    "cat": "food",
+    "scope": "C O Livs AB · Ystad Varumarknad AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: omsättning 366,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Public company records: SEK 366.4m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ystad-varumarknad-aktiebolag/ystad/livsmedel/2JZJ06OI5YFWD"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ystad-varumarknad-ab-iilcpxdkl"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "nexeye",
+    "id": "nexeye",
+    "cat": "health",
+    "scope": "nexeye · Direkt Optik AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: 58 anställda i Direkt Optik AB. Ersättningsgranskning återstår.",
+      "Public company records: 58 employees at Direkt Optik AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/direkt-optik-aktiebolag/stockholm/optik-och-optisk-utrustning/2K0YKPYI63IJR"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.direktoptik.se/om-direkt-optik/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Direkt Optik",
+    "brandGroups": [
+      {
+        "label": [
+          "Koncernens verksamheter (urval)",
+          "Group businesses (selection)"
+        ],
+        "names": [
+          "Direkt Optik"
+        ],
+        "url": "https://www.direktoptik.se/om-direkt-optik/"
+      }
+    ]
+  },
+  {
+    "name": "ECCO",
+    "id": "ecco",
+    "cat": "fashion",
+    "scope": "ECCO Sko A/S · ECCO (Sweden) AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: omsättning 253,4 mkr 2024 i svenska bolaget. Ersättningsgranskning återstår.",
+      "Public company records: SEK 253.4m revenue in 2024 at Swedish subsidiary. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/ecco-sweden-ab/j%C3%A4rf%C3%A4lla/kl%C3%A4der-skor/2K45SCII63II2"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/ecco%2B%28sweden%29%20ab/5569876674"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Efva Attling",
+    "id": "efva-attling",
+    "cat": "fashion",
+    "scope": "Efva Attling Strategi AB · Attling Holding AB · Efva Attling Stockholm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Offentliga bolagsuppgifter: omsättning 101,0 mkr 2025. Ersättningsgranskning återstår.",
+      "Public company records: SEK 101.0m revenue in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/efva-attling-stockholm-aktiebolag/stockholm/guld-silver-%C3%A4delstenar/2K1R3XII5YEJN"
+      },
+      {
+        "label": "Group or retail evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/efva%2Battling%2Bstockholm%2Bab/5565832614"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
+{const r=data.find(x=>x.name==='Volkswagen Group');r.alias=[r.alias,'Volkswagen Service Sverige AB','Volkswagen Financial Services'].filter(Boolean).join(' · ');r.brandGroups=[...(r.brandGroups||[]),{"label":["Koncernens verksamheter (urval)","Group businesses (selection)"],"names":["Volkswagen Service Sverige AB","Volkswagen Financial Services"],"url":"https://www.vwfs.se/om-oss/bolagsstyrning/agarstruktur.html"}];}
