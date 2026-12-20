@@ -30554,3 +30554,219 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: eligible retail groups; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Capri Holdings",
+    "id": "capri-holdings",
+    "cat": "fashion",
+    "scope": "Capri Holdings Limited · Michael Kors (Sweden) AB",
+    "alias": "Michael Kors · Jimmy Choo",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: cirka 11 200 anställda i koncernen vid utgången av räkenskapsåret 2026. Ersättningsgranskning återstår.",
+      "Size evidence: approximately 11,200 group employees at fiscal year-end 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "SEC Form 10-K FY2026 · group size",
+        "url": "https://www.sec.gov/Archives/edgar/data/1530721/000153072126000047/cpri-20260328.htm"
+      },
+      {
+        "label": "SEC Exhibit 21.1 · Swedish subsidiary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1530721/000153072126000047/cpri03282026ex211.htm"
+      },
+      {
+        "label": "Official Swedish store directory",
+        "url": "https://locations.michaelkors.eu/se/en.html"
+      },
+      {
+        "label": "SEC DEF 14A 2026 · remuneration review lead",
+        "url": "https://www.sec.gov/Archives/edgar/data/1530721/000153072126000063/cpri-20260615.htm"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Selfmade",
+    "id": "selfmade",
+    "cat": "home",
+    "scope": "Selfmade Holding ApS · Selfmade A/S · Selfmade Sverige AB",
+    "alias": "STOFF & STIL",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 238 anställda i danska Selfmade A/S enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 238 employees at Danish Selfmade A/S according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.proff.dk/firma/selfmade-as/herning/tekstiler-og-tilbeh%C3%B8r/17MCNJI07R0"
+      },
+      {
+        "label": "Public group relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/selfmade%2Bsverige%20ab/5565522603"
+      },
+      {
+        "label": "Official Swedish store directory",
+        "url": "https://www.selfmade.com/sv-se/selfmade-butiker-och-oeppettider"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Brandsdal Group",
+    "id": "brandsdal-group",
+    "cat": "beauty",
+    "scope": "Brandsdal Group AS · Cocopanda",
+    "alias": "Cocopanda · Blivakker",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 179 medarbetare i Kristiansand enligt koncernens egen presentation. Ersättningsgranskning återstår.",
+      "Size evidence: 179 employees in Kristiansand according to the group's own description. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official group size and brand evidence",
+        "url": "https://www.brandsdalgroup.com/en/about-bg/"
+      },
+      {
+        "label": "Official Swedish retail and ownership evidence",
+        "url": "https://www.cocopanda.se/kundcenter/om-oss"
+      },
+      {
+        "label": "Swedish subsidiary wind-down reporting",
+        "url": "https://www.ehandel.se/skonhetsjatten-skrotar-det-svenska-bolaget-flyttar-till-norge-efter-miljonras"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Evanoff Group",
+    "id": "evanoff-group",
+    "cat": "food",
+    "scope": "Evanoff Holding AB · Evanoff Group AB · Lakritsroten AB",
+    "alias": "Lakritsroten",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: offentlig koncerninformation anger omsättning över 100 mkr. Ersättningsgranskning återstår.",
+      "Size evidence: public group information indicates turnover above SEK 100m. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public group size evidence",
+        "url": "https://www.ratsit.se/5566769708-Evanoff_Holding_AB"
+      },
+      {
+        "label": "Public subsidiary relationship",
+        "url": "https://www.allabolag.se/foretag/lakritsroten-ab/stockholm/livsmedel/2K3QHPCI5YFWD"
+      },
+      {
+        "label": "Official retail brand evidence",
+        "url": "https://evanoffgroup.se/varumarken/"
+      },
+      {
+        "label": "Public ownership share evidence",
+        "url": "https://www.ehandel.se/lakritsbolaget-vaxer-men-vdn-lamnar"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Pilgrim",
+    "id": "pilgrim",
+    "cat": "fashion",
+    "scope": "Pilgrim A/S · Swedish retail operations",
+    "alias": "Pilgrim",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 426 anställda i danska Pilgrim A/S enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 426 employees at Danish Pilgrim A/S according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public Danish company size",
+        "url": "https://www.proff.dk/firma/pilgrim-as/skanderborg/grossister/0FJ2TTI10NS"
+      },
+      {
+        "label": "Official Swedish store directory",
+        "url": "https://www.pilgrim.net/sv-se/pages/stores"
+      },
+      {
+        "label": "Official online retailer terms",
+        "url": "https://www.pilgrim.net/policies/terms-of-service"
+      },
+      {
+        "label": "Public Swedish group relationship",
+        "url": "https://www.alltombolag.se/foretag/pilgrim-sweden-ab-559404-4363"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "LKQ Corporation",
+    "id": "lkq-corporation",
+    "cat": "auto",
+    "scope": "LKQ Corporation · Atracco Group AB · Atracco AB",
+    "alias": "LKQ Atracco · Partodepot",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: koncernens årsredovisning 2025 visar omsättning över storleksgränsen. Ersättningsgranskning återstår.",
+      "Size evidence: the group's 2025 annual report shows revenue above the eligibility threshold. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "SEC Form 10-K 2025 · group size",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000012/lkq-20251231.htm"
+      },
+      {
+        "label": "SEC Exhibit 21.1 · Atracco subsidiary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000012/lkq-ex211_20251231.htm"
+      },
+      {
+        "label": "Official Swedish consumer retail terms",
+        "url": "https://partodepot.se/pages/kopvillkor"
+      },
+      {
+        "label": "Official retailer ownership evidence",
+        "url": "https://partodepot.se/pages/om-oss"
+      },
+      {
+        "label": "SEC 2026 proxy · remuneration review lead",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000026/lkq-20260323.htm"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
