@@ -21852,3 +21852,92 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "MK Handel",
+    "id": "mk-handel",
+    "cat": "food",
+    "scope": "MK Handel AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 104,9 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 104.9m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mk-handel-ab/s%C3%B6dert%C3%A4lje/livsmedel/2KGT864I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.boolag.se/bolag/Mk%20Handel%20AB/5591125660/dded86ec-306a-4e48-9a1f-883babc005e8"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Hansa",
+    "id": "ica-supermarket-hansa",
+    "cat": "food",
+    "scope": "Asplink Holding AB · Matbutiken i Hansa AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 122,4 mkr 2026. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 122.4m in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-hansa-ab/malm%C3%B6/livsmedel/2KGAWHFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/matbutiken-i-hansa-ab-ica-supermarket-hansa-ntyjlctuv"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Rajden",
+    "id": "ica-supermarket-rajden",
+    "cat": "food",
+    "scope": "Matbutiken i Jokkmokk AB · independent retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Rörelsebolagets redovisade omsättning cirka 102,4 mkr 2025. Ersättningsgranskning återstår.",
+      "Operating company's reported revenue approximately SEK 102.4m in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-jokkmokk-ab/jokkmokk/livsmedel/2KH9K03I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591887491-Matbutiken_i_Jokkmokk_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-supermarket-rajden-jokkmokk-lruueefij"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

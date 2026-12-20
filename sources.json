@@ -11553,5 +11553,57 @@
         "url": "https://www.ratsit.se/5563403657-Mathuset_Skarholmen_AB"
       }
     ]
+  },
+  {
+    "name": "MK Handel",
+    "scope": "MK Handel AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/mk-handel-ab/s%C3%B6dert%C3%A4lje/livsmedel/2KGT864I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.boolag.se/bolag/Mk%20Handel%20AB/5591125660/dded86ec-306a-4e48-9a1f-883babc005e8"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Hansa",
+    "scope": "Asplink Holding AB · Matbutiken i Hansa AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-hansa-ab/malm%C3%B6/livsmedel/2KGAWHFI5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/matbutiken-i-hansa-ab-ica-supermarket-hansa-ntyjlctuv"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Rajden",
+    "scope": "Matbutiken i Jokkmokk AB · independent retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/matbutiken-i-jokkmokk-ab/jokkmokk/livsmedel/2KH9K03I5YFWD"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5591887491-Matbutiken_i_Jokkmokk_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-supermarket-rajden-jokkmokk-lruueefij"
+      }
+    ]
   }
 ]
