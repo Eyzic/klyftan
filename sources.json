@@ -16697,5 +16697,109 @@
         "url": "https://www.bolagsfakta.se/5561736991-Karlstad_Stormarknad_AB"
       }
     ]
+  },
+  {
+    "name": "ICA Kvantum Munkebäck",
+    "scope": "P. Collains AB · Munkebäcks Livs AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size, parent and store evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/munkeb%C3%A4cks%2Blivs%2Bab/5566971700"
+      },
+      {
+        "label": "Public retail evidence",
+        "url": "https://www.allabolag.se/foretag/munkeb%C3%A4cks-livs-ab/g%C3%B6teborg/livsmedel/2K2FIUSI5YFWD"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Solna",
+    "scope": "WLN Förvaltning AB · Solna Stormarknad AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility and parent evidence",
+        "url": "https://www.allabolag.se/foretag/solna-stormarknad-ab/solna/livsmedel/2K28NLGI5YFWD"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://serveringstillstand.solna.se/ol2webbforms/Shops/Show/222"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Enköping",
+    "scope": "PJB Business Holding i Enköping AB · PJB Business AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.allabolag.se/foretag/pjb-business-ab/enk%C3%B6ping/butikshandel/2K2M494I63ILL"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://ol2.enkoping.se/OL2Webbforms/Shops/Show/14"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Österåker",
+    "scope": "Skutan Livs AB · Schiffli AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.allabolag.se/foretag/schiffli-ab/%C3%A5kersberga/livsmedel/2K27LKOI5YFWD"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-maxi-osteraker-aaobhjopq"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Luleå",
+    "scope": "Solälven AB · Solälven II AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.ratsit.se/5590681879-Solalven_II_AB"
+      },
+      {
+        "label": "Public retail evidence",
+        "url": "https://www.allabolag.se/foretag/sol%C3%A4lven-ii-ab/lule%C3%A5/livsmedel/2KGJPQVI5YFWD"
+      },
+      {
+        "label": "Public employment evidence",
+        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31813732"
+      }
+    ]
+  },
+  {
+    "name": "ICA Maxi Botkyrka",
+    "scope": "Lani Invest AB · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/lani-invest-ab-amqubjmg"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-maxi-botkyrkaicamaxibotkyrka-cpxehanp"
+      },
+      {
+        "label": "Public company organization evidence",
+        "url": "https://www.allabolag.se/organisation/lani-invest-ab/norsborg/detaljhandel-annat/2K1YX6KI63ILV"
+      }
+    ]
   }
 ]

@@ -30380,3 +30380,177 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: independent grocery retailers; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "ICA Kvantum Munkebäck",
+    "id": "ica-kvantum-munkeback",
+    "cat": "food",
+    "scope": "P. Collains AB · Munkebäcks Livs AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 103 anställda enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 103 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size, parent and store evidence",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/munkeb%C3%A4cks%2Blivs%2Bab/5566971700"
+      },
+      {
+        "label": "Public retail evidence",
+        "url": "https://www.allabolag.se/foretag/munkeb%C3%A4cks-livs-ab/g%C3%B6teborg/livsmedel/2K2FIUSI5YFWD"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Solna",
+    "id": "ica-maxi-solna",
+    "cat": "food",
+    "scope": "WLN Förvaltning AB · Solna Stormarknad AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 81 anställda enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 81 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility and parent evidence",
+        "url": "https://www.allabolag.se/foretag/solna-stormarknad-ab/solna/livsmedel/2K28NLGI5YFWD"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://serveringstillstand.solna.se/ol2webbforms/Shops/Show/222"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Enköping",
+    "id": "ica-maxi-enkoping",
+    "cat": "food",
+    "scope": "PJB Business Holding i Enköping AB · PJB Business AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 91 anställda enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 91 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.allabolag.se/foretag/pjb-business-ab/enk%C3%B6ping/butikshandel/2K2M494I63ILL"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://ol2.enkoping.se/OL2Webbforms/Shops/Show/14"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Österåker",
+    "id": "ica-maxi-osteraker",
+    "cat": "food",
+    "scope": "Skutan Livs AB · Schiffli AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 100 anställda enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 100 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.allabolag.se/foretag/schiffli-ab/%C3%A5kersberga/livsmedel/2K27LKOI5YFWD"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-maxi-osteraker-aaobhjopq"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Luleå",
+    "id": "ica-maxi-lulea",
+    "cat": "food",
+    "scope": "Solälven AB · Solälven II AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 96 anställda enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 96 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.ratsit.se/5590681879-Solalven_II_AB"
+      },
+      {
+        "label": "Public retail evidence",
+        "url": "https://www.allabolag.se/foretag/sol%C3%A4lven-ii-ab/lule%C3%A5/livsmedel/2KGJPQVI5YFWD"
+      },
+      {
+        "label": "Public employment evidence",
+        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31813732"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Maxi Botkyrka",
+    "id": "ica-maxi-botkyrka",
+    "cat": "food",
+    "scope": "Lani Invest AB · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 94 anställda enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 94 employees according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.hitta.se/verksamhet/lani-invest-ab-amqubjmg"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.hitta.se/verksamhet/ica-maxi-botkyrkaicamaxibotkyrka-cpxehanp"
+      },
+      {
+        "label": "Public company organization evidence",
+        "url": "https://www.allabolag.se/organisation/lani-invest-ab/norsborg/detaljhandel-annat/2K1YX6KI63ILV"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
