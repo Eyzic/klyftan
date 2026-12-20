@@ -29342,3 +29342,220 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Coverage-only additions; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Gullberg & Jansson",
+    "id": "gullberg-jansson",
+    "cat": "home",
+    "scope": "Gullberg & Jansson AB (publ) · Gullberg & Jansson of Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 143,5 mkr i omsättning 2025 i Gullberg & Jansson of Sweden AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 143.5m turnover in 2025 at Gullberg & Jansson of Sweden AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/gullberg-jansson-of-sweden-ab/helsingborg/virke-och-byggvaror/2K3TEVWI63IUI"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.goj.se/vara-bolag/gullberg-jansson/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://gullbergjansson.se/pages/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Maskinaffären B Lundström",
+    "id": "maskinaffaren-b-lundstrom",
+    "cat": "auto",
+    "scope": "Venari Förvaltning AB · Maskinaffären B Lundström Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 119,0 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 119.0m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/maskinaff%C3%A4ren-b-lundstr%C3%B6m-aktiebolag/kiruna/bilar/2JYW0IGI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5561022616-Maskinaffaren_B_Lundstrom_Aktiebolag"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://lundstrommaskin.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Nordicgoods",
+    "id": "nordicgoods",
+    "cat": "other",
+    "scope": "Nordicgoods AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 114,9 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 114.9m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/nordicgoods-ab/lidk%C3%B6ping/tobak/2K408LPI5YIBJ"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5569617805-Nordicgoods_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Strada",
+    "id": "strada",
+    "cat": "auto",
+    "scope": "S trada Motors AB · automotive retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 167,9 mkr i omsättning 2024. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 167.9m turnover in 2024. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/s-trada-motors-ab/t%C3%A4by/bilar/2K23INQI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566411574-S_trada_Motors_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.strada.se/om-oss"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Semler Group",
+    "id": "semler-group",
+    "cat": "auto",
+    "scope": "Semler Group · Semler Premium Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 377,0 mkr i omsättning 2025 i Semler Premium Sweden AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 377.0m turnover in 2025 at Semler Premium Sweden AB. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/semler-premium-sweden-ab/j%C3%A4rf%C3%A4lla/bilar/2KI38RVI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://semler.dk/en/business-areas/semler-mobility-premium/"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.mynewsdesk.com/se/semler-premium/pressreleases/branschprofil-blir-ny-general-manager-foer-semler-premium-sverige-3472780"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "JL Bilar",
+    "id": "jl-bilar",
+    "cat": "auto",
+    "scope": "Ipsen Invest AB · J.L. Bilar i Kalmar Aktiebolag",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 183,3 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 183.3m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://letabolag.se/foretag/j-l-bilar-i-kalmar-aktiebolag-556411-4949"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5562382191-J_L_Bilar_i_Kalmar_Service_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://jlbilar.se/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Åkerstedts Bil",
+    "id": "akerstedts-bil",
+    "cat": "auto",
+    "scope": "Åkerstedts Bil i Hbg AB · retail group",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 149,6 mkr i omsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 149.6m turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company eligibility evidence",
+        "url": "https://www.allabolag.se/foretag/%C3%A5kerstedts-bil-i-hbg-ab/mj%C3%B6hult/bilar/2K1Y3IEI5YCZW"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.ratsit.se/5566158662-Akerstedts_Bil_i_Hbg_AB"
+      },
+      {
+        "label": "Ownership or retail evidence",
+        "url": "https://www.bytbil.com/handlare/akerstedts-bil-ab-2618"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
