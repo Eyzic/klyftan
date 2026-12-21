@@ -16941,5 +16941,77 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000026/lkq-20260323.htm"
       }
     ]
+  },
+  {
+    "name": "Scandinavian Photo",
+    "scope": "Livehill AB · Nordic Imaging Group AB · Scandinavian Photo AB · Scandinavian Photo Business Services AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Official group structure",
+        "url": "https://www.scandinavianphoto.se/foretagsforsaljning/code-of-conduct"
+      },
+      {
+        "label": "Official retail evidence",
+        "url": "https://www.scandinavianphoto.se/om-oss"
+      },
+      {
+        "label": "Public company size and group evidence",
+        "url": "https://www.bolagsfakta.se/5566796511-Scandinavian_Photo_Business_Services_AB"
+      },
+      {
+        "label": "Public parent relationship",
+        "url": "https://www.ratsit.se/5566796511-Scandinavian_Photo_Business_Services_AB"
+      }
+    ]
+  },
+  {
+    "name": "Coolshop",
+    "scope": "Coolshop Holding ApS · Entertainment Trading A/S · Spelbutiken Sweden AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Official group and brand relationship",
+        "url": "https://www.coolgroup.eu/brands/spelbutiken/"
+      },
+      {
+        "label": "Official Swedish shopping terms",
+        "url": "https://www.coolshop.se/pages/document/terms-COOLSE/"
+      },
+      {
+        "label": "Public Danish company size and ownership",
+        "url": "https://www.proff.dk/firma/entertainment-trading-as/n%C3%B8rresundby/detailhandel/0FR2TEI10MN"
+      },
+      {
+        "label": "Public Swedish company size",
+        "url": "https://www.bolagsfakta.se/5566113212-Spelbutiken_Sweden_AB"
+      }
+    ]
+  },
+  {
+    "name": "Danish Agro",
+    "scope": "Danish Agro Group · Swedish DLA Agro AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Official group size",
+        "url": "https://danishagro.com/danish-agro-group/who-we-are"
+      },
+      {
+        "label": "Official Swedish group relationship",
+        "url": "https://danishagro.com/business-areas/agribusiness"
+      },
+      {
+        "label": "Official Swedish retail range",
+        "url": "https://swedishagro.se/butik"
+      },
+      {
+        "label": "Public Swedish company size",
+        "url": "https://www.allabolag.se/foretag/swedish-dla-agro-ab/kalmar/detaljhandel-annat/2K3E27DI63ILV"
+      }
+    ]
   }
 ]

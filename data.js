@@ -30770,3 +30770,114 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: retail group coverage; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Scandinavian Photo",
+    "id": "scandinavian-photo",
+    "cat": "electronics",
+    "scope": "Livehill AB · Nordic Imaging Group AB · Scandinavian Photo AB · Scandinavian Photo Business Services AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 52 anställda i Scandinavian Photo Business Services AB 2025. Ersättningsgranskning återstår.",
+      "Size evidence: 52 employees at Scandinavian Photo Business Services AB in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official group structure",
+        "url": "https://www.scandinavianphoto.se/foretagsforsaljning/code-of-conduct"
+      },
+      {
+        "label": "Official retail evidence",
+        "url": "https://www.scandinavianphoto.se/om-oss"
+      },
+      {
+        "label": "Public company size and group evidence",
+        "url": "https://www.bolagsfakta.se/5566796511-Scandinavian_Photo_Business_Services_AB"
+      },
+      {
+        "label": "Public parent relationship",
+        "url": "https://www.ratsit.se/5566796511-Scandinavian_Photo_Business_Services_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Coolshop",
+    "id": "coolshop",
+    "cat": "electronics",
+    "scope": "Coolshop Holding ApS · Entertainment Trading A/S · Spelbutiken Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 430 anställda i Entertainment Trading A/S enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 430 employees at Entertainment Trading A/S according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official group and brand relationship",
+        "url": "https://www.coolgroup.eu/brands/spelbutiken/"
+      },
+      {
+        "label": "Official Swedish shopping terms",
+        "url": "https://www.coolshop.se/pages/document/terms-COOLSE/"
+      },
+      {
+        "label": "Public Danish company size and ownership",
+        "url": "https://www.proff.dk/firma/entertainment-trading-as/n%C3%B8rresundby/detailhandel/0FR2TEI10MN"
+      },
+      {
+        "label": "Public Swedish company size",
+        "url": "https://www.bolagsfakta.se/5566113212-Spelbutiken_Sweden_AB"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Spelbutiken · Coolshop"
+  },
+  {
+    "name": "Danish Agro",
+    "id": "danish-agro",
+    "cat": "other",
+    "scope": "Danish Agro Group · Swedish DLA Agro AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: cirka 5 500 anställda enligt koncernens egen presentation. Ersättningsgranskning återstår.",
+      "Size evidence: approximately 5,500 employees according to the group's own description. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official group size",
+        "url": "https://danishagro.com/danish-agro-group/who-we-are"
+      },
+      {
+        "label": "Official Swedish group relationship",
+        "url": "https://danishagro.com/business-areas/agribusiness"
+      },
+      {
+        "label": "Official Swedish retail range",
+        "url": "https://swedishagro.se/butik"
+      },
+      {
+        "label": "Public Swedish company size",
+        "url": "https://www.allabolag.se/foretag/swedish-dla-agro-ab/kalmar/detaljhandel-annat/2K3E27DI63ILV"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null,
+    "alias": "Swedish Agro Shoppen"
+  }
+]);
