@@ -17121,5 +17121,93 @@
         "url": "https://report.gategroup.com/2025/ar/en/social-matters"
       }
     ]
+  },
+  {
+    "name": "Circular Alliance",
+    "scope": "Circular Alliance · Rekomo AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Official group formation and size",
+        "url": "https://www.helixkapital.se/en/news/helix-kapital-launches-circular-alliance"
+      },
+      {
+        "label": "Official current group structure",
+        "url": "https://www.rekomo.se/news/johan-sjolander-blir-ny-koncernchef-for-circular-alliance/"
+      },
+      {
+        "label": "Official consumer purchase terms",
+        "url": "https://www.rekomo.se/allmanna-villkor/"
+      }
+    ]
+  },
+  {
+    "name": "Hansen Group",
+    "scope": "C. Hansen Holding AB · C. Hansen Group AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.allabolag.se/foretag/c.-hansen-group-ab/sp%C3%A5nga/bilar/2JZCEY4I5YCZW"
+      },
+      {
+        "label": "Official consumer terms · Hansen Racing",
+        "url": "https://www.hansenracing.se/about-us/kopvillkor-distanshandel"
+      },
+      {
+        "label": "Official consumer terms · Marinshopen",
+        "url": "https://www.marinshopen.se/om-oss/kopvillkor-distanshandel"
+      }
+    ]
+  },
+  {
+    "name": "Arozzi",
+    "scope": "FPS Holding AB · Arozzi Group AB · PC Byggarn Mjölby AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public net sales and corporate ownership evidence",
+        "url": "https://www.starkabolag.se/foretag/pc-byggarn-mjolby-ab-556555-9134"
+      },
+      {
+        "label": "Official retail site",
+        "url": "https://arozzi.se/sv"
+      },
+      {
+        "label": "Official retail operator",
+        "url": "https://arozzi.se/sv/policies/contact-information"
+      },
+      {
+        "label": "Official purchase terms",
+        "url": "https://arozzi.se/policies/terms-of-service"
+      }
+    ]
+  },
+  {
+    "name": "Hemköp Torslanda",
+    "scope": "Mataffären i Torslanda AB · independent Hemköp retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public annual account information",
+        "url": "https://genomsyn.se/foretag/5590640941-mataffaren-i-torslanda-ab"
+      },
+      {
+        "label": "Official retail store",
+        "url": "https://www.hemkop.se/butik/4792"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.hitta.se/verksamhet/hemkop-torslanda-ijlnpsuv"
+      },
+      {
+        "label": "Trade press · independent operation",
+        "url": "https://www.fri-kopenskap.se/article/view/1084008/handlarparet_hoppar_av_orkar_inte_driva_tva_hemkopsbutiker"
+      }
+    ]
   }
 ]

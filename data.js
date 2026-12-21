@@ -31042,3 +31042,142 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: retail coverage; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Circular Alliance",
+    "id": "circular-alliance",
+    "cat": "home",
+    "scope": "Circular Alliance · Rekomo AB",
+    "alias": "Rekomo",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: över 150 anställda i koncernen enligt offentlig koncerninformation från juni 2026. Ersättningsgranskning återstår.",
+      "Size evidence: over 150 group employees according to public corporate information from June 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official group formation and size",
+        "url": "https://www.helixkapital.se/en/news/helix-kapital-launches-circular-alliance"
+      },
+      {
+        "label": "Official current group structure",
+        "url": "https://www.rekomo.se/news/johan-sjolander-blir-ny-koncernchef-for-circular-alliance/"
+      },
+      {
+        "label": "Official consumer purchase terms",
+        "url": "https://www.rekomo.se/allmanna-villkor/"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hansen Group",
+    "id": "hansen-group",
+    "cat": "auto",
+    "scope": "C. Hansen Holding AB · C. Hansen Group AB",
+    "alias": "Hansen Racing · Marinshopen",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 72 anställda i C. Hansen Group AB 2025 enligt offentlig företagsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 72 employees at C. Hansen Group AB in 2025 according to public company information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public company size and parent evidence",
+        "url": "https://www.allabolag.se/foretag/c.-hansen-group-ab/sp%C3%A5nga/bilar/2JZCEY4I5YCZW"
+      },
+      {
+        "label": "Official consumer terms · Hansen Racing",
+        "url": "https://www.hansenracing.se/about-us/kopvillkor-distanshandel"
+      },
+      {
+        "label": "Official consumer terms · Marinshopen",
+        "url": "https://www.marinshopen.se/om-oss/kopvillkor-distanshandel"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Arozzi",
+    "id": "arozzi",
+    "cat": "electronics",
+    "scope": "FPS Holding AB · Arozzi Group AB · PC Byggarn Mjölby AB",
+    "alias": "Arozzi · PC Byggarn",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 174,1 mkr i nettoomsättning 2025 i PC Byggarn Mjölby AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 174.1m net sales at PC Byggarn Mjölby AB in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public net sales and corporate ownership evidence",
+        "url": "https://www.starkabolag.se/foretag/pc-byggarn-mjolby-ab-556555-9134"
+      },
+      {
+        "label": "Official retail site",
+        "url": "https://arozzi.se/sv"
+      },
+      {
+        "label": "Official retail operator",
+        "url": "https://arozzi.se/sv/policies/contact-information"
+      },
+      {
+        "label": "Official purchase terms",
+        "url": "https://arozzi.se/policies/terms-of-service"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hemköp Torslanda",
+    "id": "hemkop-torslanda",
+    "cat": "food",
+    "scope": "Mataffären i Torslanda AB · independent Hemköp retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 105,8 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 105.8m net sales in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public annual account information",
+        "url": "https://genomsyn.se/foretag/5590640941-mataffaren-i-torslanda-ab"
+      },
+      {
+        "label": "Official retail store",
+        "url": "https://www.hemkop.se/butik/4792"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.hitta.se/verksamhet/hemkop-torslanda-ijlnpsuv"
+      },
+      {
+        "label": "Trade press · independent operation",
+        "url": "https://www.fri-kopenskap.se/article/view/1084008/handlarparet_hoppar_av_orkar_inte_driva_tva_hemkopsbutiker"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
