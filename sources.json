@@ -17277,5 +17277,65 @@
         "url": "https://www.vont.se/info/allmanna-villkor-kopvillkor"
       }
     ]
+  },
+  {
+    "name": "DataNova",
+    "scope": "Baandar AB · DataNova Sweden AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public net sales evidence",
+        "url": "https://www.allabolag.se/bokslut/datanova-sweden-ab/angered/grossister/2K1MPQOI63IGS"
+      },
+      {
+        "label": "Public group relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/datanova%2Bsweden%2Bab/5565627600"
+      },
+      {
+        "label": "Official consumer purchase terms",
+        "url": "https://datanova.se/pages/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "Hälsokosten",
+    "scope": "Hälsokosten Retail Sverige AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public net sales and financial period evidence",
+        "url": "https://genomsyn.se/foretag/5561894444-halsokosten-retail-sverige-ab"
+      },
+      {
+        "label": "Public company scope and size",
+        "url": "https://www.bolagsfakta.se/5561894444-Halsokosten_Retail_Sverige_AB"
+      },
+      {
+        "label": "Official consumer purchase terms",
+        "url": "https://halsokosten.se/kopvillkor"
+      }
+    ]
+  },
+  {
+    "name": "ICA Supermarket Bengtsfors",
+    "scope": "Cardemat Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Public net sales evidence",
+        "url": "https://www.allabolag.se/bokslut/cardemat-aktiebolag/bengtsfors/livsmedel/2K1TOLZI5YFWD"
+      },
+      {
+        "label": "Public company scope evidence",
+        "url": "https://www.bolagsfakta.se/5565952727-Cardemat_Aktiebolag"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.ratsit.se/5565952727-Cardemat_Aktiebolag"
+      }
+    ]
   }
 ]

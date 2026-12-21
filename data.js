@@ -31286,3 +31286,100 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: verified net sales and consumer retail; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "DataNova",
+    "id": "datanova",
+    "cat": "home",
+    "scope": "Baandar AB · DataNova Sweden AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 238,250 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 238.250m net sales in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public net sales evidence",
+        "url": "https://www.allabolag.se/bokslut/datanova-sweden-ab/angered/grossister/2K1MPQOI63IGS"
+      },
+      {
+        "label": "Public group relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/datanova%2Bsweden%2Bab/5565627600"
+      },
+      {
+        "label": "Official consumer purchase terms",
+        "url": "https://datanova.se/pages/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Hälsokosten",
+    "id": "halsokosten",
+    "cat": "health",
+    "scope": "Hälsokosten Retail Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 115,730 mkr i nettoomsättning 2026. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 115.730m net sales in 2026. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public net sales and financial period evidence",
+        "url": "https://genomsyn.se/foretag/5561894444-halsokosten-retail-sverige-ab"
+      },
+      {
+        "label": "Public company scope and size",
+        "url": "https://www.bolagsfakta.se/5561894444-Halsokosten_Retail_Sverige_AB"
+      },
+      {
+        "label": "Official consumer purchase terms",
+        "url": "https://halsokosten.se/kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "ICA Supermarket Bengtsfors",
+    "id": "ica-supermarket-bengtsfors",
+    "cat": "food",
+    "scope": "Cardemat Aktiebolag · independent ICA retailer",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 103,743 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 103.743m net sales in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public net sales evidence",
+        "url": "https://www.allabolag.se/bokslut/cardemat-aktiebolag/bengtsfors/livsmedel/2K1TOLZI5YFWD"
+      },
+      {
+        "label": "Public company scope evidence",
+        "url": "https://www.bolagsfakta.se/5565952727-Cardemat_Aktiebolag"
+      },
+      {
+        "label": "Public store operator evidence",
+        "url": "https://www.ratsit.se/5565952727-Cardemat_Aktiebolag"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
