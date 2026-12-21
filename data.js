@@ -31181,3 +31181,108 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: retail coverage; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Elcykelpunkten",
+    "id": "elcykelpunkten",
+    "cat": "sport",
+    "scope": "FLX Invest Sverige AB · Green Bikes Group Sweden AB · Elcykelpunkten Stockholm AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 177,1 mkr i nettoomsättning 2025 i rörelsebolaget. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 177.1m net sales in 2025 at the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official consumer terms",
+        "url": "https://elcykelpunkten.se/kopvillkor"
+      },
+      {
+        "label": "Public net sales evidence",
+        "url": "https://www.merinfo.se/foretag/Elcykelpunkten-Stockholm-AB-5591319966/2kgxe3i-1nseg/nyckeltal"
+      },
+      {
+        "label": "Public immediate and ultimate parent evidence",
+        "url": "https://www.ratsit.se/5591319966-Elcykelpunkten_Stockholm_AB"
+      },
+      {
+        "label": "Public parent relationship",
+        "url": "https://www.allabolag.se/foretag/green-bikes-group-sweden-ab/stockholm/finansbolag-finansiella-tj%C3%A4nster/2KHV9EYI5YE9Q"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "TCM Cykel",
+    "id": "tcm-cykel",
+    "cat": "sport",
+    "scope": "Internet Holdings Stockholm AB · TCM Online Retail AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 113,7 mkr i nettoomsättning 2025 i rörelsebolaget. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 113.7m net sales in 2025 at the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official consumer terms",
+        "url": "https://www.tcmcykel.se/kopvilkor-integritet"
+      },
+      {
+        "label": "Trade press financial evidence",
+        "url": "https://ehandel.com/tcm-online-retail-increases-turnover-to-sek-113-7-million-takes-out-loan-for-expansion/"
+      },
+      {
+        "label": "Public parent evidence",
+        "url": "https://www.merinfo.se/foretag/TCM-Online-Retail-AB-5565773545/2k1pucp-fwjy"
+      },
+      {
+        "label": "Public group relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/tcm%2Bonline%20retail%20ab/5565773545"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "VONT",
+    "id": "vont",
+    "cat": "other",
+    "scope": "Ramlid Holding AB · VONT AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 282,0 mkr i nettoomsättning 2025 i rörelsebolaget. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 282.0m net sales in 2025 at the operating company. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public net sales evidence",
+        "url": "https://www.allabolag.se/bokslut/vont-ab/stockholm/tobak/2KHH59TI5YIBJ"
+      },
+      {
+        "label": "Public group relationship",
+        "url": "https://www.allabolag.se/foretag/vont-ab/stockholm/tobak/2KHH59TI5YIBJ"
+      },
+      {
+        "label": "Consumer retail evidence",
+        "url": "https://www.vont.se/info/allmanna-villkor-kopvillkor"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
