@@ -30881,3 +30881,116 @@ data.push(...[
     "alias": "Swedish Agro Shoppen"
   }
 ]);
+
+// Source-backed clarification: retail group coverage; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "ASUS",
+    "id": "asus",
+    "cat": "electronics",
+    "scope": "ASUSTeK Computer Inc. · ASUS Nordic AB · ASUS Computer Commerce B.V.",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 16 940 medarbetare vid utgången av 2025 enligt bolagets hållbarhetsinformation. Ersättningsgranskning återstår.",
+      "Size evidence: 16,940 employees at year-end 2025 according to corporate sustainability information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official Swedish store and sales evidence",
+        "url": "https://www.asus.com/se/store/"
+      },
+      {
+        "label": "Official Swedish sales terms",
+        "url": "https://estore.asus.com/se/terms-of-sales"
+      },
+      {
+        "label": "Official group employee count",
+        "url": "https://esg.asus.com/en/happiness-workplace/attracting-and-developing-talent/developing-talent"
+      },
+      {
+        "label": "Official annual report 2025 · group ownership and report lead",
+        "url": "https://www.asus.com/event/Investor/Content/attachment_en/2025_Annual_Report_en.pdf#page=168"
+      },
+      {
+        "label": "Official annual report 2025 · Nordic subsidiary",
+        "url": "https://www.asus.com/event/Investor/Content/attachment_en/2025_Annual_Report_en.pdf#page=181"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Stormberg",
+    "id": "stormberg",
+    "cat": "sport",
+    "scope": "Stormberg Holding AS · Stormberg AS · Stormberg Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 696 mn NOK i omsättning för Stormberg 2025 enligt företagets egen pressinformation. Ersättningsgranskning återstår.",
+      "Size evidence: NOK 696m in 2025 turnover according to Stormberg's own press information. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official turnover and Swedish retail evidence",
+        "url": "https://www.stormberg.com/no/presse"
+      },
+      {
+        "label": "Public Swedish group relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/stormberg%2Bsverige%2Bab/5569027492"
+      },
+      {
+        "label": "Public corporate ownership evidence",
+        "url": "https://www.bolagsfakta.se/5569027492-Stormberg_Sverige_AB"
+      },
+      {
+        "label": "Stormberg Holding AS · public sustainability report lead",
+        "url": "https://report.etiskhandel.no/var/pdf/2025/signed/stormberg-holding-as-2621-1777026603.pdf?t=1779845789"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Mathallen Malmö",
+    "id": "mathallen-malmo",
+    "cat": "food",
+    "scope": "iPEN konsult AB · Mathallen 23 Malmö AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 114,5 mkr i nettoomsättning 2025. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 114.5m net turnover in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Public net turnover evidence",
+        "url": "https://www.bolagsfakta.se/5565978169-Mathallen_23_Malmo_AB"
+      },
+      {
+        "label": "Public group relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/mathallen%2B23%20malm%C3%B6%20ab/5565978169"
+      },
+      {
+        "label": "Municipal store operator evidence",
+        "url": "https://restaurang.malmo.se/OL2Webbforms/Shops/Show/164"
+      },
+      {
+        "label": "Public parent relationship",
+        "url": "https://www.merinfo.se/foretag/Mathallen-23-Malm%C3%B6-AB-5565978169/2k1u88p-g95k"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
