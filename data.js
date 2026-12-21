@@ -30994,3 +30994,51 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: travel retail group; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "gategroup",
+    "id": "gategroup",
+    "cat": "travel",
+    "scope": "gategroup Holding AG · gateretail · Inflight Service Europe AB",
+    "alias": "Holiday Taxfree · Shopamore",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 46 060 anställda i koncernen 2025 enligt årsredovisningen. Ersättningsgranskning återstår.",
+      "Size evidence: 46,060 group employees in 2025 according to the annual report. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Annual report 2025 · group employee count",
+        "url": "https://report.gategroup.com/2025/ar/en/social-performance-indicators"
+      },
+      {
+        "label": "Annual report 2025 · subsidiary ownership",
+        "url": "https://report.gategroup.com/2025/ar/en/significant-investments"
+      },
+      {
+        "label": "Official Swedish consumer retail evidence",
+        "url": "https://shop.inflightservice.se/iwos/sas/sv/page/about-us/"
+      },
+      {
+        "label": "Official gateretail group relationship",
+        "url": "https://gategroup.com/our-brands/gateretail/"
+      },
+      {
+        "label": "Official Swedish outlet operator",
+        "url": "https://shopamore.se/om-shopamore/"
+      },
+      {
+        "label": "Official annual report 2025 · remuneration review lead",
+        "url": "https://report.gategroup.com/2025/ar/en/social-matters"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);

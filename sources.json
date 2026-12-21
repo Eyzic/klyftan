@@ -17089,5 +17089,37 @@
         "url": "https://www.merinfo.se/foretag/Mathallen-23-Malm%C3%B6-AB-5565978169/2k1u88p-g95k"
       }
     ]
+  },
+  {
+    "name": "gategroup",
+    "scope": "gategroup Holding AG · gateretail · Inflight Service Europe AB",
+    "year": "—",
+    "status": "review",
+    "sources": [
+      {
+        "label": "Annual report 2025 · group employee count",
+        "url": "https://report.gategroup.com/2025/ar/en/social-performance-indicators"
+      },
+      {
+        "label": "Annual report 2025 · subsidiary ownership",
+        "url": "https://report.gategroup.com/2025/ar/en/significant-investments"
+      },
+      {
+        "label": "Official Swedish consumer retail evidence",
+        "url": "https://shop.inflightservice.se/iwos/sas/sv/page/about-us/"
+      },
+      {
+        "label": "Official gateretail group relationship",
+        "url": "https://gategroup.com/our-brands/gateretail/"
+      },
+      {
+        "label": "Official Swedish outlet operator",
+        "url": "https://shopamore.se/om-shopamore/"
+      },
+      {
+        "label": "Official annual report 2025 · remuneration review lead",
+        "url": "https://report.gategroup.com/2025/ar/en/social-matters"
+      }
+    ]
   }
 ]
