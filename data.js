@@ -31383,3 +31383,77 @@ data.push(...[
     "historyNote": null
   }
 ]);
+
+// Source-backed clarification: verified retail eligibility; no remuneration figures inferred.
+data.push(...[
+  {
+    "name": "Euroflorist",
+    "id": "euroflorist",
+    "cat": "other",
+    "scope": "Euroflorist 2.0 Obligation AB (publ) · Euroflorist AB · Euroflorist Sverige AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: koncernens nettoomsättning 788,2 mkr 2025 enligt bokslutskommunikén. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 788.2m group net sales in 2025 according to the year-end report. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official FY2025 results · group net sales",
+        "url": "https://news.cision.com/se/euroflorist-obligation-2-0-ab/r/bokslutskommunike---oktober---december-2025-euroflorist-2-0-obligation-ab--publ--orgnr-559333-6174,c4314104"
+      },
+      {
+        "label": "Official Swedish shopping terms",
+        "url": "https://www.euroflorist.se/terms-and-conditions"
+      },
+      {
+        "label": "Public group relationship",
+        "url": "https://www.hitta.se/f%C3%B6retagsinformation/euroflorist%2Bsverige%2Bab/5562004431"
+      },
+      {
+        "label": "Official FY2025 annual and sustainability reports · report discovery lead",
+        "url": "https://news.cision.com/se/euroflorist-obligation-2-0-ab/r/euroflorist-2-0-obligation-ab--publ----arsredovisning-for-verksamhetsaret-2025-samt-separat-hallbarh,c4335944"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  },
+  {
+    "name": "Fordonspartner",
+    "id": "fordonspartner",
+    "cat": "auto",
+    "scope": "L & O Holding AB · FP Gruppen AB · Fordonspartner Gävleborg AB",
+    "year": "—",
+    "type": "unknown",
+    "ratio": null,
+    "status": "review",
+    "note": [
+      "Storleksunderlag: 136,2 mkr i nettoomsättning 2025 i Fordonspartner Gävleborg AB. Ersättningsgranskning återstår.",
+      "Size evidence: SEK 136.2m net sales at Fordonspartner Gävleborg AB in 2025. Remuneration review pending."
+    ],
+    "sources": [
+      {
+        "label": "Official consumer retail evidence",
+        "url": "https://www.fordonspartner.com/"
+      },
+      {
+        "label": "Public net sales and immediate parent evidence",
+        "url": "https://www.starkabolag.se/foretag/fordonspartner-gavleborg-ab-559298-5161"
+      },
+      {
+        "label": "Public ultimate parent relationship",
+        "url": "https://www.ratsit.se/5594488735-L_%26_O_Holding_AB"
+      },
+      {
+        "label": "Public dealer operator evidence",
+        "url": "https://www.bytbil.com/handlare/fordonspartner-11550"
+      }
+    ],
+    "history": [],
+    "comparable": false,
+    "historyNote": null
+  }
+]);
